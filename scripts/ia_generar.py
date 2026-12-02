@@ -100,6 +100,7 @@ def main():
     ap.add_argument("--entrada", default=os.path.join(c.RAIZ, "data", "candidatos.json"))
     ap.add_argument("--salida", default="/tmp/entrada_ia.json")
     ap.add_argument("--fecha", default=None)
+    ap.add_argument("--max-artistas", type=int, default=8)
     args = ap.parse_args()
 
     fecha = args.fecha or fecha_proxima()
@@ -113,10 +114,11 @@ def main():
     todos = datos.get("candidatos", [])
     publicados = _cargar_publicados_recientes(max_entradas=5)
     nuevos = _filtrar_nuevos(todos, publicados)
-    candidatos = nuevos[:8]
+    max_art = args.max_artistas
+    candidatos = nuevos[:max_art]
     if not candidatos:
         print("⚠️ No quedan candidatos nuevos (todos ya publicados). Uso los primeros.", file=sys.stderr)
-        candidatos = todos[:8]
+        candidatos = todos[:max_art]
     if len(nuevos) < len(todos):
         print(f"ℹ️ {len(todos) - len(nuevos)} candidatos excluidos por ya publicados", file=sys.stderr)
 

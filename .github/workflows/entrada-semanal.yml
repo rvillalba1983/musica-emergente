@@ -58,7 +58,8 @@ jobs:
           python3 scripts/ia_generar.py \
             --entrada "${{ steps.candidatos.outputs.archivo }}" \
             --salida /tmp/entrada_ia.json \
-            --fecha "${{ github.event.inputs.fecha || '' }}"
+            --fecha "${{ github.event.inputs.fecha || '' }}" \
+            --max-artistas 16
 
       - name: Validar entrada suelta
         run: |
