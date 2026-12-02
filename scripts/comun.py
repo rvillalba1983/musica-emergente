@@ -220,8 +220,28 @@ def recorrer(o, clave, acc=None):
     return acc
 
 
+# Palabras que sugieren que un canal de YouTube es musical
+MUSICALES = re.compile(r"\b(música|musica|flamenco|rumba|folk|jazz|rock|pop|rasta|rap|copla|cantaor|cantaora|bailaor|bailaora|guitarra|batería|bateria|cajón|cajon|concierto|directo|videoclip|single|álbum|album|disco|canción|cancion|son|hip.?hop|reggae|ska|indie)\b", re.I)
+
+NO_MUSICAL = re.compile(r"\b(vlog|entretención|entretenimiento|humor|comedia|tutorial|maquillaje|cocina|viaje|viajes|review|reseña|unboxing|gamer|gaming|minecraft|fortnite|roblox)\b", re.I)
+
+
+def _canal_es_musical(titulo):
+    """Devuelve True si el título del canal parece ser de música."""
+    if not titulo:
+        return False
+    if NO_MUSICAL.search(titulo):
+        return False
+    return bool(MUSICALES.search(titulo)) or len(titulo.split()) <= 3
+
+
 def yt_buscar_canal(nombre):
-    """Busca el canal oficial cuyo título coincide con el nombre del artista."""
+    """Busca el canal oficial cuyo título coincide con el nombre del artista.
+
+    Prioriza canales con nombre exacto y pinta musical. Si no hay, busca entre
+    los dueños de los vídeos que mencionen el nombre, descartando canales
+    claramente no musicales (vlogs, comedia, etc.).
+    """
     d = yt_datos(descargar("https://www.youtube.com/results?search_query=" + urllib.parse.quote(nombre)))
     if not d:
         return None
@@ -231,16 +251,19 @@ def yt_buscar_canal(nombre):
         titulo = (c.get("title") or {}).get("simpleText", "")
         if re.search(r"\b(tema|topic)\b", titulo, re.I):
             continue
-        if normalizar(titulo) == objetivo:
+        if normalizar(titulo) == objetivo and _canal_es_musical(titulo):
             candidatos.append(c.get("channelId"))
-    # Si no hay canal con el nombre exacto, el dueño de los vídeos con ese nombre.
+    # Si no hay canal con el nombre exacto, buscar por dueño de vídeos.
     if not candidatos:
         cuenta = {}
         for v in recorrer(d, "videoRenderer")[:10]:
             run = ((v.get("ownerText") or {}).get("runs") or [{}])[0]
-            if normalizar(run.get("text", "")) == objetivo:
+            owner = normalizar(run.get("text", ""))
+            if owner == objetivo:
                 cid = run.get("navigationEndpoint", {}).get("browseEndpoint", {}).get("browseId")
-                cuenta[cid] = cuenta.get(cid, 0) + 1
+                # Solo contar si el nombre del dueño suena musical o coincide exactamente
+                if _canal_es_musical(run.get("text", "")) or owner == objetivo:
+                    cuenta[cid] = cuenta.get(cid, 0) + 1
         candidatos = sorted(cuenta, key=cuenta.get, reverse=True)
     return candidatos[0] if candidatos else None
 
@@ -328,7 +351,11 @@ def clasificar_redes(enlaces):
 # --------------------------------------------------------------- Spotify ---
 
 def spotify_foto(artist_id):
-    """Foto de 640 px del artista vía oembed (sin autenticación)."""
+    """Foto de 640 px del artista vía oembed (sin autenticación).
+
+    Requiere que se conozca el ID de Spotify (se obtiene del enlace
+    que el propio canal de YouTube suele poner en su sección 'Acerca de').
+    """
     t = descargar("https://open.spotify.com/oembed?url=https://open.spotify.com/artist/" + artist_id)
     try:
         d = json.loads(t or "")

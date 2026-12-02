@@ -12,7 +12,21 @@ import os
 import subprocess
 import sys
 
+import comun as c
+
 ENTRADA = "/tmp/entrada_ia.json"
+
+
+def _enriquecer_entrada(entrada):
+    """Asegura que cada artista tenga foto y datos completos antes de validar."""
+    for a in entrada.get("artistas", []):
+        # Si tiene spotifyId pero no foto, intentar obtenerla de Spotify
+        sid = a.get("spotifyId", "")
+        if sid and not a.get("foto"):
+            info = c.spotify_foto(sid)
+            if info and info.get("foto"):
+                a["foto"] = info["foto"]
+                print(f"🖼️ Foto obtenida de Spotify para {a.get('nombre')}")
 
 
 def main():
@@ -22,6 +36,9 @@ def main():
 
     with open(ENTRADA, encoding="utf-8") as f:
         entrada = json.load(f)
+
+    # Enriquecer la entrada (fotos de Spotify, etc.)
+    _enriquecer_entrada(entrada)
 
     # Hacer backup del diario original por si la validación falla
     with open("data/diario.json", encoding="utf-8") as f:
