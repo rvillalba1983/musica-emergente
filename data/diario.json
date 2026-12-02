@@ -3,8 +3,276 @@
   "subtitulo": "Diario semanal de artistas emergentes que están tocando en bares, salas, festivales y pueblos de España y Latinoamérica.",
   "entradas": [
     {
-      "id": "2026-11-27",
+      "id": "2026-12-02",
       "numero": 1,
+      "fecha": "2026-12-02",
+      "titulo": "Semana de artistas emergentes",
+      "intro": "8 artistas con conciertos entre 2026-11-25 y 2026-12-17.",
+      "ventana": {
+        "desde": "2026-11-25",
+        "hasta": "2026-12-17"
+      },
+      "artistas": [
+        {
+          "nombre": "Tertulia flamenca",
+          "origen": "",
+          "estilo": [
+            "Flamenco/Copla"
+          ],
+          "porQue": "Artista emergente con concierto en la ventana.",
+          "cancion": {
+            "titulo": "",
+            "url": ""
+          },
+          "conciertos": [
+            {
+              "fecha": "2026-11-26",
+              "hora": "20:00",
+              "lugar": "Peña Flamenca Torres Macarena de Sevilla",
+              "ciudad": "Sevilla",
+              "precio": "Entrada libre",
+              "url": "https://www.conciertosengranada.es/conciertos/22244-tertulia-flamenca"
+            }
+          ],
+          "redes": {},
+          "youtubeChannelId": "",
+          "spotifyId": "",
+          "foto": "",
+          "videos": []
+        },
+        {
+          "nombre": "Manuela Carrasco Hija",
+          "origen": "",
+          "estilo": [
+            "Flamenco/Copla"
+          ],
+          "porQue": "Artista emergente con concierto en la ventana.",
+          "cancion": {
+            "titulo": "",
+            "url": ""
+          },
+          "conciertos": [
+            {
+              "fecha": "2026-11-26",
+              "hora": "20:25",
+              "lugar": "Fundación Cajasol",
+              "ciudad": "Sevilla",
+              "precio": "15 €",
+              "url": "https://www.conciertosengranada.es/conciertos/21326-manuela-carrasco-hija"
+            }
+          ],
+          "redes": {},
+          "youtubeChannelId": "",
+          "spotifyId": "",
+          "foto": "",
+          "videos": []
+        },
+        {
+          "nombre": "Fernando Lázaro + Amós Lora Cuarteto",
+          "origen": "",
+          "estilo": [
+            "Flamenco/Copla"
+          ],
+          "porQue": "Un recital de piano solo a cargo de Fernando Lázaro , que ofrecerá con sus Frecuencias Andaluzas un tributo al universo de Federico García Lorca que combina con creaciones propias, y Amós Lora Cuarteto, que presentará su cuarto álbum de estudio, Tiem",
+          "cancion": {
+            "titulo": "",
+            "url": ""
+          },
+          "conciertos": [
+            {
+              "fecha": "2026-11-26",
+              "hora": "19:00",
+              "lugar": "EMMA - Escuela Municipal de Música y Artes",
+              "ciudad": "Almería",
+              "url": "https://conciertos.club/almeria/conciertos/131498-fernando-lazaro-amos-lora-cuarteto"
+            }
+          ],
+          "redes": {},
+          "youtubeChannelId": "",
+          "spotifyId": "",
+          "foto": "",
+          "videos": []
+        },
+        {
+          "nombre": "Gauchito Club",
+          "origen": "",
+          "estilo": [
+            "Mestizaje/Fusión"
+          ],
+          "porQue": "Después de conquistar los principales escenarios de Argentina con su inconfundible mezcla de rock, indie, pop y ritmos latinoamericanos, Gauchito Club desembarca en España para presentar un show donde no faltarán himnos como «El Camino», «Vino Tinto»",
+          "cancion": {
+            "titulo": "",
+            "url": ""
+          },
+          "conciertos": [
+            {
+              "fecha": "2026-11-26",
+              "hora": "21:00",
+              "lugar": "Sala Trinchera",
+              "ciudad": "Málaga",
+              "url": "https://conciertos.club/malaga/conciertos/126776-gauchito-club"
+            },
+            {
+              "fecha": "2026-11-27",
+              "hora": "21:00",
+              "lugar": "Sala Nazca",
+              "ciudad": "Madrid",
+              "precio": "24,20 €",
+              "url": "https://conciertos.club/madrid/conciertos/127125-gauchito-club"
+            }
+          ],
+          "redes": {
+            "facebook": "https://es-la.facebook.com/gauchitoclub/",
+            "spotify": "https://open.spotify.com/artist/58gIcdW6E0jd0846aI1sVj",
+            "instagram": "https://www.instagram.com/gauchito_club/"
+          },
+          "youtubeChannelId": "UCdpMz_VPssLMmB2CmpUIq6w",
+          "spotifyId": "58gIcdW6E0jd0846aI1sVj",
+          "foto": "https://i.scdn.co/image/ab6761610000e5eb8fe3015ee301d23867e8ab04",
+          "videos": [
+            {
+              "id": "g1IIBx8s-ZM",
+              "titulo": "Gauchito Club - Bancate tu viaje"
+            },
+            {
+              "id": "KHpxPcQeFZY",
+              "titulo": "TU CASA - Gauchito Club ft Leo Rizzi (Lyric Video)"
+            }
+          ]
+        },
+        {
+          "nombre": "Aiko el Grupo",
+          "origen": "",
+          "estilo": [
+            "Mestizaje/Fusión"
+          ],
+          "porQue": "Artista emergente con concierto en la ventana.",
+          "cancion": {
+            "titulo": "",
+            "url": ""
+          },
+          "conciertos": [
+            {
+              "fecha": "2026-11-27",
+              "hora": "21:00",
+              "lugar": "Sala X",
+              "ciudad": "Sevilla",
+              "precio": "16 €",
+              "url": "https://www.conciertosengranada.es/conciertos/22144-aiko-el-grupo"
+            }
+          ],
+          "redes": {
+            "bandcamp": "https://aikoelgrupo.bandcamp.com/",
+            "spotify": "https://open.spotify.com/artist/0mk9dVJMJF4fanFzeZo6K1",
+            "facebook": "https://www.facebook.com/aikoelgrupo/",
+            "instagram": "https://www.instagram.com/aikoelgrupo/"
+          },
+          "youtubeChannelId": "UCNIRq0fKDwO8epBsKw4hLbA",
+          "spotifyId": "0mk9dVJMJF4fanFzeZo6K1",
+          "foto": "https://i.scdn.co/image/ab6761610000e5eba1e8d2251c2a083fc0ed3168",
+          "videos": [
+            {
+              "id": "aBfFToX9tzo",
+              "titulo": "Aiko el grupo - césped falso (visualizer)"
+            },
+            {
+              "id": "kMIOBtLsVB4",
+              "titulo": "Aiko el grupo - Suspiria (visualizer)"
+            }
+          ]
+        },
+        {
+          "nombre": "Pastora Galván",
+          "origen": "",
+          "estilo": [
+            "Flamenco/Copla"
+          ],
+          "porQue": "Artista emergente con concierto en la ventana.",
+          "cancion": {
+            "titulo": "",
+            "url": ""
+          },
+          "conciertos": [
+            {
+              "fecha": "2026-11-27",
+              "hora": "21:30",
+              "lugar": "Peña Flamenca Torres Macarena de Sevilla",
+              "ciudad": "Sevilla",
+              "url": "https://www.conciertosengranada.es/conciertos/22245-pastora-galvan"
+            }
+          ],
+          "redes": {},
+          "youtubeChannelId": "",
+          "spotifyId": "",
+          "foto": "",
+          "videos": []
+        },
+        {
+          "nombre": "Sara Baras",
+          "origen": "",
+          "estilo": [
+            "Flamenco/Copla"
+          ],
+          "porQue": "Sara Baras Infinita es el último espectáculo de la bailaora gaditana Sara Baras\nInfinita son \" ocho miradas de mujer, ocho mujeres que nos miran, y un solo pulso encarnando Andalucía, latiendo al compás del flamenco. Un baile que no explica, que no a",
+          "cancion": {
+            "titulo": "",
+            "url": ""
+          },
+          "conciertos": [
+            {
+              "fecha": "2026-11-27",
+              "hora": "21:00",
+              "lugar": "Auditorio Maestro Padilla",
+              "ciudad": "Almería",
+              "precio": "60-70 €",
+              "url": "https://conciertos.club/almeria/conciertos/120164-sara-baras/1795809600"
+            },
+            {
+              "fecha": "2026-11-27",
+              "hora": "21:00",
+              "lugar": "Auditorio Maestro Padilla",
+              "ciudad": "Almería",
+              "precio": "60-70 €",
+              "url": "https://conciertos.club/almeria/conciertos/120164-sara-baras/1795896000"
+            }
+          ],
+          "redes": {},
+          "youtubeChannelId": "",
+          "spotifyId": "",
+          "foto": "",
+          "videos": []
+        },
+        {
+          "nombre": "El Carpeta",
+          "origen": "",
+          "estilo": [
+            "Flamenco/Copla"
+          ],
+          "porQue": "Celebración día internacional del flamenco 2026",
+          "cancion": {
+            "titulo": "",
+            "url": ""
+          },
+          "conciertos": [
+            {
+              "fecha": "2026-11-27",
+              "hora": "21:00",
+              "lugar": "Teatro Auditorio Roquetas de Mar",
+              "ciudad": "Roquetas de Mar",
+              "url": "https://conciertos.club/almeria/conciertos/131494-el-carpeta"
+            }
+          ],
+          "redes": {},
+          "youtubeChannelId": "",
+          "spotifyId": "",
+          "foto": "",
+          "videos": []
+        }
+      ]
+    },
+    {
+      "id": "2026-11-27",
+      "numero": 2,
       "fecha": "2026-11-27",
       "titulo": "Semana de artistas emergentes",
       "intro": "8 artistas con conciertos entre 2026-11-20 y 2026-12-12.",
@@ -302,7 +570,7 @@
     },
     {
       "id": "2026-11-20",
-      "numero": 2,
+      "numero": 3,
       "fecha": "2026-11-20",
       "titulo": "Semana de artistas emergentes",
       "intro": "8 artistas con conciertos entre 2026-11-13 y 2026-12-05.",
@@ -585,7 +853,7 @@
     },
     {
       "id": "2026-11-13",
-      "numero": 3,
+      "numero": 4,
       "fecha": "2026-11-13",
       "titulo": "Folk, Flamenco joven, Rumba y Rap con Flamenco en Huétor Tájar y la provincia",
       "intro": "Cinco artistas con concierto entre el 1 y el 23 de noviembre. En la provincia de Granada, ALBOROQUE trae el folk andaluz a La Chistera (Monachil); Ermanno Panta llevó su Mediterráneo al Ool Ya Koo; y Maruja Lenon toca gratis en El Ejido. Desde Ushuaia, Luisina Kippes cierra gira en Madrid.",
@@ -874,7 +1142,7 @@
     },
     {
       "id": "2026-11-08",
-      "numero": 4,
+      "numero": 5,
       "fecha": "2026-11-08",
       "titulo": "Cante joven en Huétor Tájar, bajo flamenco y una fueguina en Madrid",
       "intro": "Cinco artistas con concierto entre el 1 y el 23 de noviembre. En la provincia de Granada, Marta «La Niña» cantó en el Festival Flamenco Joven de Huétor Tájar y Ermanno Panta llevó su Mediterráneo al Ool Ya Koo; en Sevilla, Juanfe Pérez puso el bajo eléctrico al servicio del flamenco, y el 21 de noviembre Maruja Lenon toca gratis en El Ejido. Desde Ushuaia, Luisina Kippes cierra gira en Madrid.",
@@ -1089,7 +1357,7 @@
     },
     {
       "id": "2026-11-02",
-      "numero": 5,
+      "numero": 6,
       "fecha": "2026-11-02",
       "titulo": "Flamenco joven en Huétor Tájar, ska almeriense y una chilena de gira",
       "intro": "Cinco artistas con concierto entre el 26 de octubre y el 17 de noviembre. En Granada, la JJ Taberna recibe a Miguel Company el 6 de noviembre y a Alfredo Robles el 15, y ese mismo 6 el Festival Flamenco Joven de Huétor Tájar trae la guitarra de Antonio de la Luz. Fuera de Andalucía, la gallega Sara Sístole pasa por Radar Joven y la chilena Cancamusa arranca gira por España.",
@@ -1370,7 +1638,7 @@
     },
     {
       "id": "2026-10-25",
-      "numero": 6,
+      "numero": 7,
       "fecha": "2026-10-25",
       "titulo": "Rumba de versiones, flamenco de pueblo y folk en euskera",
       "intro": "Ocho artistas con concierto entre el 18 de octubre y el 9 de noviembre. Cuatro pasan por la JJ Taberna de Granada (30 y 31 de octubre, 1 y 7 de noviembre), y el Festival Flamenco Joven de Huétor Tájar junta el cante de Cristian de Moret con la guitarra de Juanito Campos.",
@@ -1735,7 +2003,7 @@
     },
     {
       "id": "2026-10-23",
-      "numero": 7,
+      "numero": 8,
       "fecha": "2026-10-23",
       "titulo": "Rock de Vallecas, canciones-cuento y flamenco a dos",
       "intro": "Cinco nombres para estrenar el diario: el rock con letras de Riada, el pop rock de Gon Abril, las canciones-cuento de Roura, el flamenco de Juan + Yerai y el directo guitarrero de Carmesí.",
