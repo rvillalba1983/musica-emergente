@@ -119,6 +119,13 @@
               "ciudad": "Madrid",
               "precio": "24,20 €",
               "url": "https://conciertos.club/madrid/conciertos/127125-gauchito-club"
+            },
+            {
+              "fecha": "2027-11-26",
+              "hora": "21:00",
+              "lugar": "Sala Trinchera",
+              "ciudad": "Málaga",
+              "url": "https://conciertos.club/artistas/gauchito-club"
             }
           ],
           "redes": {
@@ -159,6 +166,53 @@
               "ciudad": "Sevilla",
               "precio": "16 €",
               "url": "https://www.conciertosengranada.es/conciertos/22144-aiko-el-grupo"
+            },
+            {
+              "fecha": "2026-12-12",
+              "hora": "20:30",
+              "lugar": "Dabadaba",
+              "ciudad": "San Sebastián-Donostia",
+              "url": "https://conciertos.club/artistas/aiko-el-grupo"
+            },
+            {
+              "fecha": "2026-12-18",
+              "hora": "21:00",
+              "lugar": "Mondo Club",
+              "ciudad": "Vigo",
+              "precio": "17,47 €",
+              "url": "https://conciertos.club/artistas/aiko-el-grupo"
+            },
+            {
+              "fecha": "2026-12-19",
+              "hora": "21:00",
+              "lugar": "Garufa Club",
+              "ciudad": "A Coruña",
+              "precio": "17,47 €",
+              "url": "https://conciertos.club/artistas/aiko-el-grupo"
+            },
+            {
+              "fecha": "2027-01-16",
+              "hora": "20:45",
+              "lugar": "Sala Moon",
+              "ciudad": "Valencia",
+              "precio": "19,80 €",
+              "url": "https://conciertos.club/artistas/aiko-el-grupo"
+            },
+            {
+              "fecha": "2027-01-22",
+              "hora": "21:00",
+              "lugar": "Jimmy Jazz Gasteiz",
+              "ciudad": "Vitoria-Gasteiz",
+              "precio": "19,80 €",
+              "url": "https://conciertos.club/artistas/aiko-el-grupo"
+            },
+            {
+              "fecha": "2027-02-18",
+              "hora": "19:30",
+              "lugar": "La Riviera",
+              "ciudad": "Madrid",
+              "precio": "19,60 €",
+              "url": "https://conciertos.club/artistas/aiko-el-grupo"
             }
           ],
           "redes": {
@@ -234,6 +288,37 @@
               "ciudad": "Almería",
               "precio": "60-70 €",
               "url": "https://conciertos.club/almeria/conciertos/120164-sara-baras/1795896000"
+            },
+            {
+              "fecha": "2026-12-13",
+              "hora": "20:00",
+              "lugar": "Palacio de Congresos de Toledo El Greco",
+              "ciudad": "Toledo",
+              "precio": "66-88 €",
+              "url": "https://conciertos.club/artistas/sara-baras"
+            },
+            {
+              "fecha": "2026-12-19",
+              "hora": "21:00",
+              "lugar": "Auditorio de Zaragoza - Sala Mozart",
+              "ciudad": "Zaragoza",
+              "precio": "45-68 €",
+              "url": "https://conciertos.club/artistas/sara-baras"
+            },
+            {
+              "fecha": "2026-12-20",
+              "hora": "20:00",
+              "lugar": "Auditorio Baluarte",
+              "ciudad": "Pamplona-Iruña",
+              "precio": "45-68 €",
+              "url": "https://conciertos.club/artistas/sara-baras"
+            },
+            {
+              "fecha": "2027-01-09",
+              "hora": "19:00",
+              "lugar": "Auditori i Palau de Congressos de Castelló",
+              "ciudad": "Castellón de la Plana",
+              "url": "https://conciertos.club/artistas/sara-baras"
             }
           ],
           "redes": {},
@@ -1222,12 +1307,12 @@
           },
           "videos": [
             {
-              "id": "MVHvLycueSQ",
-              "titulo": "Pink Panther - Contrafact - Fato Consumado"
+              "id": "jZQzt5pGAA8",
+              "titulo": "Espejo (Live Studio Session | Mediterranean Jazz)"
             },
             {
-              "id": "lb9GzYFYUoM",
-              "titulo": "Live at MPT1 Television"
+              "id": "MVHvLycueSQ",
+              "titulo": "Pink Panther - Contrafact - Fato Consumado"
             }
           ],
           "youtubeChannelId": "UCbKAPnKL-qDaoyYxwcLwKFg"
