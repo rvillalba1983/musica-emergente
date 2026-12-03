@@ -3,8 +3,515 @@
   "subtitulo": "Diario semanal de artistas emergentes que están tocando en bares, salas, festivales y pueblos de España y Latinoamérica.",
   "entradas": [
     {
-      "id": "2026-12-02",
+      "id": "2026-12-04",
       "numero": 1,
+      "fecha": "2026-12-04",
+      "titulo": "Semana de artistas emergentes",
+      "intro": "16 artistas con conciertos entre 2026-11-27 y 2026-12-19.",
+      "ventana": {
+        "desde": "2026-11-27",
+        "hasta": "2026-12-19"
+      },
+      "artistas": [
+        {
+          "nombre": "Quintetas",
+          "origen": "",
+          "estilo": [
+            "Mestizaje/Fusión"
+          ],
+          "porQue": "La formación reúne flautas, trombón, piano, contrabajo y batería en un diálogo musical dinámico y lleno de matices. Su repertorio viaja entre la elegancia de la bossa nova, la energía del boogaloo y algunos de los grandes estándares del jazz. \nFORMAC",
+          "cancion": {
+            "titulo": "",
+            "url": ""
+          },
+          "conciertos": [
+            {
+              "fecha": "2026-11-27",
+              "hora": "22:00",
+              "lugar": "Port Of Spain",
+              "ciudad": "Almería",
+              "precio": "7 €",
+              "url": "https://conciertos.club/almeria/conciertos/131376-quintetas"
+            }
+          ],
+          "redes": {},
+          "youtubeChannelId": "",
+          "spotifyId": "",
+          "foto": "",
+          "videos": []
+        },
+        {
+          "nombre": "TARDEO FLAMENCO",
+          "origen": "",
+          "estilo": [
+            "Flamenco/Copla"
+          ],
+          "porQue": "El viernes 27 de noviembre , tarde de música en directo en la que canciones conocidas cambian de piel y suenan en clave flamenca .\nAl frente estará el guitarrista Paco Navarro , acompañado por Rubén Márquez a la voz y Juan Antonio Sánchez al piano , ",
+          "cancion": {
+            "titulo": "",
+            "url": ""
+          },
+          "conciertos": [
+            {
+              "fecha": "2026-11-27",
+              "hora": "19:00",
+              "lugar": "Long Rock Córdoba",
+              "ciudad": "Córdoba",
+              "precio": "Entrada libre",
+              "url": "https://conciertos.club/cordoba/conciertos/131621-tardeo-flamenco"
+            }
+          ],
+          "redes": {},
+          "youtubeChannelId": "",
+          "spotifyId": "",
+          "foto": "",
+          "videos": []
+        },
+        {
+          "nombre": "Viejino + pPampram",
+          "origen": "",
+          "estilo": [
+            "Mestizaje/Fusión"
+          ],
+          "porQue": "Artista emergente con concierto en la ventana.",
+          "cancion": {
+            "titulo": "",
+            "url": ""
+          },
+          "conciertos": [
+            {
+              "fecha": "2026-11-27",
+              "hora": "22:00",
+              "lugar": "Sala M100",
+              "ciudad": "Córdoba",
+              "url": "https://conciertos.club/cordoba/conciertos/131638-viejino-ppampram"
+            }
+          ],
+          "redes": {},
+          "youtubeChannelId": "",
+          "spotifyId": "",
+          "foto": "",
+          "videos": []
+        },
+        {
+          "nombre": "Vicky Gastelo",
+          "origen": "",
+          "estilo": [
+            "Cantautores"
+          ],
+          "porQue": "Vicky Gastelo llega con su Tour \"Lo tuvimos todo\" a Málaga. En formato dúo, Vicky estará acompañada al piano por Iñaki García.",
+          "cancion": {
+            "titulo": "",
+            "url": ""
+          },
+          "conciertos": [
+            {
+              "fecha": "2026-11-27",
+              "hora": "21:00",
+              "lugar": "The Hall",
+              "ciudad": "Málaga",
+              "url": "https://conciertos.club/malaga/conciertos/126653-vicky-gastelo"
+            }
+          ],
+          "redes": {
+            "facebook": "https://es-es.facebook.com/gastelo.oficial",
+            "instagram": "https://www.instagram.com/vicky_gastelo"
+          },
+          "youtubeChannelId": "UCpx1Pp2H9FO1rmti_IxXe7Q",
+          "spotifyId": "",
+          "foto": "",
+          "videos": [
+            {
+              "id": "SRwCzgOe63I",
+              "titulo": "Lo Tuvimos Todo Vídeo Oficial "
+            },
+            {
+              "id": "oty1dmnRVqg",
+              "titulo": "Acompáñame en un día de concierto a través de este Fotodocumental."
+            }
+          ]
+        },
+        {
+          "nombre": "Maria José Llergo",
+          "origen": "",
+          "estilo": [
+            "Flamenco/Copla"
+          ],
+          "porQue": "Artista emergente con concierto en la ventana.",
+          "cancion": {
+            "titulo": "",
+            "url": ""
+          },
+          "conciertos": [
+            {
+              "fecha": "2026-11-28",
+              "hora": "20:00",
+              "lugar": "Teatro Maestranza",
+              "ciudad": "Sevilla",
+              "precio": "Desde 15 €",
+              "url": "https://www.conciertosengranada.es/conciertos/21675-maria-jose-llergo"
+            }
+          ],
+          "redes": {
+            "spotify": "https://open.spotify.com/artist/70GBRlKEGjfueop2lfdQ4Q",
+            "facebook": "https://www.facebook.com/mariajose.llergosanchez",
+            "instagram": "https://www.instagram.com/mjllergo/",
+            "tiktok": "https://www.tiktok.com/@mjllergo"
+          },
+          "youtubeChannelId": "UCPa7h01kupe1sohvmkoFk7w",
+          "spotifyId": "70GBRlKEGjfueop2lfdQ4Q",
+          "foto": "https://i.scdn.co/image/ab6761610000e5eb7c4dd7a2727f8a69dabcfa01",
+          "videos": [
+            {
+              "id": "P_vQpTco-Aw",
+              "titulo": "María José Llergo - Espina Clavá"
+            },
+            {
+              "id": "RplRmiu17JU",
+              "titulo": "María José Llergo, El David Aguilar - Libre"
+            }
+          ]
+        },
+        {
+          "nombre": "Candilena",
+          "origen": "",
+          "estilo": [
+            "Folk"
+          ],
+          "porQue": "El próximo 28 de noviembre, el Teatro Apolo de Almería acogerá el nuevo espectáculo de Candilena: \"Al fin y al Cabo de Gata\".\nEl corazón de la noche latirá con un emocionante  homenaje al folklore y a las raíces almerienses.",
+          "cancion": {
+            "titulo": "",
+            "url": ""
+          },
+          "conciertos": [
+            {
+              "fecha": "2026-11-28",
+              "hora": "20:30",
+              "lugar": "Teatro Apolo de Almería",
+              "ciudad": "Almería",
+              "precio": "15 €",
+              "url": "https://conciertos.club/almeria/conciertos/126070-candilena"
+            }
+          ],
+          "redes": {
+            "facebook": "https://www.facebook.com/candilenamusica",
+            "instagram": "https://www.instagram.com/candilenamusica"
+          },
+          "youtubeChannelId": "UC7ouoHCXzbMIEQeG6yZwPOQ",
+          "spotifyId": "",
+          "foto": "",
+          "videos": [
+            {
+              "id": "6m_YCx-Eftc",
+              "titulo": "Candilena - Al fin y al Cabo de Gata | Acústico (5/5)"
+            },
+            {
+              "id": "W9IfN_8mWb0",
+              "titulo": "Candilena - Crisálida | Acústico (4/5)"
+            }
+          ]
+        },
+        {
+          "nombre": "Consuelo Haldón",
+          "origen": "",
+          "estilo": [
+            "Flamenco/Copla"
+          ],
+          "porQue": "Artista emergente con concierto en la ventana.",
+          "cancion": {
+            "titulo": "",
+            "url": ""
+          },
+          "conciertos": [
+            {
+              "fecha": "2026-11-29",
+              "hora": "16:00",
+              "lugar": "Peña Flamenca Torres Macarena de Sevilla",
+              "ciudad": "Sevilla",
+              "precio": "Entrada libre",
+              "url": "https://www.conciertosengranada.es/conciertos/22243-consuelo-haldon"
+            }
+          ],
+          "redes": {},
+          "youtubeChannelId": "",
+          "spotifyId": "",
+          "foto": "",
+          "videos": []
+        },
+        {
+          "nombre": "María Peláe",
+          "origen": "",
+          "estilo": [
+            "Cantautores"
+          ],
+          "porQue": "Guitarra y voz: María Peláe\nBatería: Antonio Bravo\nGuitarras eléctrica y flamenca: Ohad Levy\nBailaora: Marina Perea\nCoros, palmas y jaleos: Elena Ollero y Marina Perea\nMaría Peláe llega a los escenarios con sus canciones navideñas.",
+          "cancion": {
+            "titulo": "",
+            "url": ""
+          },
+          "conciertos": [
+            {
+              "fecha": "2026-11-29",
+              "hora": "19:00",
+              "lugar": "Teatro Villamarta",
+              "ciudad": "Jerez de la Frontera",
+              "precio": "30 €",
+              "url": "https://conciertos.club/cadiz/conciertos/126737-maria-pelae"
+            }
+          ],
+          "redes": {},
+          "youtubeChannelId": "",
+          "spotifyId": "",
+          "foto": "",
+          "videos": []
+        },
+        {
+          "nombre": "Port of Kumbia",
+          "origen": "",
+          "estilo": [
+            "Música Latina"
+          ],
+          "porQue": "Cumbia Colombiana",
+          "cancion": {
+            "titulo": "",
+            "url": ""
+          },
+          "conciertos": [
+            {
+              "fecha": "2026-11-29",
+              "hora": "21:00",
+              "lugar": "La Polivalente",
+              "ciudad": "Málaga",
+              "precio": "8 €",
+              "url": "https://conciertos.club/malaga/conciertos/131718-port-of-kumbia"
+            }
+          ],
+          "redes": {},
+          "youtubeChannelId": "",
+          "spotifyId": "",
+          "foto": "",
+          "videos": []
+        },
+        {
+          "nombre": "Andy",
+          "origen": "",
+          "estilo": [
+            "Mestizaje/Fusión"
+          ],
+          "porQue": "Artista emergente con concierto en la ventana.",
+          "cancion": {
+            "titulo": "",
+            "url": ""
+          },
+          "conciertos": [
+            {
+              "fecha": "2026-12-01",
+              "hora": "18:00",
+              "lugar": "Fundación Cajasol",
+              "ciudad": "Sevilla",
+              "precio": "Entrada libre. Por invitación",
+              "url": "https://www.conciertosengranada.es/conciertos/22248-andy"
+            }
+          ],
+          "redes": {},
+          "youtubeChannelId": "",
+          "spotifyId": "",
+          "foto": "",
+          "videos": []
+        },
+        {
+          "nombre": "Salma",
+          "origen": "",
+          "estilo": [
+            "Mestizaje/Fusión"
+          ],
+          "porQue": "SALMA llega a Málaga para presentar su nuevo EP Mal Corte, un trabajo de seis canciones donde predomina la pasión, el dramatismo y el desamor como sentimientos vertebradores de las composicio\nSalma es una artista malagueña que, más allá de los progra",
+          "cancion": {
+            "titulo": "",
+            "url": ""
+          },
+          "conciertos": [
+            {
+              "fecha": "2026-12-03",
+              "hora": "20:00",
+              "lugar": "Sala Trinchera",
+              "ciudad": "Málaga",
+              "precio": "22,25 €",
+              "url": "https://conciertos.club/malaga/conciertos/126698-salma"
+            }
+          ],
+          "redes": {
+            "facebook": "http://www.facebook.com/salmagonz",
+            "instagram": "http://www.instagram.com/salmaglz",
+            "spotify": "https://open.spotify.com/artist/5kT96PWNMl0164QMytMqc0",
+            "tiktok": "https://www.tiktok.com/@salmaglzn"
+          },
+          "youtubeChannelId": "UCsiSY7pvCKTcaFymKJ3WFcA",
+          "spotifyId": "5kT96PWNMl0164QMytMqc0",
+          "foto": "https://i.scdn.co/image/ab6761610000e5eb3618e239ca9899a64dbdec81",
+          "videos": [
+            {
+              "id": "pODOczEWeqI",
+              "titulo": "Salma - Turista (Video Oficial)"
+            },
+            {
+              "id": "rB-Mo7p1O1w",
+              "titulo": "Salma, Fátima Campo - Su Mejor Versión ft. Fátima Campo  (Video Oficial)"
+            }
+          ]
+        },
+        {
+          "nombre": "GOZOS DICIEMBRE-GOSPEL CHRISTMAS CON REBECA RODS Y BLACK LIGHT GOSPEL CHOIR",
+          "origen": "",
+          "estilo": [
+            "Folk"
+          ],
+          "porQue": "Artista emergente con concierto en la ventana.",
+          "cancion": {
+            "titulo": "",
+            "url": ""
+          },
+          "conciertos": [
+            {
+              "fecha": "2026-12-04",
+              "hora": "20:00",
+              "lugar": "Fundación Cajasol",
+              "ciudad": "Sevilla",
+              "url": "https://www.conciertosengranada.es/conciertos/22249-gozos-diciembre-gospel-christmas-con-rebeca-rods-y-black-light-gospel-choir"
+            }
+          ],
+          "redes": {},
+          "youtubeChannelId": "",
+          "spotifyId": "",
+          "foto": "",
+          "videos": []
+        },
+        {
+          "nombre": "María del Tango",
+          "origen": "",
+          "estilo": [
+            "Mestizaje/Fusión"
+          ],
+          "porQue": "Artista emergente con concierto en la ventana.",
+          "cancion": {
+            "titulo": "",
+            "url": ""
+          },
+          "conciertos": [
+            {
+              "fecha": "2026-12-04",
+              "hora": "21:30",
+              "lugar": "Malandar Music Club",
+              "ciudad": "Sevilla",
+              "precio": "20 €",
+              "url": "https://www.conciertosengranada.es/conciertos/21382-maria-del-tango"
+            }
+          ],
+          "redes": {
+            "spotify": "https://open.spotify.com/artist/3Sj2eDMpmDWqmqIOtWyVEU",
+            "facebook": "https://www.facebook.com/maria.garciamartinez.9889",
+            "instagram": "https://www.instagram.com/isadelacalle.photography/",
+            "tiktok": "https://www.tiktok.com/@mariadeltangomusic"
+          },
+          "youtubeChannelId": "UC-B0yhnhei_NZQh5bJl1CWA",
+          "spotifyId": "3Sj2eDMpmDWqmqIOtWyVEU",
+          "foto": "https://i.scdn.co/image/ab6761610000e5ebda41f63a4a271419e426abb1",
+          "videos": [
+            {
+              "id": "4EXybLudtMg",
+              "titulo": "María del Tango - Mi Tierra Santa (Vídeo Oficial)"
+            },
+            {
+              "id": "-7qrI_oTqZQ",
+              "titulo": "María del Tango - Rumba Del Porvenir (Vídeo Oficial)"
+            }
+          ]
+        },
+        {
+          "nombre": "CHANWEI + EL GREMIO + Balkan Fun Live Session",
+          "origen": "",
+          "estilo": [
+            "Mestizaje/Fusión"
+          ],
+          "porQue": "Chanwei: Un paseo por las calles de Andalucía donde el flamenco y la música latinoamericana dan refugio a cualquier género para abrir nuevos caminos. La banda estará presentando su primer disco “Matah la Hambre”.\nEl Gremio: la banda se autodefine com",
+          "cancion": {
+            "titulo": "",
+            "url": ""
+          },
+          "conciertos": [
+            {
+              "fecha": "2026-12-04",
+              "hora": "20:00",
+              "lugar": "La Cochera Cabaret",
+              "ciudad": "Málaga",
+              "precio": "15 €",
+              "url": "https://conciertos.club/malaga/conciertos/131697-chanwei-el-gremio-balkan-fun-live-session"
+            }
+          ],
+          "redes": {},
+          "youtubeChannelId": "",
+          "spotifyId": "",
+          "foto": "",
+          "videos": []
+        },
+        {
+          "nombre": "Pitingo",
+          "origen": "",
+          "estilo": [
+            "Flamenco/Copla"
+          ],
+          "porQue": "Navidades del Mundo es el nuevo espectáculo de Pitingo, una gran producción musical y visual que celebra las distintas formas de vivir la Navidad alrededor del planeta.\nDesde su raíz gitana, Pitingo propone un viaje por sonidos, culturas y tradicione",
+          "cancion": {
+            "titulo": "",
+            "url": ""
+          },
+          "conciertos": [
+            {
+              "fecha": "2026-12-04",
+              "hora": "21:00",
+              "lugar": "Teatro Lope de Vega",
+              "ciudad": "Vélez-Málaga",
+              "precio": "33 €",
+              "url": "https://conciertos.club/malaga/conciertos/126720-pitingo"
+            }
+          ],
+          "redes": {},
+          "youtubeChannelId": "",
+          "spotifyId": "",
+          "foto": "",
+          "videos": []
+        },
+        {
+          "nombre": "El Cebri",
+          "origen": "",
+          "estilo": [
+            "Mestizaje/Fusión"
+          ],
+          "porQue": "ÚLTIMO CONCIERTO DE LA GIRA DEL PRIMER DISCO DE EL CEBRI\nEl Cebri es uno de los nuevos talentos del mestizaje andaluz, un artista que crea un sonido propio en el que conviven el alma del flamenco, la energía del rock, el groove del funk y la alegría ",
+          "cancion": {
+            "titulo": "",
+            "url": ""
+          },
+          "conciertos": [
+            {
+              "fecha": "2026-12-04",
+              "hora": "22:00",
+              "lugar": "Sala Marte",
+              "ciudad": "Málaga",
+              "url": "https://conciertos.club/malaga/conciertos/126652-el-cebri"
+            }
+          ],
+          "redes": {},
+          "youtubeChannelId": "",
+          "spotifyId": "",
+          "foto": "",
+          "videos": []
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02",
+      "numero": 2,
       "fecha": "2026-12-02",
       "titulo": "Semana de artistas emergentes",
       "intro": "8 artistas con conciertos entre 2026-11-25 y 2026-12-17.",
@@ -357,7 +864,7 @@
     },
     {
       "id": "2026-11-27",
-      "numero": 2,
+      "numero": 3,
       "fecha": "2026-11-27",
       "titulo": "Semana de artistas emergentes",
       "intro": "8 artistas con conciertos entre 2026-11-20 y 2026-12-12.",
@@ -655,7 +1162,7 @@
     },
     {
       "id": "2026-11-20",
-      "numero": 3,
+      "numero": 4,
       "fecha": "2026-11-20",
       "titulo": "Semana de artistas emergentes",
       "intro": "8 artistas con conciertos entre 2026-11-13 y 2026-12-05.",
@@ -938,7 +1445,7 @@
     },
     {
       "id": "2026-11-13",
-      "numero": 4,
+      "numero": 5,
       "fecha": "2026-11-13",
       "titulo": "Folk, Flamenco joven, Rumba y Rap con Flamenco en Huétor Tájar y la provincia",
       "intro": "Cinco artistas con concierto entre el 1 y el 23 de noviembre. En la provincia de Granada, ALBOROQUE trae el folk andaluz a La Chistera (Monachil); Ermanno Panta llevó su Mediterráneo al Ool Ya Koo; y Maruja Lenon toca gratis en El Ejido. Desde Ushuaia, Luisina Kippes cierra gira en Madrid.",
@@ -1227,7 +1734,7 @@
     },
     {
       "id": "2026-11-08",
-      "numero": 5,
+      "numero": 6,
       "fecha": "2026-11-08",
       "titulo": "Cante joven en Huétor Tájar, bajo flamenco y una fueguina en Madrid",
       "intro": "Cinco artistas con concierto entre el 1 y el 23 de noviembre. En la provincia de Granada, Marta «La Niña» cantó en el Festival Flamenco Joven de Huétor Tájar y Ermanno Panta llevó su Mediterráneo al Ool Ya Koo; en Sevilla, Juanfe Pérez puso el bajo eléctrico al servicio del flamenco, y el 21 de noviembre Maruja Lenon toca gratis en El Ejido. Desde Ushuaia, Luisina Kippes cierra gira en Madrid.",
@@ -1442,7 +1949,7 @@
     },
     {
       "id": "2026-11-02",
-      "numero": 6,
+      "numero": 7,
       "fecha": "2026-11-02",
       "titulo": "Flamenco joven en Huétor Tájar, ska almeriense y una chilena de gira",
       "intro": "Cinco artistas con concierto entre el 26 de octubre y el 17 de noviembre. En Granada, la JJ Taberna recibe a Miguel Company el 6 de noviembre y a Alfredo Robles el 15, y ese mismo 6 el Festival Flamenco Joven de Huétor Tájar trae la guitarra de Antonio de la Luz. Fuera de Andalucía, la gallega Sara Sístole pasa por Radar Joven y la chilena Cancamusa arranca gira por España.",
@@ -1723,7 +2230,7 @@
     },
     {
       "id": "2026-10-25",
-      "numero": 7,
+      "numero": 8,
       "fecha": "2026-10-25",
       "titulo": "Rumba de versiones, flamenco de pueblo y folk en euskera",
       "intro": "Ocho artistas con concierto entre el 18 de octubre y el 9 de noviembre. Cuatro pasan por la JJ Taberna de Granada (30 y 31 de octubre, 1 y 7 de noviembre), y el Festival Flamenco Joven de Huétor Tájar junta el cante de Cristian de Moret con la guitarra de Juanito Campos.",
@@ -2088,7 +2595,7 @@
     },
     {
       "id": "2026-10-23",
-      "numero": 8,
+      "numero": 9,
       "fecha": "2026-10-23",
       "titulo": "Rock de Vallecas, canciones-cuento y flamenco a dos",
       "intro": "Cinco nombres para estrenar el diario: el rock con letras de Riada, el pop rock de Gon Abril, las canciones-cuento de Roura, el flamenco de Juan + Yerai y el directo guitarrero de Carmesí.",
