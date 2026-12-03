@@ -150,6 +150,36 @@
               "ciudad": "Sevilla",
               "precio": "Desde 15 €",
               "url": "https://www.conciertosengranada.es/conciertos/21675-maria-jose-llergo"
+            },
+            {
+              "fecha": "2027-01-29",
+              "hora": "21:00",
+              "lugar": "Live Las Ventas",
+              "ciudad": "Madrid",
+              "precio": "41,80 €",
+              "url": "https://conciertos.club/artistas/maria-jose-llergo"
+            },
+            {
+              "fecha": "2027-02-12",
+              "hora": "20:30",
+              "lugar": "La Paloma",
+              "ciudad": "Barcelona",
+              "precio": "39,50 €",
+              "url": "https://conciertos.club/artistas/maria-jose-llergo"
+            },
+            {
+              "fecha": "2027-05-07",
+              "hora": "21:00",
+              "lugar": "Auditorio de La Alameda",
+              "ciudad": "Jaén",
+              "url": "https://conciertos.club/artistas/maria-jose-llergo"
+            },
+            {
+              "fecha": "2027-05-08",
+              "hora": "21:00",
+              "lugar": "Teatro de La Axerquía",
+              "ciudad": "Córdoba",
+              "url": "https://conciertos.club/artistas/maria-jose-llergo"
             }
           ],
           "redes": {
@@ -257,6 +287,22 @@
               "ciudad": "Jerez de la Frontera",
               "precio": "30 €",
               "url": "https://conciertos.club/cadiz/conciertos/126737-maria-pelae"
+            },
+            {
+              "fecha": "2026-12-19",
+              "hora": "20:30",
+              "lugar": "Teatro Cervantes",
+              "ciudad": "Málaga",
+              "precio": "15-72 €",
+              "url": "https://conciertos.club/artistas/maria-pelae"
+            },
+            {
+              "fecha": "2026-12-22",
+              "hora": "21:00",
+              "lugar": "Centro Cultural Miguel Delibes",
+              "ciudad": "Valladolid",
+              "precio": "22 €",
+              "url": "https://conciertos.club/artistas/maria-pelae"
             }
           ],
           "redes": {},
@@ -311,6 +357,22 @@
               "ciudad": "Sevilla",
               "precio": "Entrada libre. Por invitación",
               "url": "https://www.conciertosengranada.es/conciertos/22248-andy"
+            },
+            {
+              "fecha": "2027-03-05",
+              "hora": "21:30",
+              "lugar": "Teatro de las Esquinas",
+              "ciudad": "Zaragoza",
+              "precio": "27,50 €",
+              "url": "https://conciertos.club/artistas/andy"
+            },
+            {
+              "fecha": "2027-03-06",
+              "hora": "22:00",
+              "lugar": "Sala Mamba!",
+              "ciudad": "Murcia",
+              "precio": "27,50 €",
+              "url": "https://conciertos.club/artistas/andy"
             }
           ],
           "redes": {},
@@ -473,6 +535,14 @@
               "ciudad": "Vélez-Málaga",
               "precio": "33 €",
               "url": "https://conciertos.club/malaga/conciertos/126720-pitingo"
+            },
+            {
+              "fecha": "2026-12-18",
+              "hora": "20:30",
+              "lugar": "Teatro Villamarta",
+              "ciudad": "Jerez de la Frontera",
+              "precio": "32 €",
+              "url": "https://conciertos.club/artistas/pitingo"
             }
           ],
           "redes": {},
@@ -2216,12 +2286,12 @@
           },
           "videos": [
             {
-              "id": "7-q44ZnGnZQ",
-              "titulo": "Nunca es tarde"
+              "id": "POomEwmbhOw",
+              "titulo": "Canción para dos (Lyric video)"
             },
             {
-              "id": "c71UJyrZ7bg",
-              "titulo": "Cielo, llora por mí (poema visual)"
+              "id": "yqda_Wyqoio",
+              "titulo": "Máquina del tiempo (Lyric video)"
             }
           ],
           "youtubeChannelId": "UC2FAjQDOs0RyImGZLEXvy6A"
