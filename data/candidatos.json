@@ -1,217 +1,107 @@
 {
-  "generado": "2026-11-27T01:17+00:00",
-  "fecha_entrada": "2026-11-27",
+  "generado": "2026-12-04T09:20+00:00",
+  "fecha_entrada": "2026-12-04",
   "ventana": {
-    "desde": "2026-11-20",
-    "hasta": "2026-12-12"
+    "desde": "2026-11-27",
+    "hasta": "2026-12-19"
   },
   "aviso": "Lista automática SIN revisar: el canal de YouTube y el Spotify se han emparejado por nombre y pueden ser de otro artista homónimo. Compruébalo antes de publicar.",
   "youtube_bloqueado": false,
   "candidatos": [
     {
-      "nombre": "El intersticio: del flamenco al jazz y viceversa",
+      "nombre": "Extraño Veneno",
       "estilos": [
         "Mestizaje/Fusión"
       ],
       "zona": "Granada",
       "conciertos": [
         {
-          "fecha": "2026-11-28",
-          "hora": "22:00",
-          "lugar": "Ool Ya Koo",
+          "fecha": "2026-12-04",
+          "hora": "23:59",
+          "lugar": "Sala Premier",
           "ciudad": "Granada",
-          "precio": "12 €",
-          "url": "https://www.conciertosengranada.es/conciertos/129719-el-intersticio-del-flamenco-al-jazz-y-viceversa"
+          "precio": "Entrada libre",
+          "url": "https://www.conciertosengranada.es/conciertos/132515-extrano-veneno"
         }
       ],
-      "bio": "Este proyecto rescata temas flamencos y aflamencados, populares y no tan populares, interpretados en clave de jazz. Ray Heredia, Paco de Lucía o Gerardo Núñez son algunos de los artistas reflejados en el repertorio, de claro soniquete flamenco pero que deja espacio a la improvisación, creatividad y búsqueda tímbrica, donde el quejío y el swing comparten espacio y tiempo.\nBeatriz Vela - flauta\nAlberto Barban - contrabajo\nSylvain Rouviere - guitarra eléctrica\nLucas Zegrí - batería",
+      "bio": "Extraño Veneno Dúo argentino de Rumba&Cumbia&Rockandroll",
       "youtube": null
     },
     {
-      "nombre": "Guada",
-      "estilos": [
-        "Cantautores"
-      ],
-      "zona": "Granada",
-      "conciertos": [
-        {
-          "fecha": "2026-11-29",
-          "hora": "19:30",
-          "lugar": "JJ Taberna",
-          "ciudad": "Granada",
-          "precio": "12,48 €",
-          "url": "https://www.conciertosengranada.es/conciertos/129655-guada"
-        }
-      ],
-      "bio": "GUADA. GIRA 2026. GRANADA\nLa artista propone una noche íntima, casi ritual.",
-      "youtube": {
-        "channelId": "UCn3sFIGvC2AFWMC_dv_0clQ",
-        "url": "https://www.youtube.com/@Wuada",
-        "videos": [
-          {
-            "id": "dZSww_fdTi0",
-            "titulo": "Cambié el look de mi recámara! 😱🫟 ¿Me gustó?"
-          },
-          {
-            "id": "2KsTTIq-C2o",
-            "titulo": "Intentamos pasar 24 HORAS en la alberca…⛱️😨"
-          }
-        ],
-        "enlaces": []
-      },
-      "redes_enlazadas": {}
-    },
-    {
-      "nombre": "Descarga Cubana para baile",
-      "estilos": [
-        "Música Latina"
-      ],
-      "zona": "Granada",
-      "conciertos": [
-        {
-          "fecha": "2026-11-29",
-          "hora": "20:30",
-          "lugar": "Ool Ya Koo",
-          "ciudad": "Granada",
-          "precio": "12 €",
-          "url": "https://www.conciertosengranada.es/conciertos/129718-descarga-cubana-para-baile"
-        }
-      ],
-      "bio": "Descarga Cubana es un combo musical que revive el espíritu de las legendarias descargas cubanas de los años 50, encuentros en los que el son, el ritmo y la improvisación se entrelazan en torno a los montunos, dando lugar a una música vibrante, espontánea y llena de energía.\nInspirado en el legado de grandes maestros como Israel López «Cachao», el proyecto rinde homenaje a la tradición afrocubana y a su estrecho vínculo con el jazz, reivindicando la libertad creativa, el diálogo entre músicos y el poder del ritmo.",
-      "youtube": null
-    },
-    {
-      "nombre": "María Ruiz",
-      "estilos": [
-        "Cantautores"
-      ],
-      "zona": "Granada",
-      "conciertos": [
-        {
-          "fecha": "2026-12-03",
-          "hora": "21:30",
-          "lugar": "JJ Taberna",
-          "ciudad": "Granada",
-          "precio": "16 €",
-          "url": "https://www.conciertosengranada.es/conciertos/129636-maria-ruiz"
-        }
-      ],
-      "bio": "María Ruiz presenta La Tregua , su cuarto trabajo de estudio.",
-      "youtube": {
-        "channelId": "UCjAejWoTORP0HOEGXkq2QpA",
-        "url": "https://www.youtube.com/@mariaruiz_music",
-        "videos": [
-          {
-            "id": "E63mgzoxZwM",
-            "titulo": "CONTIGO PERO SIN TI - María Ruiz y  Miguelichi López "
-          },
-          {
-            "id": "PK0sjyK5d40",
-            "titulo": "La careta - María Ruiz "
-          }
-        ],
-        "enlaces": [
-          "https://bit.ly/MariaRuizYT",
-          "https://mariaruiz.es/",
-          "https://open.spotify.com/artist/0AFj9y8WKAlLA0s0om6NaI?si=40t0wCnDSPOu9355M1txQA",
-          "https://spoti.fi/323Kzy0",
-          "https://www.facebook.com/mariaruizmusic",
-          "https://www.instagram.com/mariaruiz_music",
-          "https://www.instagram.com/mariaruiz_music/",
-          "https://www.tiktok.com/@mariaruiz.music"
-        ]
-      },
-      "redes_enlazadas": {
-        "spotify": "https://open.spotify.com/artist/0AFj9y8WKAlLA0s0om6NaI",
-        "facebook": "https://www.facebook.com/mariaruizmusic",
-        "instagram": "https://www.instagram.com/mariaruiz_music",
-        "tiktok": "https://www.tiktok.com/@mariaruiz.music"
-      },
-      "spotify": {
-        "id": "0AFj9y8WKAlLA0s0om6NaI",
-        "nombre": "María Ruiz",
-        "foto": "https://i.scdn.co/image/ab6761610000e5eb3f20761fc814d674c4678f80"
-      }
-    },
-    {
-      "nombre": "Israel Fernández",
+      "nombre": "Navidad Flamenca",
       "estilos": [
         "Flamenco/Copla"
       ],
       "zona": "Granada",
       "conciertos": [
         {
-          "fecha": "2026-12-04",
-          "hora": "21:00",
-          "lugar": "Palacio de Congresos y Exposiciones",
+          "fecha": "2026-12-05",
+          "hora": "17:30",
+          "lugar": "JJ Taberna",
           "ciudad": "Granada",
-          "precio": "35,90-47 €",
-          "url": "https://www.conciertosengranada.es/conciertos/125102-israel-fernandez"
+          "precio": "10 €",
+          "url": "https://www.conciertosengranada.es/conciertos/132440-navidad-flamenca"
+        },
+        {
+          "fecha": "2026-12-12",
+          "hora": "17:00",
+          "lugar": "JJ Taberna",
+          "ciudad": "Granada",
+          "precio": "10 €",
+          "url": "https://www.conciertosengranada.es/conciertos/132437-navidad-flamenca"
+        },
+        {
+          "fecha": "2026-12-19",
+          "hora": "17:00",
+          "lugar": "JJ Taberna",
+          "ciudad": "Granada",
+          "precio": "10 €",
+          "url": "https://www.conciertosengranada.es/conciertos/132434-navidad-flamenca"
         }
       ],
-      "bio": "Israel Fernández - De oro y marfil \"De oro y marfil\" es una de los shows más ambiciosos de Israel Fernández, donde asoma su faceta más extensa como músico y artista.\nCon esta obra Israel pretende sumergirnos en un sutil viaje por su personal manera de interpretar el cante flamenco en un recorrido de composiciones propias y revisiones de piezas clásicas, todas ellas hiladas y llevadas a un nuevo terreno escénico y musical. El piano se erige como ornamentación central de la obra en la que también contará con cuerdas, coros y sus habituales músicos flamencos. De esta forma la obra pretende ser una montaña rusa de emociones: desde lo íntimo, lo delicado y lo melódico pasando por lo oscuro, lo vertiginoso y el desgarro. Todo ello aderezado por la sensibilidad desbordante del cantaor toledano.\nFormación \nIsrael Fernández\nDiego del Morao- Guitarra\nAné Carrasco- percusión\nPirulo- Palmas\nMarcos Carpio- Palmas\nVioleta Diez Diez- Cuerdas\nLucía Borque Gallego- Cuerdas\nHelena Martínez- Cuerdas\nCoros: Tamara Malena, Juana del Mono",
+      "bio": "XI Ciclo de Flamenco en Taberna JJ",
       "youtube": null
     },
     {
-      "nombre": "Adri Makarra",
+      "nombre": "PRIMOTES",
       "estilos": [
-        "Cantautores"
+        "Mestizaje/Fusión"
       ],
       "zona": "Granada",
       "conciertos": [
         {
           "fecha": "2026-12-05",
-          "hora": "21:30",
-          "lugar": "Taberna Terra Blues Santa Fe",
-          "ciudad": "Santa Fe",
-          "precio": "10 €",
-          "url": "https://www.conciertosengranada.es/conciertos/129656-adri-makarra"
+          "hora": "19:00",
+          "lugar": "Sala Premier",
+          "ciudad": "Granada",
+          "precio": "Entrada libre",
+          "url": "https://www.conciertosengranada.es/conciertos/132514-primotes"
         }
       ],
-      "bio": "ADRI MAKARRA - EN DESCONCIERTO\nAdri Makarra es un cantautor gay, subversivo y cabreado. Después de muchos años trabajando como músico profesional, este proyecto nace para dar un golpe en la mesa desde la visión y la experiencia acumuladas a lo largo de toda una vida artística.\nEclecticismo y versatilidad en lo musical se combinan con un mensaje rompedor y reivindicativo en lo literario, sin perder un toque de humor e improvisación en lo escénico. ¿Mejor o peor? Ni idea. Lo que sí sabe es que es diferente — y eso, precisamente, es lo que más le preocupa.",
-      "youtube": {
-        "channelId": "UCA-QxCHcWt_WpMNlQpAaqtw",
-        "url": "https://www.youtube.com/@adrimakarra",
-        "videos": [],
-        "enlaces": []
-      },
-      "redes_enlazadas": {}
+      "bio": "",
+      "youtube": null
     },
     {
-      "nombre": "La bandada",
+      "nombre": "Los pimentones",
       "estilos": [
-        "Música Latina"
+        "Mestizaje/Fusión"
       ],
       "zona": "Granada",
       "conciertos": [
         {
-          "fecha": "2026-12-06",
-          "hora": "16:30",
-          "lugar": "La Lolaina",
-          "ciudad": "Nigüelas",
-          "precio": "6 €",
-          "url": "https://www.conciertosengranada.es/conciertos/130139-la-bandada"
+          "fecha": "2026-12-11",
+          "hora": "23:59",
+          "lugar": "Sala Premier",
+          "ciudad": "Granada",
+          "precio": "Entrada libre",
+          "url": "https://www.conciertosengranada.es/conciertos/132509-los-pimentones"
         }
       ],
       "bio": "",
-      "youtube": {
-        "channelId": "UCTsMSxslVp85v-BbiOzTkZQ",
-        "url": "https://www.youtube.com/@labandada",
-        "videos": [],
-        "enlaces": [
-          "https://music.apple.com/us/artist/la-bandada/1656553834",
-          "https://open.spotify.com/intl-es/artist/03gCsxKd0lRA9Wobwepibb",
-          "https://www.instagram.com/la.bandada",
-          "https://www.tiktok.com/@labandada"
-        ]
-      },
-      "redes_enlazadas": {
-        "instagram": "https://www.instagram.com/la.bandada",
-        "tiktok": "https://www.tiktok.com/@labandada"
-      }
+      "youtube": null
     },
     {
-      "nombre": "Guiu Cortés",
+      "nombre": "Elsa Bhör",
       "estilos": [
         "Mestizaje/Fusión"
       ],
@@ -219,677 +109,110 @@
       "conciertos": [
         {
           "fecha": "2026-12-12",
-          "hora": "22:00",
-          "lugar": "Taberna Del Beso",
+          "hora": "13:00",
+          "lugar": "JJ Taberna",
           "ciudad": "Granada",
-          "precio": "16 €",
-          "url": "https://www.conciertosengranada.es/conciertos/129657-el-nino-de-la-hipoteca-guiu-cortes"
-        }
-      ],
-      "bio": "El Niño de la Hipoteca VS Guiu Cortés en GRANADA \nEl Niño de la Hipoteca (Guiu Cortés) ha sido toda una revolución en el mundo de la música y uno de los pioneros, en este país, del formato artista multitarea que se autoedita, autoproduce y autogestiona. Es conocido tanto por sus ideas novedosas a la hora de difundir su proyecto como por su calidad indiscutible a la hora de componer. Ahora nos presenta un nuevo show que aúna la música, el humor, un juego de mesa y un combate de Karate. Un show en el que mediante un juego, el público y el cantante decidirán qué sucederá en cada momento.",
-      "youtube": {
-        "channelId": "UCtuVuLvuAR9yvv9cSNhy7cQ",
-        "url": "https://www.youtube.com/@GuiuCortes-bx9fc",
-        "videos": [
-          {
-            "id": "LGvJiXiDCI8",
-            "titulo": "Forats negres #ConcursCiènciaOberta"
-          }
-        ],
-        "enlaces": []
-      },
-      "redes_enlazadas": {}
-    },
-    {
-      "nombre": "Tertulia flamenca",
-      "estilos": [
-        "Flamenco/Copla"
-      ],
-      "zona": "Andalucía",
-      "conciertos": [
-        {
-          "fecha": "2026-11-26",
-          "hora": "20:00",
-          "lugar": "Peña Flamenca Torres Macarena de Sevilla",
-          "ciudad": "Sevilla",
-          "precio": "Entrada libre",
-          "url": "https://www.conciertosengranada.es/conciertos/22244-tertulia-flamenca"
-        }
-      ],
-      "bio": "",
-      "youtube": null
-    },
-    {
-      "nombre": "Manuela Carrasco Hija",
-      "estilos": [
-        "Flamenco/Copla"
-      ],
-      "zona": "Andalucía",
-      "conciertos": [
-        {
-          "fecha": "2026-11-26",
-          "hora": "20:25",
-          "lugar": "Fundación Cajasol",
-          "ciudad": "Sevilla",
-          "precio": "15 €",
-          "url": "https://www.conciertosengranada.es/conciertos/21326-manuela-carrasco-hija"
-        }
-      ],
-      "bio": "",
-      "youtube": null
-    },
-    {
-      "nombre": "Fernando Lázaro + Amós Lora Cuarteto",
-      "estilos": [
-        "Flamenco/Copla"
-      ],
-      "zona": "Andalucía",
-      "conciertos": [
-        {
-          "fecha": "2026-11-26",
-          "hora": "19:00",
-          "lugar": "EMMA - Escuela Municipal de Música y Artes",
-          "ciudad": "Almería",
-          "url": "https://conciertos.club/almeria/conciertos/131498-fernando-lazaro-amos-lora-cuarteto"
-        }
-      ],
-      "bio": "Un recital de piano solo a cargo de Fernando Lázaro , que ofrecerá con sus Frecuencias Andaluzas un tributo al universo de Federico García Lorca que combina con creaciones propias, y Amós Lora Cuarteto, que presentará su cuarto álbum de estudio, Tiempo de leyendas, un regreso a las raíces flamencas, fusionadas con jazz y sonidos cubanos que recuerda a maestros como Camarón de la Isla",
-      "youtube": null
-    },
-    {
-      "nombre": "Gauchito Club",
-      "estilos": [
-        "Mestizaje/Fusión"
-      ],
-      "zona": "Andalucía",
-      "conciertos": [
-        {
-          "fecha": "2026-11-26",
-          "hora": "21:00",
-          "lugar": "Sala Trinchera",
-          "ciudad": "Málaga",
-          "url": "https://conciertos.club/malaga/conciertos/126776-gauchito-club"
+          "precio": "11 €",
+          "url": "https://www.conciertosengranada.es/conciertos/132438-elsa-bhor"
         },
         {
-          "fecha": "2026-11-27",
-          "hora": "21:00",
-          "lugar": "Sala Nazca",
-          "ciudad": "Madrid",
-          "precio": "24,20 €",
-          "url": "https://conciertos.club/madrid/conciertos/127125-gauchito-club"
-        }
-      ],
-      "bio": "Después de conquistar los principales escenarios de Argentina con su inconfundible mezcla de rock, indie, pop y ritmos latinoamericanos, Gauchito Club desembarca en España para presentar un show donde no faltarán himnos como «El Camino», «Vino Tinto», «La Noche» y muchos más, además de recorrer lo mejor de su discografía.",
-      "youtube": {
-        "channelId": "UCdpMz_VPssLMmB2CmpUIq6w",
-        "url": "https://www.youtube.com/@gauchitoclub",
-        "videos": [
-          {
-            "id": "g1IIBx8s-ZM",
-            "titulo": "Gauchito Club - Bancate tu viaje"
-          },
-          {
-            "id": "KHpxPcQeFZY",
-            "titulo": "TU CASA - Gauchito Club ft Leo Rizzi (Lyric Video)"
-          }
-        ],
-        "enlaces": [
-          "https://es-la.facebook.com/gauchitoclub/",
-          "https://open.spotify.com/artist/58gIcdW6E0jd0846aI1sVj?si=4Injru01QTWV3yC7OGXRrw",
-          "https://open.spotify.com/prerelease/1XBg03DDw9Sc64c5xlDXCi?si=Wx__fJrMSd6NnzWAr63Zwg&utm_source=copy-link",
-          "https://twitter.com/GauchitoClub",
-          "https://www.instagram.com/gauchito_club/"
-        ]
-      },
-      "redes_enlazadas": {
-        "facebook": "https://es-la.facebook.com/gauchitoclub/",
-        "spotify": "https://open.spotify.com/artist/58gIcdW6E0jd0846aI1sVj",
-        "instagram": "https://www.instagram.com/gauchito_club/"
-      },
-      "spotify": {
-        "id": "58gIcdW6E0jd0846aI1sVj",
-        "nombre": "Gauchito Club",
-        "foto": "https://i.scdn.co/image/ab6761610000e5eb8fe3015ee301d23867e8ab04"
-      }
-    },
-    {
-      "nombre": "Aiko el Grupo",
-      "estilos": [
-        "Mestizaje/Fusión"
-      ],
-      "zona": "Andalucía",
-      "conciertos": [
-        {
-          "fecha": "2026-11-27",
-          "hora": "21:00",
-          "lugar": "Sala X",
-          "ciudad": "Sevilla",
-          "precio": "16 €",
-          "url": "https://www.conciertosengranada.es/conciertos/22144-aiko-el-grupo"
-        }
-      ],
-      "bio": "",
-      "youtube": {
-        "channelId": "UCNIRq0fKDwO8epBsKw4hLbA",
-        "url": "https://www.youtube.com/@aikoelgrupo",
-        "videos": [
-          {
-            "id": "aBfFToX9tzo",
-            "titulo": "Aiko el grupo - césped falso (visualizer)"
-          },
-          {
-            "id": "kMIOBtLsVB4",
-            "titulo": "Aiko el grupo - Suspiria (visualizer)"
-          }
-        ],
-        "enlaces": [
-          "https://aikoelgrupo.bandcamp.com/",
-          "https://music.apple.com/es/artist/aiko-el-grupo/1501338778",
-          "https://open.spotify.com/artist/0mk9dVJMJF4fanFzeZo6K1?si=75VBJQUgTXiItZRVTzNG1Q&nd=1",
-          "https://primaveralabels.com/artista/aiko-el-grupo/",
-          "https://twitter.com/aikoelgrupo",
-          "https://www.facebook.com/aikoelgrupo/",
-          "https://www.instagram.com/aikoelgrupo/"
-        ]
-      },
-      "redes_enlazadas": {
-        "bandcamp": "https://aikoelgrupo.bandcamp.com/",
-        "spotify": "https://open.spotify.com/artist/0mk9dVJMJF4fanFzeZo6K1",
-        "facebook": "https://www.facebook.com/aikoelgrupo/",
-        "instagram": "https://www.instagram.com/aikoelgrupo/"
-      },
-      "spotify": {
-        "id": "0mk9dVJMJF4fanFzeZo6K1",
-        "nombre": "Aiko el grupo",
-        "foto": "https://i.scdn.co/image/ab6761610000e5eba1e8d2251c2a083fc0ed3168"
-      }
-    },
-    {
-      "nombre": "Pastora Galván",
-      "estilos": [
-        "Flamenco/Copla"
-      ],
-      "zona": "Andalucía",
-      "conciertos": [
-        {
-          "fecha": "2026-11-27",
+          "fecha": "2026-12-19",
           "hora": "21:30",
-          "lugar": "Peña Flamenca Torres Macarena de Sevilla",
-          "ciudad": "Sevilla",
-          "url": "https://www.conciertosengranada.es/conciertos/22245-pastora-galvan"
+          "lugar": "La Lolaina",
+          "ciudad": "Nigüelas",
+          "precio": "6 €",
+          "url": "https://www.conciertosengranada.es/conciertos/130135-elsa-bhor"
         }
       ],
-      "bio": "",
+      "bio": "El próximo sábado 12 de diciembre concierto de Elsa Bhor en Taberna JJ a la hora del vermú\nEl repertorio consistirá en versiones de las temáticas de rumba, boleros y son cubano que hicieron para su disco del directo en Taberna JJ.",
       "youtube": null
     },
     {
-      "nombre": "Sara Baras",
+      "nombre": "Rancapino Chico",
       "estilos": [
         "Flamenco/Copla"
       ],
-      "zona": "Andalucía",
+      "zona": "Granada",
       "conciertos": [
         {
-          "fecha": "2026-11-27",
-          "hora": "21:00",
-          "lugar": "Auditorio Maestro Padilla",
-          "ciudad": "Almería",
-          "precio": "60-70 €",
-          "url": "https://conciertos.club/almeria/conciertos/120164-sara-baras/1795809600"
+          "fecha": "2026-12-13",
+          "hora": "19:00",
+          "lugar": "Centro Cultural Medina Elvira",
+          "ciudad": "Atarfe",
+          "precio": "20 €",
+          "url": "https://www.conciertosengranada.es/conciertos/132292-rancapino-chico"
         },
         {
-          "fecha": "2026-11-27",
-          "hora": "21:00",
-          "lugar": "Auditorio Maestro Padilla",
-          "ciudad": "Almería",
-          "precio": "60-70 €",
-          "url": "https://conciertos.club/almeria/conciertos/120164-sara-baras/1795896000"
-        }
-      ],
-      "bio": "Sara Baras Infinita es el último espectáculo de la bailaora gaditana Sara Baras\nInfinita son \" ocho miradas de mujer, ocho mujeres que nos miran, y un solo pulso encarnando Andalucía, latiendo al compás del flamenco. Un baile que no explica, que no alecciona, un baile de mujer con la única pretensión de compartir, de disfrutar juntos de una esencia, de un legado que transmite y permanece. \" \nAnteriormente, en 2025, cuando su compañía cumplió 25 años, Sara Baras presentó un espectáculo que rinde homenaje al genio por antonomasia de la guitarra, Paco de Lucía, desde el respeto, el cariño y el amor que tanto se profesaban. Así nació Vuela , un espectáculo creado para transportarnos una vez más a ese mágico mundo que sólo Sara Baras es capaz de crear. Afrontando en esta ocasión la responsabilidad de hacer tributo al genio de Algeciras, este viaje coreográfico está compuesto por 15 piezas únicas, donde cada una de ellas girará en torno a una palabra, creando así, con nuestro lenguaje flamenco, palabras en movimiento.\nVuela es un recorrido fascinante dividido en cuatro actos, cada uno de ellos teje una narrativa poderosa. Madera, que nos recuerda la fuerza de unas raíces, la calidez del ser. Mar, que nos invita a navegar en la pasión y ser como el agua. Muerte, una forma de explorar las emociones humanas desde lo más profundo. Volar, la única forma de huir sin correr, sólo dejarse llevar por la celebración y la alegría, una oportunidad que sólo la música, el baile y los sentimiento",
-      "youtube": null
-    },
-    {
-      "nombre": "El Carpeta",
-      "estilos": [
-        "Flamenco/Copla"
-      ],
-      "zona": "Andalucía",
-      "conciertos": [
-        {
-          "fecha": "2026-11-27",
-          "hora": "21:00",
-          "lugar": "Teatro Auditorio Roquetas de Mar",
-          "ciudad": "Roquetas de Mar",
-          "url": "https://conciertos.club/almeria/conciertos/131494-el-carpeta"
-        }
-      ],
-      "bio": "Celebración día internacional del flamenco 2026",
-      "youtube": null
-    },
-    {
-      "nombre": "Quintetas",
-      "estilos": [
-        "Mestizaje/Fusión"
-      ],
-      "zona": "Andalucía",
-      "conciertos": [
-        {
-          "fecha": "2026-11-27",
-          "hora": "22:00",
-          "lugar": "Port Of Spain",
-          "ciudad": "Almería",
-          "precio": "7 €",
-          "url": "https://conciertos.club/almeria/conciertos/131376-quintetas"
-        }
-      ],
-      "bio": "La formación reúne flautas, trombón, piano, contrabajo y batería en un diálogo musical dinámico y lleno de matices. Su repertorio viaja entre la elegancia de la bossa nova, la energía del boogaloo y algunos de los grandes estándares del jazz. \nFORMACIÓN \nFlautas — Pilar Romero\nTrombón — Corina Martínez\nPiano — Elena García",
-      "youtube": null
-    },
-    {
-      "nombre": "TARDEO FLAMENCO",
-      "estilos": [
-        "Flamenco/Copla"
-      ],
-      "zona": "Andalucía",
-      "conciertos": [
-        {
-          "fecha": "2026-11-27",
-          "hora": "19:00",
-          "lugar": "Long Rock Córdoba",
-          "ciudad": "Córdoba",
-          "precio": "Entrada libre",
-          "url": "https://conciertos.club/cordoba/conciertos/131621-tardeo-flamenco"
-        }
-      ],
-      "bio": "El viernes 27 de noviembre , tarde de música en directo en la que canciones conocidas cambian de piel y suenan en clave flamenca .\nAl frente estará el guitarrista Paco Navarro , acompañado por Rubén Márquez a la voz y Juan Antonio Sánchez al piano , tres músicos de la escena cordobesa.",
-      "youtube": null
-    },
-    {
-      "nombre": "Viejino + pPampram",
-      "estilos": [
-        "Mestizaje/Fusión"
-      ],
-      "zona": "Andalucía",
-      "conciertos": [
-        {
-          "fecha": "2026-11-27",
-          "hora": "22:00",
-          "lugar": "Sala M100",
-          "ciudad": "Córdoba",
-          "url": "https://conciertos.club/cordoba/conciertos/131638-viejino-ppampram"
-        }
-      ],
-      "bio": "",
-      "youtube": null
-    },
-    {
-      "nombre": "Vicky Gastelo",
-      "estilos": [
-        "Cantautores"
-      ],
-      "zona": "Andalucía",
-      "conciertos": [
-        {
-          "fecha": "2026-11-27",
-          "hora": "21:00",
-          "lugar": "The Hall",
-          "ciudad": "Málaga",
-          "url": "https://conciertos.club/malaga/conciertos/126653-vicky-gastelo"
-        }
-      ],
-      "bio": "Vicky Gastelo llega con su Tour \"Lo tuvimos todo\" a Málaga. En formato dúo, Vicky estará acompañada al piano por Iñaki García.",
-      "youtube": {
-        "channelId": "UCpx1Pp2H9FO1rmti_IxXe7Q",
-        "url": "https://www.youtube.com/@vickygastelo",
-        "videos": [
-          {
-            "id": "SRwCzgOe63I",
-            "titulo": "Lo Tuvimos Todo Vídeo Oficial "
-          },
-          {
-            "id": "oty1dmnRVqg",
-            "titulo": "Acompáñame en un día de concierto a través de este Fotodocumental."
-          }
-        ],
-        "enlaces": [
-          "http://www.vickygastelo.es",
-          "https://es-es.facebook.com/gastelo.oficial",
-          "https://twitter.com/mundogastelo",
-          "https://www.instagram.com/vicky_gastelo"
-        ]
-      },
-      "redes_enlazadas": {
-        "facebook": "https://es-es.facebook.com/gastelo.oficial",
-        "instagram": "https://www.instagram.com/vicky_gastelo"
-      }
-    },
-    {
-      "nombre": "Maria José Llergo",
-      "estilos": [
-        "Flamenco/Copla"
-      ],
-      "zona": "Andalucía",
-      "conciertos": [
-        {
-          "fecha": "2026-11-28",
+          "fecha": "2026-12-19",
           "hora": "20:00",
-          "lugar": "Teatro Maestranza",
-          "ciudad": "Sevilla",
-          "precio": "Desde 15 €",
-          "url": "https://www.conciertosengranada.es/conciertos/21675-maria-jose-llergo"
+          "lugar": "Teatro el Brillante",
+          "ciudad": "Córdoba",
+          "precio": "28 €",
+          "url": "https://conciertos.club/cordoba/conciertos/127756-rancapino-chico"
         }
       ],
-      "bio": "",
-      "youtube": {
-        "channelId": "UCPa7h01kupe1sohvmkoFk7w",
-        "url": "https://www.youtube.com/@mjllergo",
-        "videos": [
-          {
-            "id": "P_vQpTco-Aw",
-            "titulo": "María José Llergo - Espina Clavá"
-          },
-          {
-            "id": "RplRmiu17JU",
-            "titulo": "María José Llergo, El David Aguilar - Libre"
-          }
-        ],
-        "enlaces": [
-          "https://music.amazon.es/artists/B07NNQXHF3",
-          "https://music.apple.com/es/artist/mar%C3%ADa-jos%C3%A9-llergo/1445734540",
-          "https://open.spotify.com/artist/70GBRlKEGjfueop2lfdQ4Q",
-          "https://open.spotify.com/artist/70GBRlKEGjfueop2lfdQ4Q?si=Py7PxoTdTb6YrokF9vaXuw&nd=1&dlsi=80e93f59c62f4811",
-          "https://www.facebook.com/mariajose.llergosanchez",
-          "https://www.facebook.com/p/Mar%C3%ADa-Jos%C3%A9-Llergo-100058275450727/",
-          "https://www.instagram.com/mjllergo/",
-          "https://www.mariajosellergo.com/",
-          "https://www.tiktok.com/@mjllergo",
-          "https://www.tiktok.com/@mjllergo?lang=es"
-        ]
-      },
-      "redes_enlazadas": {
-        "spotify": "https://open.spotify.com/artist/70GBRlKEGjfueop2lfdQ4Q",
-        "facebook": "https://www.facebook.com/mariajose.llergosanchez",
-        "instagram": "https://www.instagram.com/mjllergo/",
-        "tiktok": "https://www.tiktok.com/@mjllergo"
-      },
-      "spotify": {
-        "id": "70GBRlKEGjfueop2lfdQ4Q",
-        "nombre": "María José Llergo",
-        "foto": "https://i.scdn.co/image/ab6761610000e5eb7c4dd7a2727f8a69dabcfa01"
-      }
-    },
-    {
-      "nombre": "Candilena",
-      "estilos": [
-        "Folk"
-      ],
-      "zona": "Andalucía",
-      "conciertos": [
-        {
-          "fecha": "2026-11-28",
-          "hora": "20:30",
-          "lugar": "Teatro Apolo de Almería",
-          "ciudad": "Almería",
-          "precio": "15 €",
-          "url": "https://conciertos.club/almeria/conciertos/126070-candilena"
-        }
-      ],
-      "bio": "El próximo 28 de noviembre, el Teatro Apolo de Almería acogerá el nuevo espectáculo de Candilena: \"Al fin y al Cabo de Gata\".\nEl corazón de la noche latirá con un emocionante  homenaje al folklore y a las raíces almerienses.",
-      "youtube": {
-        "channelId": "UC7ouoHCXzbMIEQeG6yZwPOQ",
-        "url": "https://www.youtube.com/@CandilenaMusica",
-        "videos": [
-          {
-            "id": "6m_YCx-Eftc",
-            "titulo": "Candilena - Al fin y al Cabo de Gata | Acústico (5/5)"
-          },
-          {
-            "id": "W9IfN_8mWb0",
-            "titulo": "Candilena - Crisálida | Acústico (4/5)"
-          }
-        ],
-        "enlaces": [
-          "https://open.spotify.com/intl-es/artist/7i4KU9Yy8CWAhwXIB8anQn?si=4gm21DDERoK0wIAdCnKUfg",
-          "https://www.candilena.com/tienda",
-          "https://www.facebook.com/candilenamusica",
-          "https://www.instagram.com/candilenamusica"
-        ]
-      },
-      "redes_enlazadas": {
-        "facebook": "https://www.facebook.com/candilenamusica",
-        "instagram": "https://www.instagram.com/candilenamusica"
-      }
-    },
-    {
-      "nombre": "Consuelo Haldón",
-      "estilos": [
-        "Flamenco/Copla"
-      ],
-      "zona": "Andalucía",
-      "conciertos": [
-        {
-          "fecha": "2026-11-29",
-          "hora": "16:00",
-          "lugar": "Peña Flamenca Torres Macarena de Sevilla",
-          "ciudad": "Sevilla",
-          "precio": "Entrada libre",
-          "url": "https://www.conciertosengranada.es/conciertos/22243-consuelo-haldon"
-        }
-      ],
-      "bio": "",
+      "bio": "RANCAPINO CHICO - EL CANTE POR NAVIDAD - Atarfe en CENTRO CULTURAL MEDINA ELVIRA",
       "youtube": null
     },
     {
-      "nombre": "María Peláe",
-      "estilos": [
-        "Cantautores"
-      ],
-      "zona": "Andalucía",
-      "conciertos": [
-        {
-          "fecha": "2026-11-29",
-          "hora": "19:00",
-          "lugar": "Teatro Villamarta",
-          "ciudad": "Jerez de la Frontera",
-          "precio": "30 €",
-          "url": "https://conciertos.club/cadiz/conciertos/126737-maria-pelae"
-        }
-      ],
-      "bio": "Guitarra y voz: María Peláe\nBatería: Antonio Bravo\nGuitarras eléctrica y flamenca: Ohad Levy\nBailaora: Marina Perea\nCoros, palmas y jaleos: Elena Ollero y Marina Perea\nMaría Peláe llega a los escenarios con sus canciones navideñas.",
-      "youtube": null
-    },
-    {
-      "nombre": "Port of Kumbia",
+      "nombre": "Sabe a Venezuela",
       "estilos": [
         "Música Latina"
       ],
-      "zona": "Andalucía",
+      "zona": "Granada",
       "conciertos": [
         {
-          "fecha": "2026-11-29",
-          "hora": "21:00",
-          "lugar": "La Polivalente",
-          "ciudad": "Málaga",
-          "precio": "8 €",
-          "url": "https://conciertos.club/malaga/conciertos/131718-port-of-kumbia"
-        }
-      ],
-      "bio": "Cumbia Colombiana",
-      "youtube": null
-    },
-    {
-      "nombre": "Andy",
-      "estilos": [
-        "Mestizaje/Fusión"
-      ],
-      "zona": "Andalucía",
-      "conciertos": [
-        {
-          "fecha": "2026-12-01",
-          "hora": "18:00",
-          "lugar": "Fundación Cajasol",
-          "ciudad": "Sevilla",
-          "precio": "Entrada libre. Por invitación",
-          "url": "https://www.conciertosengranada.es/conciertos/22248-andy"
-        }
-      ],
-      "bio": "",
-      "youtube": null
-    },
-    {
-      "nombre": "Salma",
-      "estilos": [
-        "Mestizaje/Fusión"
-      ],
-      "zona": "Andalucía",
-      "conciertos": [
-        {
-          "fecha": "2026-12-03",
-          "hora": "20:00",
-          "lugar": "Sala Trinchera",
-          "ciudad": "Málaga",
-          "precio": "22,25 €",
-          "url": "https://conciertos.club/malaga/conciertos/126698-salma"
-        }
-      ],
-      "bio": "SALMA llega a Málaga para presentar su nuevo EP Mal Corte, un trabajo de seis canciones donde predomina la pasión, el dramatismo y el desamor como sentimientos vertebradores de las composicio\nSalma es una artista malagueña que, más allá de los programas en los que ha participado, lleva formándose tanto en guitarra flamenca como en canto desde los 8 años, teniendo ahora 23. Ha crecido en peñas flamencas y rodeada de mujeres fuertes, de las que ha aprendido el coraje y la sensibilidad que a día de hoy le caracterizan. Compagina su carrera como artista con su carrera como compositora, en la que este último año ha trabajado con artistas MUY grandes, haciendo canciones que poco a poco irán saliendo a la luz.\nEn Mal Corte, las canciones son muy diferentes entre ellas, reuniendo así una variedad de géneros que su flamenco natural unifica, dando así coherencia al EP. Podemos encontrar desde jotas, hasta corridos tumbaos, pasando por alegrias, composiciones más pop, producciones urbanas y evidentemente flamenco. Después de Sangre de Cobarde, su primer disco (Noviembre ‘24), Salma ha vuelto muy fuerte este 2026 con este EP y la colaboración estelar con Lola Indigo, Lia Kali y Queralt Lahoz.",
-      "youtube": {
-        "channelId": "UCsiSY7pvCKTcaFymKJ3WFcA",
-        "url": "https://www.youtube.com/@salmaglz",
-        "videos": [
-          {
-            "id": "pODOczEWeqI",
-            "titulo": "Salma - Turista (Video Oficial)"
-          },
-          {
-            "id": "rB-Mo7p1O1w",
-            "titulo": "Salma, Fátima Campo - Su Mejor Versión ft. Fátima Campo  (Video Oficial)"
-          }
-        ],
-        "enlaces": [
-          "http://www.facebook.com/salmagonz",
-          "http://www.instagram.com/salmaglz",
-          "http://www.twitter.com/salmaglz",
-          "https://itunes.apple.com/mx/artist/salma/1024147880?l=en",
-          "https://open.spotify.com/artist/5kT96PWNMl0164QMytMqc0?si=nLWaVjjrQUKK66Q207m0Rw",
-          "https://salmamusic.mx/",
-          "https://www.facebook.com/salmaglz",
-          "https://www.instagram.com/salmaglz",
-          "https://www.tiktok.com/@salmaglzn",
-          "https://www.tiktok.com/@salmaglzn?lang=en",
-          "https://www.twitter.com/salmaglz"
-        ]
-      },
-      "redes_enlazadas": {
-        "facebook": "http://www.facebook.com/salmagonz",
-        "instagram": "http://www.instagram.com/salmaglz",
-        "spotify": "https://open.spotify.com/artist/5kT96PWNMl0164QMytMqc0",
-        "tiktok": "https://www.tiktok.com/@salmaglzn"
-      },
-      "spotify": {
-        "id": "5kT96PWNMl0164QMytMqc0",
-        "nombre": "Salma",
-        "foto": "https://i.scdn.co/image/ab6761610000e5eb3618e239ca9899a64dbdec81"
-      }
-    },
-    {
-      "nombre": "GOZOS DICIEMBRE-GOSPEL CHRISTMAS CON REBECA RODS Y BLACK LIGHT GOSPEL CHOIR",
-      "estilos": [
-        "Folk"
-      ],
-      "zona": "Andalucía",
-      "conciertos": [
-        {
-          "fecha": "2026-12-04",
-          "hora": "20:00",
-          "lugar": "Fundación Cajasol",
-          "ciudad": "Sevilla",
-          "url": "https://www.conciertosengranada.es/conciertos/22249-gozos-diciembre-gospel-christmas-con-rebeca-rods-y-black-light-gospel-choir"
-        }
-      ],
-      "bio": "",
-      "youtube": null
-    },
-    {
-      "nombre": "María del Tango",
-      "estilos": [
-        "Mestizaje/Fusión"
-      ],
-      "zona": "Andalucía",
-      "conciertos": [
-        {
-          "fecha": "2026-12-04",
+          "fecha": "2026-12-18",
           "hora": "21:30",
-          "lugar": "Malandar Music Club",
-          "ciudad": "Sevilla",
+          "lugar": "Sala Riff",
+          "ciudad": "Armilla",
           "precio": "20 €",
-          "url": "https://www.conciertosengranada.es/conciertos/21382-maria-del-tango"
+          "url": "https://www.conciertosengranada.es/conciertos/130985-sabe-a-venezuela"
         }
       ],
-      "bio": "",
-      "youtube": {
-        "channelId": "UC-B0yhnhei_NZQh5bJl1CWA",
-        "url": "https://www.youtube.com/@mariadeltango",
-        "videos": [
-          {
-            "id": "4EXybLudtMg",
-            "titulo": "María del Tango - Mi Tierra Santa (Vídeo Oficial)"
-          },
-          {
-            "id": "-7qrI_oTqZQ",
-            "titulo": "María del Tango - Rumba Del Porvenir (Vídeo Oficial)"
-          }
-        ],
-        "enlaces": [
-          "https://acortar.link/BYfJHt",
-          "https://calupeache.com/",
-          "https://music.amazon.es/artists/B07TS4SF7M/mar%C3%ADa-del-tango",
-          "https://music.apple.com/es/artist/mar%C3%ADa-del-tango/1470945497",
-          "https://open.spotify.com/artist/3Sj2eDMpmDWqmqIOtWyVEU?si=jqAJhw-MTm2N7nNkuhHUjg",
-          "https://open.spotify.com/intl-es/artist/3Sj2eDMpmDWqmqIOtWyVEU",
-          "https://open.spotify.com/playlist/1KQ4zwb5vb3X3uvclNcowl?si=Q1kGnIftRli0201Utl0Kyg&utm_source=whatsapp&pi=FMM5Bk8lQ36Q3",
-          "https://www.facebook.com/maria.garciamartinez.9889",
-          "https://www.instagram.com/isadelacalle.photography/",
-          "https://www.instagram.com/mariadeltango/",
-          "https://www.mariadeltango.com/",
-          "https://www.mariadeltango.com/tienda",
-          "https://www.tiktok.com/@mariadeltangomusic"
-        ]
-      },
-      "redes_enlazadas": {
-        "spotify": "https://open.spotify.com/artist/3Sj2eDMpmDWqmqIOtWyVEU",
-        "facebook": "https://www.facebook.com/maria.garciamartinez.9889",
-        "instagram": "https://www.instagram.com/isadelacalle.photography/",
-        "tiktok": "https://www.tiktok.com/@mariadeltangomusic"
-      },
-      "spotify": {
-        "id": "3Sj2eDMpmDWqmqIOtWyVEU",
-        "nombre": "María del Tango",
-        "foto": "https://i.scdn.co/image/ab6761610000e5ebda41f63a4a271419e426abb1"
-      }
-    },
-    {
-      "nombre": "CHANWEI + EL GREMIO + Balkan Fun Live Session",
-      "estilos": [
-        "Mestizaje/Fusión"
-      ],
-      "zona": "Andalucía",
-      "conciertos": [
-        {
-          "fecha": "2026-12-04",
-          "hora": "20:00",
-          "lugar": "La Cochera Cabaret",
-          "ciudad": "Málaga",
-          "precio": "15 €",
-          "url": "https://conciertos.club/malaga/conciertos/131697-chanwei-el-gremio-balkan-fun-live-session"
-        }
-      ],
-      "bio": "Chanwei: Un paseo por las calles de Andalucía donde el flamenco y la música latinoamericana dan refugio a cualquier género para abrir nuevos caminos. La banda estará presentando su primer disco “Matah la Hambre”.\nEl Gremio: la banda se autodefine como un conjunto de músicos con formación profesional, que exploran distintos estilos (desde el jazz y el flamenco hasta el clásico) y experimentan con instrumentos acústicos y electrónicos, garantizando una experiencia sonora inaudita. Una de sus principales señas de identidad es la versatilidad. Es habitual que sus componentes cambien de rol durante sus actuaciones, aportando una gran variedad de timbres y texturas. \nBalkan Fun Live Session: Los músicos de ambas bandas subirán al escenario y tocarán un repertorio de temas de música balcánica.",
+      "bio": "Gaitas",
       "youtube": null
     },
     {
-      "nombre": "Pitingo",
+      "nombre": "GUAY NOT",
+      "estilos": [
+        "Pop Latino"
+      ],
+      "zona": "Granada",
+      "conciertos": [
+        {
+          "fecha": "2026-12-18",
+          "hora": "23:59",
+          "lugar": "Sala Premier",
+          "ciudad": "Granada",
+          "precio": "Entrada libre",
+          "url": "https://www.conciertosengranada.es/conciertos/132504-guay-not"
+        }
+      ],
+      "bio": "",
+      "youtube": null
+    },
+    {
+      "nombre": "Amparo Sánchez y Mane Ferret",
+      "estilos": [
+        "Mestizaje/Fusión"
+      ],
+      "zona": "Granada",
+      "conciertos": [
+        {
+          "fecha": "2026-12-19",
+          "hora": "21:00",
+          "lugar": "JJ Taberna",
+          "ciudad": "Granada",
+          "precio": "10 €",
+          "url": "https://www.conciertosengranada.es/conciertos/125405-amparo-sanchez-y-mane-ferret"
+        }
+      ],
+      "bio": "Amparo Sánchez y Mane Ferret juntas en Granada.\nUna noche inolvidable de Son, Rumba, Canción de autor, Bolero....",
+      "youtube": null
+    },
+    {
+      "nombre": "Jasiel Nahin",
       "estilos": [
         "Flamenco/Copla"
       ],
@@ -897,32 +220,31 @@
       "conciertos": [
         {
           "fecha": "2026-12-04",
-          "hora": "21:00",
-          "lugar": "Teatro Lope de Vega",
-          "ciudad": "Vélez-Málaga",
-          "precio": "33 €",
-          "url": "https://conciertos.club/malaga/conciertos/126720-pitingo"
+          "hora": "21:30",
+          "lugar": "Peña Flamenca Torres Macarena de Sevilla",
+          "ciudad": "Sevilla",
+          "url": "https://www.conciertosengranada.es/conciertos/22300-jasiel-nahin"
         }
       ],
-      "bio": "Navidades del Mundo es el nuevo espectáculo de Pitingo, una gran producción musical y visual que celebra las distintas formas de vivir la Navidad alrededor del planeta.\nDesde su raíz gitana, Pitingo propone un viaje por sonidos, culturas y tradiciones, acompañado por una gran banda de artistas de diferentes procedencias. Un encuentro donde conviven la fe, la familia, la esperanza, la alegría y la emoción.\nNavidades del Mundo reúne voces, ritmos y talentos llegados de diferentes partes del mundo para crear una experiencia para todos los públicos: una noche sin fronteras en la que la música une lo que nos hace diferentes y celebra todo lo que compartimos.",
+      "bio": "",
       "youtube": null
     },
     {
-      "nombre": "El Cebri",
+      "nombre": "Flamencas x Navidad",
       "estilos": [
-        "Mestizaje/Fusión"
+        "Flamenco/Copla"
       ],
       "zona": "Andalucía",
       "conciertos": [
         {
-          "fecha": "2026-12-04",
-          "hora": "22:00",
-          "lugar": "Sala Marte",
-          "ciudad": "Málaga",
-          "url": "https://conciertos.club/malaga/conciertos/126652-el-cebri"
+          "fecha": "2026-12-05",
+          "hora": "16:00",
+          "lugar": "Peña Flamenca Torres Macarena de Sevilla",
+          "ciudad": "Sevilla",
+          "url": "https://www.conciertosengranada.es/conciertos/22301-flamencas-x-navidad"
         }
       ],
-      "bio": "ÚLTIMO CONCIERTO DE LA GIRA DEL PRIMER DISCO DE EL CEBRI\nEl Cebri es uno de los nuevos talentos del mestizaje andaluz, un artista que crea un sonido propio en el que conviven el alma del flamenco, la energía del rock, el groove del funk y la alegría del latin.\nVuelve a Málaga a cerrar su gira Soñador.",
+      "bio": "",
       "youtube": null
     },
     {
@@ -933,13 +255,6 @@
       "zona": "Andalucía",
       "conciertos": [
         {
-          "fecha": "2026-11-28",
-          "hora": "21:00",
-          "lugar": "Teatro Flumen",
-          "ciudad": "Valencia",
-          "url": "https://conciertos.club/valencia/conciertos/120431-gonzalo-hermida"
-        },
-        {
           "fecha": "2026-12-05",
           "hora": "21:30",
           "lugar": "Sala M100",
@@ -947,7 +262,26 @@
           "url": "https://conciertos.club/cordoba/conciertos/116698-gonzalo-hermida"
         }
       ],
-      "bio": "Gonzalo Hermida el próximo 28 de noviembre 2026 en el Teatro Flumen de Valencia.",
+      "bio": "El cantante y compositor gaditano Gonzalo Hermida llega a Córdoba con su nueva gira , un directo cargado de emoción, cercanía y canciones que ya forman parte de la nueva generación del pop español.",
+      "youtube": null
+    },
+    {
+      "nombre": "Kiki Morente & Lagartija Nick - Omega 30ª Aniversario",
+      "estilos": [
+        "Flamenco/Copla"
+      ],
+      "zona": "Andalucía",
+      "conciertos": [
+        {
+          "fecha": "2026-12-06",
+          "hora": "19:00",
+          "lugar": "Teatro Maestranza",
+          "ciudad": "Sevilla",
+          "precio": "Desde 18 €",
+          "url": "https://www.conciertosengranada.es/conciertos/21676-kiki-morente-lagartija-nick-omega-30-ordf-aniversario"
+        }
+      ],
+      "bio": "",
       "youtube": null
     },
     {
@@ -989,8 +323,28 @@
       "youtube": null
     },
     {
+      "nombre": "Estrella Morente",
+      "estilos": [
+        "Flamenco/Copla"
+      ],
+      "zona": "Andalucía",
+      "conciertos": [
+        {
+          "fecha": "2026-12-07",
+          "hora": "20:00",
+          "lugar": "Fundación Cajasol",
+          "ciudad": "Sevilla",
+          "precio": "12 €",
+          "url": "https://www.conciertosengranada.es/conciertos/22250-estrella-morente"
+        }
+      ],
+      "bio": "",
+      "youtube": null
+    },
+    {
       "nombre": "Zambomba flamenca",
       "estilos": [
+        "Cantautores",
         "Flamenco/Copla"
       ],
       "zona": "Andalucía",
@@ -1002,6 +356,14 @@
           "ciudad": "Almería",
           "precio": "22 €",
           "url": "https://conciertos.club/almeria/conciertos/131514-zambomba-flamenca"
+        },
+        {
+          "fecha": "2026-12-10",
+          "hora": "19:00",
+          "lugar": "Auditorio Edgar Neville",
+          "ciudad": "Málaga",
+          "precio": "15 €",
+          "url": "https://conciertos.club/malaga/conciertos/131888-encarni-navarro-zambomba-flamenca"
         },
         {
           "fecha": "2026-12-11",
@@ -1023,7 +385,25 @@
       "youtube": null
     },
     {
-      "nombre": "Así canta Jerez en Navidad",
+      "nombre": "Astola",
+      "estilos": [
+        "Mestizaje/Fusión"
+      ],
+      "zona": "Andalucía",
+      "conciertos": [
+        {
+          "fecha": "2026-12-08",
+          "hora": "20:00",
+          "lugar": "Cartuja Center Cite",
+          "ciudad": "Sevilla",
+          "url": "https://www.conciertosengranada.es/conciertos/22196-astola"
+        }
+      ],
+      "bio": "",
+      "youtube": null
+    },
+    {
+      "nombre": "Coro de la Hermandad del Rocío de Sevilla",
       "estilos": [
         "Flamenco/Copla"
       ],
@@ -1032,21 +412,13 @@
         {
           "fecha": "2026-12-09",
           "hora": "20:00",
-          "lugar": "Gran Teatro de Córdoba",
-          "ciudad": "Córdoba",
-          "precio": "40 €",
-          "url": "https://conciertos.club/cordoba/conciertos/131622-asi-canta-jerez-en-navidad"
-        },
-        {
-          "fecha": "2026-12-11",
-          "hora": "21:00",
-          "lugar": "Palacio de Deportes José María Martín Carpena",
-          "ciudad": "Málaga",
-          "precio": "38,50 €",
-          "url": "https://conciertos.club/malaga/conciertos/126709-asi-canta-jerez-en-navidad"
+          "lugar": "Fundación Cajasol",
+          "ciudad": "Sevilla",
+          "precio": "12 €",
+          "url": "https://www.conciertosengranada.es/conciertos/22251-coro-de-la-hermandad-del-rocio-de-sevilla"
         }
       ],
-      "bio": "Así canta Jerez en Navidad Espectáculo de Zambomba Navideña Típica Jerezana.\nAsí Canta Jerez en Navidad celebra en 2026 su 15º aniversario consolidándose como un espectáculo que recoge la esencia más pura y arraigada de las fiestas navideñas en Jerez de la Frontera, donde el flamenco se convierte en el vehículo principal de celebración, tradición y encuentro.\nA través de villancicos flamencos, zambombas y cantes tradicionales, el público es invitado a sumergirse en un ambiente cálido y festivo, donde la espontaneidad, el compás y la emoción colectiva son protagonistas. Palmas, guitarras, percusión y coros envuelven cada interpretación, recreando la atmósfera única de las celebraciones populares en los patios y calles de Jerez.\nLos niños del barrio de Santiago, cuna del cante flamenco e hijos de los artistas más significativos de esta tierra como Niño Jero, Diego Carrasco, Tío Borrico, El Sordera, se unen para traer una de las fiestas populares con más encanto de la navidad andaluza.",
+      "bio": "",
       "youtube": null
     },
     {
@@ -1066,6 +438,44 @@
         }
       ],
       "bio": "Tomatito Tomatito se ha convertido en solista de máxima relevancia dentro del ámbito de la guitarra flamenca. Su forma de abordar tanto los palos sobrios como los festivos sacan a relucir una sensibilidad sin precedentes y un don interpretativo fuera de lo común. Una personalidad extraordinariamente carismática y un compromiso continuo con el desarrollo y la difusión del flamenco a nivel mundial le han permitido ganar el reconocimiento más que merecido, no sólo en el área musical sino también en el mundo del cine, el teatro y el arte.",
+      "youtube": null
+    },
+    {
+      "nombre": "Encarni Navarro",
+      "estilos": [
+        "Cantautores"
+      ],
+      "zona": "Andalucía",
+      "conciertos": [
+        {
+          "fecha": "2026-12-10",
+          "hora": "19:00",
+          "lugar": "Auditorio Edgar Neville",
+          "ciudad": "Málaga",
+          "precio": "15 €",
+          "url": "https://conciertos.club/malaga/conciertos/131888-encarni-navarro-zambomba-flamenca"
+        }
+      ],
+      "bio": "Zambombá solidaria de Encarni Navarro a beneficio del Centro de Acogida de personas sin hogar de San Juan de Dios en Málaga.",
+      "youtube": null
+    },
+    {
+      "nombre": "Argentina",
+      "estilos": [
+        "Flamenco/Copla"
+      ],
+      "zona": "Andalucía",
+      "conciertos": [
+        {
+          "fecha": "2026-12-11",
+          "hora": "20:00",
+          "lugar": "Fundación Cajasol",
+          "ciudad": "Sevilla",
+          "precio": "12 €",
+          "url": "https://www.conciertosengranada.es/conciertos/22252-argentina"
+        }
+      ],
+      "bio": "",
       "youtube": null
     },
     {
@@ -1133,13 +543,6 @@
       "zona": "Andalucía",
       "conciertos": [
         {
-          "fecha": "2026-11-26",
-          "hora": "21:00",
-          "lugar": "La 2 de Apolo",
-          "ciudad": "Barcelona",
-          "url": "https://conciertos.club/barcelona/conciertos/116908-muerdo"
-        },
-        {
           "fecha": "2026-12-11",
           "hora": "20:00",
           "lugar": "Teatro Echegaray",
@@ -1190,638 +593,91 @@
       "youtube": null
     },
     {
-      "nombre": "Juntos: Jorge Medina y Josi Cuen",
-      "estilos": [
-        "Pop Latino"
-      ],
-      "zona": "España",
-      "conciertos": [
-        {
-          "fecha": "2026-11-26",
-          "hora": "20:00",
-          "lugar": "Movistar Arena",
-          "ciudad": "Madrid",
-          "url": "https://conciertos.club/madrid/conciertos/124605-juntos-jorge-medina-y-josi-cuen"
-        }
-      ],
-      "bio": "Jorge Medina y Josi Cuen, unidos bajo el nombre JUNTOS, llevan más de un año llenando los recintos más grandes de México y Estados Unidos con La Máquina del Tiempo Tour. Arena Monterrey, Auditorio Telmex, Auditorio Nacional. Miles de entradas vendidas. Noches que no se repiten.\nAhora JUNTOS cruzan el Atlántico por primera vez. Madrid, única fecha, no es una parada más: es la primera cita de toda Europa. Una sola noche para vivir en directo dos de las voces más queridas del regional mexicano.",
-      "youtube": null
-    },
-    {
-      "nombre": "Félis",
-      "estilos": [
-        "Cantautores"
-      ],
-      "zona": "España",
-      "conciertos": [
-        {
-          "fecha": "2026-11-26",
-          "hora": "21:00",
-          "lugar": "Sala Vesta",
-          "ciudad": "Madrid",
-          "url": "https://conciertos.club/madrid/conciertos/129168-felis"
-        }
-      ],
-      "bio": "Félis presentará su primer álbum, \"A los locos que nos dejen soñar\", por primera vez en directo el próximo 26 de noviembre en la Sala Vesta, en Madrid.\nSu música combina el pop-rock, canción de autor, mucha sensibilidad en sus letras y en su voz, y una producción con sonidos actuales, acumulando más de un millón de reproducciones en plataformas digitales.\nTras su paso por La Voz y su reciente condición de semifinalista del concurso Suena Madrid, celebrado en La Sala Movistar Arena, Félis continúa consolidando un proyecto artístico con identidad propia, basado en canciones originales, una cuidada propuesta escénica y una conexión muy especial con el público.",
-      "youtube": null
-    },
-    {
-      "nombre": "LOVELETTER & ELVIRA DEL ROCIO",
-      "estilos": [
-        "Cantautores"
-      ],
-      "zona": "España",
-      "conciertos": [
-        {
-          "fecha": "2026-11-26",
-          "hora": "21:30",
-          "lugar": "Fulanita de Tal",
-          "ciudad": "Madrid",
-          "url": "https://conciertos.club/madrid/conciertos/129167-loveletter-elvira-del-rocio"
-        }
-      ],
-      "bio": "Loveletter y Elvira del Rocío presentan Sueño de otoño, un concierto que invita a adentrarse en un universo de cuento.\nDos propuestas que se encuentran en un mismo imaginario fantástico, cada una con su propia forma de hechizar: Loveletter, desde una sensibilidad luminosa y festiva; Elvira del Rocío, con un magnetismo enigmático y cautivador.",
-      "youtube": null
-    },
-    {
-      "nombre": "Levi.SCT",
-      "estilos": [
-        "Mestizaje/Fusión"
-      ],
-      "zona": "España",
-      "conciertos": [
-        {
-          "fecha": "2026-11-26",
-          "hora": "20:00",
-          "lugar": "La Rambleta",
-          "ciudad": "Valencia",
-          "url": "https://conciertos.club/valencia/conciertos/127370-levi-sct"
-        }
-      ],
-      "bio": "LEVI.SCT (Levi Schechtmann, n. 1999) es un pianista alemán que trasciende los géneros y está redefiniendo la experiencia del concierto clásico. Fusiona la profundidad emocional de los compositores de música clásica con la energía cruda del hip-hop y el house. Actuando bajo su nombre artístico LEVI.SCT, él está a la vanguardia de una nueva ola de artistas que hacen que la música clásica sea relevante y electrizante.",
-      "youtube": null
-    },
-    {
-      "nombre": "Anna Andreu",
-      "estilos": [
-        "Folk"
-      ],
-      "zona": "España",
-      "conciertos": [
-        {
-          "fecha": "2026-11-26",
-          "hora": "20:00",
-          "lugar": "Sala Russafa",
-          "ciudad": "Valencia",
-          "url": "https://conciertos.club/valencia/conciertos/127542-anna-andreu"
-        }
-      ],
-      "bio": "CAL FER MÉS IMMENS EL CEL: l'última vigília (Final de gira a València)",
-      "youtube": null
-    },
-    {
-      "nombre": "La Plazuela",
-      "estilos": [
-        "Mestizaje/Fusión"
-      ],
-      "zona": "España",
-      "conciertos": [
-        {
-          "fecha": "2026-11-27",
-          "hora": "21:00",
-          "lugar": "Movistar Arena",
-          "ciudad": "Madrid",
-          "precio": "37,40 €",
-          "url": "https://conciertos.club/madrid/conciertos/109825-la-plazuela"
-        }
-      ],
-      "bio": "La Plazuela",
-      "youtube": null
-    },
-    {
-      "nombre": "María Jaume",
-      "estilos": [
-        "Cantautores"
-      ],
-      "zona": "España",
-      "conciertos": [
-        {
-          "fecha": "2026-11-27",
-          "hora": "19:30",
-          "lugar": "Apolo",
-          "ciudad": "Barcelona",
-          "url": "https://conciertos.club/barcelona/conciertos/130903-maria-jaume"
-        }
-      ],
-      "bio": "Maria Jaume \"Sant Domingo Forever Tour\" \nMaria Jaume ha cautivado al público con su propuesta de pop-indie electrónico, combinando estilos con elegancia y sin prejuicios. Con un universo lírico lleno de ironía que sabe transmitir como nadie y con una voz única y personalidad magnética, en 2026, Maria Jaume presenta nuevo disco y nueva gira, \" Sant Domingo Forever Tour \", con una puesta en escena que sumerge al público en su realismo mágico mediterráneo.",
-      "youtube": null
-    },
-    {
-      "nombre": "O'Funk'illo",
-      "estilos": [
-        "Mestizaje/Fusión"
-      ],
-      "zona": "España",
-      "conciertos": [
-        {
-          "fecha": "2026-11-27",
-          "hora": "21:00",
-          "lugar": "Salamandra",
-          "ciudad": "L'Hospitalet de Llobregat",
-          "precio": "18 €",
-          "url": "https://conciertos.club/barcelona/conciertos/121356-o-funk-illo"
-        }
-      ],
-      "bio": "O'Funk'illo O'Funk'illo es una banda de \"Funky Andaluz Embrutessío\" liderada por el cantante Andreas Lutz y el extraordinario bajista Pepe Bao que comenzó como trío, posteriormente fue dúo y actualmente actúan en modo tropa.\nCuentan con 6 álbumes editados, su última grabación data de 2019, 'Ofunkilloterapia', que contenía entre otras canciones una divertida parodia del 'Stayin´Alive' ('Tengo que madurar') de The Bee Gees. \nEn directo son una barbaridad que en escenarios grandes se crece.",
-      "youtube": null
-    },
-    {
-      "nombre": "Alma de Boquerón",
-      "estilos": [
-        "Mestizaje/Fusión"
-      ],
-      "zona": "España",
-      "conciertos": [
-        {
-          "fecha": "2026-11-27",
-          "hora": "21:00",
-          "lugar": "Almo2bar",
-          "ciudad": "Barcelona",
-          "precio": "12 €",
-          "url": "https://conciertos.club/barcelona/conciertos/130792-alma-de-boqueron"
-        }
-      ],
-      "bio": "Alma de Boquerón de vuelta al Almo2bar",
-      "youtube": null
-    },
-    {
-      "nombre": "PAPA ORBE & SALSA BOOGALOO SYNDICATE",
+      "nombre": "Salsa Jam",
       "estilos": [
         "Música Latina"
       ],
-      "zona": "España",
+      "zona": "Andalucía",
       "conciertos": [
         {
-          "fecha": "2026-11-27",
+          "fecha": "2026-12-17",
           "hora": "22:00",
-          "lugar": "Marula Café",
-          "ciudad": "Barcelona",
-          "precio": "10 €",
-          "url": "https://conciertos.club/barcelona/conciertos/130802-papa-orbe-salsa-boogaloo-syndicate"
+          "lugar": "Port Of Spain",
+          "ciudad": "Almería",
+          "precio": "Entrada libre",
+          "url": "https://conciertos.club/almeria/conciertos/131393-salsa-jam"
         }
       ],
-      "bio": "PAPA ORBE & SALSA BOOGALOO SYNDICATE EN MARULA CAFÉ\nEl viernes 27 de noviembre, Papa Orbe & Salsa Boogaloo Syndicate vuelve al Marula Café con una potente formación de trece músicos y un espectáculo pensado para disfrutar, bailar y dejarse llevar por el ritmo.\nLa orquesta reúne a músicos de amplia trayectoria, con experiencias junto a grandes nombres de la música latina como Joe Bataan, Eddie Palmieri, Lebron Brothers, Jimmy Bosh, Andy Montañez, Totó La Momposina y Los Científicos del Sabor, entre otros.\nSobre el escenario, una Big Band salsera que combina una sección de metales contundente, percusión vibrante, vibráfono y todo el sabor de la salsa y el boogaloo.",
+      "bio": "Chévere Music Group presenta una nueva temporada de SALSA JAM \nUna cita mensual donde la música se hace EN VIVO, donde la improvisación manda y donde cada noche puede convertirse en una auténtica descarga.\nSalsa brava Latin Jazz Percusión y descarga Y lo más importante… ¡LA JAM ESTÁ ABIERTA! Si eres músico, cantante o instrumentista y quieres participar, trae tu instrumento, tu voz y tus ganas de compartir escenario. Y si lo tuyo es bailar y disfrutar… ¡también eres parte de la Jam!",
       "youtube": null
     },
     {
-      "nombre": "Los Ganglios",
-      "estilos": [
-        "Mestizaje/Fusión"
-      ],
-      "zona": "España",
-      "conciertos": [
-        {
-          "fecha": "2026-11-27",
-          "hora": "21:30",
-          "lugar": "Sala Jerusalem",
-          "ciudad": "Valencia",
-          "precio": "17 €",
-          "url": "https://conciertos.club/valencia/conciertos/127515-los-ganglios"
-        }
-      ],
-      "bio": "Los Ganglios",
-      "youtube": null
-    },
-    {
-      "nombre": "7 lunas",
+      "nombre": "Así canta Jerez en Navidad",
       "estilos": [
         "Flamenco/Copla"
       ],
-      "zona": "España",
+      "zona": "Andalucía",
       "conciertos": [
         {
-          "fecha": "2026-11-27",
-          "hora": "20:30",
-          "lugar": "Cresol 66",
-          "ciudad": "Pedreguer",
-          "url": "https://conciertos.club/alicante/conciertos/131673-7-lunas"
-        }
-      ],
-      "bio": "",
-      "youtube": null
-    },
-    {
-      "nombre": "Orina",
-      "estilos": [
-        "Mestizaje/Fusión"
-      ],
-      "zona": "España",
-      "conciertos": [
-        {
-          "fecha": "2026-11-27",
-          "hora": "21:00",
-          "lugar": "El Bunker",
-          "ciudad": "Alicante",
-          "url": "https://conciertos.club/alicante/conciertos/131060-orina"
-        },
-        {
-          "fecha": "2026-12-05",
-          "hora": "20:30",
-          "lugar": "La Lata de Bombillas",
-          "ciudad": "Zaragoza",
-          "precio": "12,89 €",
-          "url": "https://conciertos.club/zaragoza/conciertos/130397-orina-silitia"
-        }
-      ],
-      "bio": "Orina Orina se forma en Málaga, en 2019, entre cervezas y viajes al baño. Tras un año complicado para el rock de pegarse, en 2021 empiezan a dar conciertos.\nTras curtirse en salas e importantes festivales como Canela Party o Monkey Week. y publicar un Ep y varios singles auto-editados, en 2025 llega Mea Culpa, el primer LP de la banda malagueña, editado por el sello Desorden Sonoro. Un disco lleno de costumbrismo y denuncia social desde la sátira y la ironía, donde una lírica desbordante se desliza sobre la siempre ecléctica, bailable y contundente música de la banda, donde cabe de todo, rock, post punk, funk, hip hop, latino…\nHan compartido escenario con importantes y dispares artistas como Triángulo de Amor Bizarro, Sistema de Entretenimiento, La Plazuela, Belako, Tijeritas, Las manos de Filipi o Sandré.",
-      "youtube": null
-    },
-    {
-      "nombre": "Cristina Len",
-      "estilos": [
-        "Folk"
-      ],
-      "zona": "España",
-      "conciertos": [
-        {
-          "fecha": "2026-11-27",
-          "hora": "21:00",
-          "lugar": "Sala Creedence",
-          "ciudad": "Zaragoza",
-          "url": "https://conciertos.club/zaragoza/conciertos/130345-cristina-len"
-        }
-      ],
-      "bio": "Cristina Len La música de Cristina Len combina raíz y electrónica, mezclando tradición y presente con una mirada actual.\nTras su primer álbum TMLM (Todo menos la muerte) (2024), un viaje emocional donde la pérdida y el deseo se transformaban en himnos de resistencia, Cristina se adentra ahora en un nuevo territorio con Martiago (2025): un EP que parte del repertorio tradicional del pueblo salmantino del que procede su familia. Coproducido junto a Yoel Molina y con las voces de las mujeres martiaguesas, Martiago, reinterpreta el folclore desde la sensibilidad de una artista contemporánea. Es una mirada hacia atrás para entender el presente, un diálogo entre generaciones, un acto de pertenencia.\nMartiago es un proyecto musical que nace del vínculo familiar de la artista con un pequeño pueblo de Salamanca y del deseo de traer al presente un repertorio tradicional en riesgo de desaparición. El EP fue creado junto a la comunidad martiaguesa y al productor Yoel Molina (Casapalma), y recoge la memoria de generaciones que cantaban para celebrar, resistir y recordar. A través de cuatro canciones tradicionales reinterpretadas desde la electrónica y los lenguajes sonoros contemporáneos, el proyecto incorpora la participación de una coral de mujeres del pueblo. Se concibe como una pieza colectiva con una clara ambición artística: generar archivo local y conectar la raíz con el presente.",
-      "youtube": null
-    },
-    {
-      "nombre": "Paloma morphy",
-      "estilos": [
-        "Pop Latino"
-      ],
-      "zona": "España",
-      "conciertos": [
-        {
-          "fecha": "2026-11-28",
-          "hora": "21:00",
-          "lugar": "Sala Villanos",
-          "ciudad": "Madrid",
-          "precio": "19,80 €",
-          "url": "https://conciertos.club/madrid/conciertos/129385-paloma-morphy"
-        }
-      ],
-      "bio": "Paloma Morphy es una cantante y compositora mexicana con una propuesta de pop íntimo, honesto y emocional. Desde el lanzamiento de su álbum debut, Au , ha consolidado una identidad artística única, marcada por su sensibilidad compositiva y una estética sonora contemporánea. Hoy se posiciona como una de las voces más prometedoras del pop latino.",
-      "youtube": null
-    },
-    {
-      "nombre": "Azier",
-      "estilos": [
-        "Cantautores"
-      ],
-      "zona": "España",
-      "conciertos": [
-        {
-          "fecha": "2026-11-28",
-          "hora": "22:00",
-          "lugar": "Siroco",
-          "ciudad": "Madrid",
-          "precio": "16,50 €",
-          "url": "https://conciertos.club/madrid/conciertos/131123-azier"
-        }
-      ],
-      "bio": "PRESENTACIÓN DEL NUEVO DISCO DE AZIER",
-      "youtube": null
-    },
-    {
-      "nombre": "Renaldo & Clara",
-      "estilos": [
-        "Cantautores"
-      ],
-      "zona": "España",
-      "conciertos": [
-        {
-          "fecha": "2026-11-28",
-          "hora": "19:30",
-          "lugar": "Apolo",
-          "ciudad": "Barcelona",
-          "url": "https://conciertos.club/barcelona/conciertos/130901-renaldo-clara"
-        }
-      ],
-      "bio": "Renaldo & Clara Renaldo & Clara es el proyecto liderado por la compositora, guitarrista y cantante Clara Viñals, una de las voces clave del pop independiente catalán.\nCon una trayectoria consolidada desde 2009, el grupo ha publicado varios EPs y álbumes como Fruits del teu bosc (2014), Els afores (2017), L’amor fa calor (2020) y La boca aigua (2023), trabajos reconocidos con premios como los MIN y Enderrock.\nSu universo sonoro se mueve entre el pop alternativo, la electrónica, el folk y las influencias urbanas, siempre con una clara apuesta por la experimentación y una identidad propia muy marcada.\nEn 2026 presentan L’encant , su quinto disco, que reafirma a la banda como uno de los grandes referentes de la escena catalana actual.\n“L’amor fa calor” fue el disco que recordaremos como el ascenso definitivo de su pop hacia un nuevo hito. Si quedaban dudas sobre el talento de Renaldo & Clara, “L’amor fa calor” las disipó por completo. Las melodías son pegajosas y contagiosas, propias de las grandes canciones del género.",
-      "youtube": null
-    },
-    {
-      "nombre": "Estopa",
-      "estilos": [
-        "Mestizaje/Fusión"
-      ],
-      "zona": "España",
-      "conciertos": [
-        {
-          "fecha": "2026-11-28",
-          "hora": "21:15",
-          "lugar": "Roig Arena",
-          "ciudad": "Valencia",
-          "url": "https://conciertos.club/valencia/conciertos/127216-estopa-mafalda-cardenal"
-        }
-      ],
-      "bio": "Concierto de los hermanos Estopa patrocinado por una empresa eléctrica, al que se suma la cantautora Mafalda Cardenal como artista invitada.",
-      "youtube": null
-    },
-    {
-      "nombre": "Mafalda Cardenal",
-      "estilos": [
-        "Mestizaje/Fusión"
-      ],
-      "zona": "España",
-      "conciertos": [
-        {
-          "fecha": "2026-11-28",
-          "hora": "21:15",
-          "lugar": "Roig Arena",
-          "ciudad": "Valencia",
-          "url": "https://conciertos.club/valencia/conciertos/127216-estopa-mafalda-cardenal"
-        }
-      ],
-      "bio": "Concierto de los hermanos Estopa patrocinado por una empresa eléctrica, al que se suma la cantautora Mafalda Cardenal como artista invitada.",
-      "youtube": null
-    },
-    {
-      "nombre": "Carlos Núñez",
-      "estilos": [
-        "Folk"
-      ],
-      "zona": "España",
-      "conciertos": [
-        {
-          "fecha": "2026-11-28",
+          "fecha": "2026-12-09",
           "hora": "20:00",
-          "lugar": "Teatro Cervantes",
-          "ciudad": "Abarán",
-          "precio": "10 €",
-          "url": "https://conciertos.club/murcia/conciertos/131264-carlos-nunez"
-        }
-      ],
-      "bio": "Concierto de Carlos Núñez",
-      "youtube": null
-    },
-    {
-      "nombre": "SUSANA RE",
-      "estilos": [
-        "Cantautores"
-      ],
-      "zona": "España",
-      "conciertos": [
-        {
-          "fecha": "2026-11-28",
-          "hora": "21:30",
-          "lugar": "Café de Alba",
-          "ciudad": "Murcia",
-          "precio": "15 €",
-          "url": "https://conciertos.club/murcia/conciertos/131353-susana-re"
-        }
-      ],
-      "bio": "Desde 1995, Susana Re presenta sus canciones con un estilo que fusiona pop, rock y folk, su música habla de amor, libertad y compromiso social.",
-      "youtube": null
-    },
-    {
-      "nombre": "Esther Eulalia + Jesús Victoria + Rubén Llorach",
-      "estilos": [
-        "Mestizaje/Fusión"
-      ],
-      "zona": "España",
-      "conciertos": [
-        {
-          "fecha": "2026-11-28",
-          "hora": "22:00",
-          "lugar": "Los Pájaros",
-          "ciudad": "Murcia",
-          "precio": "15 €",
-          "url": "https://conciertos.club/murcia/conciertos/131552-esther-eulalia-jesus-victoria-ruben-llorach"
-        }
-      ],
-      "bio": "Rubén llorach · Jesús victoria · Esther eulalia\nHandpan · Percusión · Guitarra · Voces\nCanciones, improvisación y paisajes sonoros que transitan entre la música de raíz, la canción de autor, y la exploración vocal.\nUna propuesta musical íntima y orgánica donde el handpan y la percusión de Rubén Llorach dialogan con la guitarra y la voz de Jesús Victoria, acompañados por la voz de Esther Eulalia.",
-      "youtube": null
-    },
-    {
-      "nombre": "JC Ondiviela",
-      "estilos": [
-        "Cantautores"
-      ],
-      "zona": "España",
-      "conciertos": [
-        {
-          "fecha": "2026-11-28",
-          "hora": "13:00",
-          "lugar": "La Lata de Bombillas",
-          "ciudad": "Zaragoza",
-          "url": "https://conciertos.club/zaragoza/conciertos/130407-jc-ondiviela"
-        }
-      ],
-      "bio": "El guitarrista y cantante zaragozano José Carlos Ondiviela presenta su nuevo trabajo discográfico titulado \"Recuerdos de un pasado peor\".",
-      "youtube": null
-    },
-    {
-      "nombre": "LA TÍA BORRACHA",
-      "estilos": [
-        "Música Latina"
-      ],
-      "zona": "España",
-      "conciertos": [
-        {
-          "fecha": "2026-11-29",
-          "hora": "12:30",
-          "lugar": "La Nau",
-          "ciudad": "Barcelona",
-          "precio": "5 €",
-          "url": "https://conciertos.club/barcelona/conciertos/130769-la-tia-borracha"
-        }
-      ],
-      "bio": "VERMUTÍA con La Tía Borracha + DJ Florsha \nLa Tía Borracha es un grupo de cumbia transfeminista en Barcelona. Su misión es devolver el foco al disfrute de bailar cumbia, sin que los cuerpos de mujeres y disidencias sean cosificados en las letras ni en los bailes.",
-      "youtube": null
-    },
-    {
-      "nombre": "CHEO",
-      "estilos": [
-        "Mestizaje/Fusión"
-      ],
-      "zona": "España",
-      "conciertos": [
-        {
-          "fecha": "2026-11-29",
-          "hora": "20:30",
-          "lugar": "Sauvage Club",
-          "ciudad": "Barcelona",
-          "url": "https://conciertos.club/barcelona/conciertos/130861-cheo"
-        }
-      ],
-      "bio": "CHEO (José Luis Pardo) es guitarrista, cantante, DJ y productor radicado en Brooklyn, ganador de un Latin Grammy y fundador de la banda de dance-funk Los Amigos Invisibles . Con su banda completa lleva a los escenarios todo lo que ha construido en más de dos décadas entre Caracas y Nueva York: groove, alma y una energía de pista de baile que no se detiene.\nEl show es un viaje sin escalas por la salsa, el funk, el disco, la bossa nova y el house, con un repertorio que recorre sus álbumes solistas Sorpresa y Música para verse bien (Nacional Records) y revisita clásicos de Los Amigos Invisibles.",
-      "youtube": null
-    },
-    {
-      "nombre": "Galván Real",
-      "estilos": [
-        "Pop Latino"
-      ],
-      "zona": "España",
-      "conciertos": [
-        {
-          "fecha": "2026-11-29",
-          "hora": "21:00",
-          "lugar": "Palau Sant Jordi",
-          "ciudad": "Barcelona",
-          "url": "https://conciertos.club/barcelona/conciertos/130842-galvan-real"
-        }
-      ],
-      "bio": "El cantante Galvan Real regresa a Barcelona en 2026 con sus canciones románticas de flamenco fusión.",
-      "youtube": null
-    },
-    {
-      "nombre": "AMAURY SANTACRUZ",
-      "estilos": [
-        "Música Latina"
-      ],
-      "zona": "España",
-      "conciertos": [
-        {
-          "fecha": "2026-11-29",
-          "hora": "19:00",
-          "lugar": "Santana 27 / Discoteca Fever",
-          "ciudad": "Bilbao-Bilbo",
-          "precio": "15 €",
-          "url": "https://conciertos.club/bilbao-bizkaia/conciertos/127977-amaury-santacruz"
-        }
-      ],
-      "bio": "",
-      "youtube": null
-    },
-    {
-      "nombre": "Amancio Prada",
-      "estilos": [
-        "Cantautores"
-      ],
-      "zona": "España",
-      "conciertos": [
-        {
-          "fecha": "2026-11-29",
-          "hora": "19:00",
-          "lugar": "Teatro Campos Elíseos Antzokia",
-          "ciudad": "Bilbao-Bilbo",
-          "precio": "27-37 €",
-          "url": "https://conciertos.club/bilbao-bizkaia/conciertos/128686-amancio-prada"
-        }
-      ],
-      "bio": "Amancio Prada",
-      "youtube": null
-    },
-    {
-      "nombre": "Ede",
-      "estilos": [
-        "Cantautores"
-      ],
-      "zona": "España",
-      "conciertos": [
-        {
-          "fecha": "2026-11-29",
-          "hora": "20:00",
-          "lugar": "Teatro Colón",
-          "ciudad": "A Coruña",
-          "precio": "14,60 €",
-          "url": "https://conciertos.club/a-coruna/conciertos/123003-ede"
-        }
-      ],
-      "bio": "Ede La joven artista madrileña EDE es dueña de una voz enigmática con la que narra sus vivencias y aquellas otras historias que le inquietan. Inspirándose en el folk, el soul o el r&b ha conformado un estilo con el que refleja su mundo interior y que revela sin miedo a los demás. A pesar de su juventud demuestra una fortaleza extraordinaria y una madurez propia de quien conoce su potencial.\nEn 2024 presenta Fieralinda, su segundo trabajo discográfico y también su proyecto más ambicioso hasta la fecha. Concebido como un díptico, Fieralinda se divide en dos mitades complementarias: Fiera y Linda. Dos pulsiones que conviven dentro de una misma voz. Fiera representa lo que se rebela, lo que empuja, lo que rompe. Linda es lo que cuida, lo que escucha, lo que se entrega. Juntas, componen un universo emocional que no busca ser perfecto, sino honesto.\nMás allá de un disco, Fieralinda es una obra en proceso, una construcción abierta que une música, cuerpo y escena. El proyecto parte del teatro como dispositivo central, reivindicando la presencia física como acto artístico y político frente a la lógica de inmediatez y espectacularidad del entorno digital\nEl proyecto arranca con el lanzamiento de dos primeras canciones: “Mirlo pardo”, que representa la parte linda, y “La vereda”, que encarna la parte fiera. Dos piezas que abren el universo emocional y conceptual del disco, y que marcan el inicio de un camino que se irá desplegando poco a poco durante los próximos meses.\nFieralinda está ",
-      "youtube": null
-    },
-    {
-      "nombre": "Paco Candela",
-      "estilos": [
-        "Flamenco/Copla"
-      ],
-      "zona": "España",
-      "conciertos": [
-        {
-          "fecha": "2026-11-29",
-          "hora": "19:00",
-          "lugar": "Teatro Afundación",
-          "ciudad": "Vigo",
-          "precio": "27,50 €",
-          "url": "https://conciertos.club/pontevedra-vigo/conciertos/117858-paco-candela"
-        }
-      ],
-      "bio": "PACO CANDELA - GIRA 30",
-      "youtube": null
-    },
-    {
-      "nombre": "Saint Levant",
-      "estilos": [
-        "Mestizaje/Fusión"
-      ],
-      "zona": "España",
-      "conciertos": [
-        {
-          "fecha": "2026-11-28",
-          "hora": "21:00",
-          "lugar": "Razzmatazz 1",
-          "ciudad": "Barcelona",
-          "url": "https://conciertos.club/barcelona/conciertos/125269-saint-levant"
+          "lugar": "Gran Teatro de Córdoba",
+          "ciudad": "Córdoba",
+          "precio": "40 €",
+          "url": "https://conciertos.club/cordoba/conciertos/131622-asi-canta-jerez-en-navidad"
         },
         {
-          "fecha": "2026-11-30",
-          "hora": "20:30",
-          "lugar": "La Riviera",
-          "ciudad": "Madrid",
-          "precio": "33 €",
-          "url": "https://conciertos.club/madrid/conciertos/124507-saint-levant"
-        }
-      ],
-      "bio": "Abdelhamid se ha convertido en portavoz de la realidad palestina alrededor del mundo. Un cargo honorífico que defenderá el próximo otoño en Barcelona y Madrid: actuará el 28 de noviembre en Razzmatazz y el 30 de noviembre en La Riviera.",
-      "youtube": null
-    },
-    {
-      "nombre": "Marta Santos",
-      "estilos": [
-        "Mestizaje/Fusión"
-      ],
-      "zona": "España",
-      "conciertos": [
-        {
-          "fecha": "2026-11-28",
-          "hora": "19:30",
-          "lugar": "Palacio de la Ópera",
-          "ciudad": "A Coruña",
-          "precio": "33,31 €",
-          "url": "https://conciertos.club/a-coruna/conciertos/123001-marta-santos"
-        },
-        {
-          "fecha": "2026-12-02",
-          "hora": "20:30",
-          "lugar": "Movistar Arena",
-          "ciudad": "Madrid",
+          "fecha": "2026-12-11",
+          "hora": "21:00",
+          "lugar": "Palacio de Deportes José María Martín Carpena",
+          "ciudad": "Málaga",
           "precio": "38,50 €",
-          "url": "https://conciertos.club/madrid/conciertos/124613-marta-santos"
+          "url": "https://conciertos.club/malaga/conciertos/126709-asi-canta-jerez-en-navidad"
+        },
+        {
+          "fecha": "2026-12-13",
+          "hora": "20:00",
+          "lugar": "Palacio de Vistalegre",
+          "ciudad": "Madrid",
+          "precio": "38 €",
+          "url": "https://conciertos.club/madrid/conciertos/124822-asi-canta-jerez-en-navidad"
+        },
+        {
+          "fecha": "2026-12-18",
+          "hora": "20:00",
+          "lugar": "Teatro Auditorio Roquetas de Mar",
+          "ciudad": "Roquetas de Mar",
+          "precio": "32 €",
+          "url": "https://conciertos.club/almeria/conciertos/120178-asi-canta-jerez-en-navidad"
+        },
+        {
+          "fecha": "2026-12-18",
+          "hora": "22:30",
+          "lugar": "Teatro Auditorio Roquetas de Mar",
+          "ciudad": "Roquetas de Mar",
+          "url": "https://conciertos.club/almeria/conciertos/131492-asi-canta-jerez-en-navidad"
         }
       ],
-      "bio": "Marta Santos Marta Santos comenzó su viaje musical con una guitarra y su teléfono, grabándose mientras interpretaba canciones de otros artistas. Compartía estos videos en sus redes sociales, inicialmente con menos de 1.000 seguidores. En solo un año, su presencia en Instagram y TikTok ha crecido de manera explosiva, acumulando más de 400.000 seguidores. Entre sus admiradores se encuentran músicos, futbolistas y prominentes figuras del país.\nEn Abril, Marta se unió a Sound Blaster Records, lo que marcó un punto de inflexión. Su primer lanzamiento profesional fue un cover de «Las Cosas Pequeñitas», que rápidamente se volvió viral en Spotify y Youtube, alcanzando más de 5 millones de reproducciones. Luego, su interpretación de «Envuelto en llamas» se ganó un lugar en la playlist de Flamenco Pop de Spotify.\nImpulsada por el éxito de estos covers, Marta decidió lanzar su propio material original, debutando con el sencillo «Cerquita de Mí». Sin embargo, su logro más destacado llegó con su versión de «La Bachata», que escaló en las listas de éxitos de Spotify España y superó el millón de reproducciones mensuales.",
+      "bio": "Así canta Jerez en Navidad Espectáculo de Zambomba Navideña Típica Jerezana.\nAsí Canta Jerez en Navidad celebra en 2026 su 15º aniversario consolidándose como un espectáculo que recoge la esencia más pura y arraigada de las fiestas navideñas en Jerez de la Frontera, donde el flamenco se convierte en el vehículo principal de celebración, tradición y encuentro.\nA través de villancicos flamencos, zambombas y cantes tradicionales, el público es invitado a sumergirse en un ambiente cálido y festivo, donde la espontaneidad, el compás y la emoción colectiva son protagonistas. Palmas, guitarras, percusión y coros envuelven cada interpretación, recreando la atmósfera única de las celebraciones populares en los patios y calles de Jerez.\nLos niños del barrio de Santiago, cuna del cante flamenco e hijos de los artistas más significativos de esta tierra como Niño Jero, Diego Carrasco, Tío Borrico, El Sordera, se unen para traer una de las fiestas populares con más encanto de la navidad andaluza.",
       "youtube": null
     },
     {
-      "nombre": "7 x Medio",
+      "nombre": "Juani de la Isla",
       "estilos": [
-        "Mestizaje/Fusión"
+        "Flamenco/Copla"
       ],
-      "zona": "España",
+      "zona": "Andalucía",
       "conciertos": [
         {
-          "fecha": "2026-12-02",
-          "hora": "21:30",
-          "lugar": "Sala Villanos",
-          "ciudad": "Madrid",
-          "precio": "16,50 €",
-          "url": "https://conciertos.club/madrid/conciertos/125077-7-x-medio"
+          "fecha": "2026-12-18",
+          "hora": "20:00",
+          "lugar": "Real Teatro de las Cortes",
+          "ciudad": "San Fernando",
+          "precio": "14-20 €",
+          "url": "https://conciertos.club/cadiz/conciertos/131661-juani-de-la-isla"
         }
       ],
-      "bio": "7 x Medio es una banda de cinco músicos reconocidos dentro de la escena del flamenco, todos ellos tienen ya un amplio recorrido en su carrera y han compartido escenario con muchos de los artistas más importantes dentro de este genero como Jorge Pardo, Josemi Carmona o Javier Colina por citar algunos.\nLa formación está compuesta por kike Terron a la percusión, Juanfe Perez al bajo, Enriquito Rodríguez paredes a la trompeta, José María petaca al piano y Jose Luis Hernández al cante.\nEs un proyecto que nace desde las bases del flamenco, pero que tiene la necesidad de viajar hacia otros mundos como el de el jazz o la música afro americana.\nEl amplio universo musical de cada uno de sus componentes forma una rica amalgama de ritmos, colores y texturas que tienen como resultado una propuesta fresca y enérgica donde la improvisación se convierte en motor creativo y cada interpretación adquiere un carácter único.",
+      "bio": "JUANI DE LA ISLA – LIBERTAD EN NAVIDAD \n«LIBERTAD EN NAVIDAD» es el espectáculo que el guitarrista y compositor isleño JUANI DE LA ISLA ofrecerá el próximo 18 de diciembre en el Real Teatro de Las Cortes de San Fernando.\nDespués de su paso por Japón y encontrándose actualmente en América, Juani de la Isla regresa a su tierra para celebrar sus 37 años de trayectoria artística, con un espectáculo muy especial que reúne tradición, nuevas composiciones navideñas, recuerdos familiares y grandes colaboraciones artísticas.\nARTISTAS INVITADOS \nMari Peña Coro La Fragua El Junco Diego Amador Jr. Rafael Campallo MÚSICOS \nJavi Fajardo – Piano Alex Benítez – Bajo Andrés Loaiza – Guitarra eléctrica Luis Amador – Batería y percusiones El Cañejo – Voz",
       "youtube": null
     },
     {
@@ -1829,109 +685,76 @@
       "estilos": [
         "Mestizaje/Fusión"
       ],
-      "zona": "España",
+      "zona": "Andalucía",
       "conciertos": [
-        {
-          "fecha": "2026-12-03",
-          "hora": "20:30",
-          "lugar": "Teatro Alcalá",
-          "ciudad": "Madrid",
-          "precio": "28,08 €",
-          "url": "https://conciertos.club/madrid/conciertos/129912-raya-real"
-        },
-        {
-          "fecha": "2026-12-03",
-          "hora": "20:30",
-          "lugar": "Teatro Carrión",
-          "ciudad": "Valladolid",
-          "precio": "32,40 €",
-          "url": "https://conciertos.club/valladolid/conciertos/129911-raya-real"
-        },
         {
           "fecha": "2026-12-09",
           "hora": "21:00",
           "lugar": "Teatro Campos Elíseos Antzokia",
           "ciudad": "Bilbao-Bilbo",
           "url": "https://conciertos.club/bilbao-bizkaia/conciertos/128891-raya-real"
+        },
+        {
+          "fecha": "2026-12-15",
+          "hora": "21:00",
+          "lugar": "Teatro Alcalá",
+          "ciudad": "Madrid",
+          "url": "https://conciertos.club/madrid/conciertos/128888-raya-real"
+        },
+        {
+          "fecha": "2026-12-16",
+          "hora": "21:00",
+          "lugar": "Roig Arena",
+          "ciudad": "Valencia",
+          "url": "https://conciertos.club/valencia/conciertos/128887-raya-real"
+        },
+        {
+          "fecha": "2026-12-19",
+          "hora": "21:00",
+          "lugar": "Palacio de Congresos de Córdoba",
+          "ciudad": "Córdoba",
+          "url": "https://conciertos.club/cordoba/conciertos/128886-raya-real"
         }
       ],
       "bio": "Raya Real Raya Real volverá a celebrar la Navidad sobre los escenarios con “Con Alegría. By Amazon Music”, su nueva gira navideña que recorrerá 12 ciudades españolas del 26 de noviembre al 26 de diciembre de 2026, con un espectáculo que lleva la Navidad a los escenarios al más puro estilo andaluz\nEl 5 de noviembre de 2026 el grupo publicó “Alegría”, un villancico inédito que da nombre a la gira y que sonará por primera vez en directo durante el tour\nLos conciertos incluyen temas como “Carita Divina”, “Villancicos de Gloria” o “Los Quintos Mare”, junto clásicos compartidos por varias generaciones, entre ellos “Ande, ande, ande, la Marimorena”, “Campanas de Belén” y “Feliz Navidad”.\nA lo largo de noventa minutos, Raya Real propone un recorrido por la tradición navideña desde su particular identidad musical, combinando flamenco, villancicos populares y el ambiente festivo de las tradicionales zambombas andaluzas.",
       "youtube": null
     },
     {
-      "nombre": "Nucli trio",
+      "nombre": "LAS RODES",
       "estilos": [
-        "Folk"
+        "Mestizaje/Fusión"
       ],
-      "zona": "España",
+      "zona": "Andalucía",
       "conciertos": [
         {
-          "fecha": "2026-12-03",
-          "hora": "20:00",
-          "lugar": "La Jazz Cava",
-          "ciudad": "Vic",
-          "precio": "12,37 €",
-          "url": "https://conciertos.club/barcelona/conciertos/130935-nucli-trio"
+          "fecha": "2026-12-19",
+          "hora": "22:30",
+          "lugar": "Sala Impala",
+          "ciudad": "Córdoba",
+          "precio": "24,20 €",
+          "url": "https://conciertos.club/cordoba/conciertos/127736-las-rodes"
         }
       ],
-      "bio": "Amb el seu tercer treball, Nucli trio arriba a un nou punt de maduresa musical, amb Guillem Plana a la guitarra, Aleix Forts al contrabaix, i David Viñolas a la bateria.\nRuralitats és un àlbum conceptual que es publica el 13 de novembre de 2026. Tota la música és original i està inspirada en el món rural: topònims, ocells, balls o corriols han estat la font d'inspiració per apropar-se a la natura com una idea de retorn als orígens, amb ell pretext de desconnectar d'aquest món tecnològic i ultraconnectat que sovint ens arrossega com una torrentada.\nPoemes i escrits de: \nVíctor Català, Núria Codina, Miquel Costa i Llobera, Enric Casasses, Mike Lamotta, Margo Prims, Laia Carbonell, Jaume Coll Mariné, Josep Maria de Sagarra, Martí Porter, Pau Gener, Marta Vila, Raquel Santanera i Jacint Verdaguer.",
+      "bio": "Las Rodes presenta una propuesta que fusiona el quejío flamenco más auténtico con sonidos latinos y contemporáneos. Un estilo propio que nace de su herencia familiar y de una conexión natural con la música desde la infancia.\nA lo largo de su trayectoria, han trabajado junto a grandes nombres de la industria como Rosalía, participando en su icónica actuación en los MTV de Sevilla, además de formar parte esencial del álbum “Te Lo Digo Todo Y No Te Digo Na” de Rosario Flores, realizando todos los coros del disco. También han colaborado con artistas como India Martínez, Lin Cortés o Pepe y Vizio.\nTemas como “Tarará”, “No Te Vistas Así”, “Amándote” o “Ya No Duele” las han convertido en un auténtico fenómeno digital y en una de las grandes revelaciones del panorama musical nacional.",
       "youtube": null
     },
     {
-      "nombre": "Inés de Lis",
-      "estilos": [
-        "Cantautores"
-      ],
-      "zona": "España",
-      "conciertos": [
-        {
-          "fecha": "2026-12-03",
-          "hora": "19:30",
-          "lugar": "Centro Cívico Delicias",
-          "ciudad": "Zaragoza",
-          "precio": "12 €",
-          "url": "https://conciertos.club/zaragoza/conciertos/130456-bombo-y-platillo-ines-de-lis"
-        }
-      ],
-      "bio": "BOMBO Y PLATILLO OTOÑO 2026\nXLIV CICLO DE MÚSICAS DISPARES DE ZARAGOZA",
-      "youtube": null
-    },
-    {
-      "nombre": "LARANNA",
+      "nombre": "BANDA GIBRALJAIRE",
       "estilos": [
         "Folk"
       ],
-      "zona": "España",
+      "zona": "Andalucía",
       "conciertos": [
         {
-          "fecha": "2026-12-03",
-          "hora": "21:00",
-          "lugar": "Rock & Blues Café",
-          "ciudad": "Zaragoza",
-          "precio": "Entrada libre",
-          "url": "https://conciertos.club/zaragoza/conciertos/130292-laranna"
+          "fecha": "2026-12-19",
+          "hora": "11:00",
+          "lugar": "Teatro Cervantes",
+          "ciudad": "Málaga",
+          "precio": "5-10 €",
+          "url": "https://conciertos.club/malaga/conciertos/131820-banda-gibraljaire"
         }
       ],
-      "bio": "L’arannà Anna Sala (Sant Feliu de Guíxols) y Lara Magrinyà (Ibiza) forman el grupo L’arannà.\nEn 2024 lanzan La salamandra, un disco basado en la investigación de cuentos de Mercè Rodoreda -principal escritora catalana del XX- que les lleva a tocar por todo el territorio catalán y balear.\nHan tocado en la FiraB!, el festival (A)phònica, el Barcelona Poesia, el Poesia i +, la Fira Mediterrània de Manresa, el festival Strenes o la Music Week Poland.",
-      "youtube": null
-    },
-    {
-      "nombre": "SON GALAICO",
-      "estilos": [
-        "Folk"
-      ],
-      "zona": "España",
-      "conciertos": [
-        {
-          "fecha": "2026-12-03",
-          "hora": "20:00",
-          "lugar": "Sala Capitol",
-          "ciudad": "Santiago de Compostela",
-          "precio": "13,20 €",
-          "url": "https://conciertos.club/a-coruna/conciertos/123005-son-galaico"
-        }
-      ],
-      "bio": "Son Galaico llega a la Sala Capitol para presentar \"Lendaira\", su álbum debut. La banda gallega combina la tradición celta con la energía del rock, el pop y la electrónica.",
+      "bio": "50 ANIVERSARIO BANDA GIBRALJAIRE",
       "youtube": null
     },
     {
@@ -1991,20 +814,48 @@
       "youtube": null
     },
     {
+      "nombre": "Flamenco 7 lunas",
+      "estilos": [
+        "Flamenco/Copla"
+      ],
+      "zona": "España",
+      "conciertos": [
+        {
+          "fecha": "2026-12-04",
+          "hora": "20:30",
+          "lugar": "Cresol 66",
+          "ciudad": "Pedreguer",
+          "url": "https://conciertos.club/alicante/conciertos/132532-flamenco-7-lunas"
+        }
+      ],
+      "bio": "",
+      "youtube": null
+    },
+    {
+      "nombre": "La Tom Son + Aye Orquesta",
+      "estilos": [
+        "Música Latina"
+      ],
+      "zona": "España",
+      "conciertos": [
+        {
+          "fecha": "2026-12-05",
+          "hora": "20:30",
+          "lugar": "Sala Villanos",
+          "ciudad": "Madrid",
+          "url": "https://conciertos.club/madrid/conciertos/132314-la-tom-son-aye-orquesta"
+        }
+      ],
+      "bio": "CUMBIA BOMBASTIC: La Tom Son + Aye Orquesta \nLa máquina de cumbia La Tom Son —integrada por músicos de Colombia, Argentina, Chile y España— aterriza en la Sala Villanos para presentar su disco debut “Cumbia Salvaje”.",
+      "youtube": null
+    },
+    {
       "nombre": "Raimundo Amador",
       "estilos": [
         "Mestizaje/Fusión"
       ],
       "zona": "España",
       "conciertos": [
-        {
-          "fecha": "2026-11-27",
-          "hora": "20:30",
-          "lugar": "Sala The One",
-          "ciudad": "San Vicente del Raspeig",
-          "precio": "28,60 €",
-          "url": "https://conciertos.club/alicante/conciertos/128917-raimundo-amador"
-        },
         {
           "fecha": "2026-12-05",
           "hora": "21:00",
@@ -2013,7 +864,7 @@
           "url": "https://conciertos.club/valencia/conciertos/127215-raimundo-amador"
         }
       ],
-      "bio": "Raimundo Amador",
+      "bio": "Raimundo Amador regresa a los escenarios con la gira “De Pata Negra a Raimundo”, que hará parada en la sala Auditorio Roig Arena el 5 de diciembre. Se trata de un viaje musical que recorre toda su trayectoria, cuando se cumplen 37 años del primer álbum en directo de Pata Negra titulado “El directo”.",
       "youtube": null
     },
     {
@@ -2023,14 +874,6 @@
       ],
       "zona": "España",
       "conciertos": [
-        {
-          "fecha": "2026-11-27",
-          "hora": "21:00",
-          "lugar": "Coliseum",
-          "ciudad": "A Coruña",
-          "precio": "41,04 €",
-          "url": "https://conciertos.club/a-coruna/conciertos/122997-camela"
-        },
         {
           "fecha": "2026-12-05",
           "hora": "22:00",
@@ -2049,6 +892,25 @@
         }
       ],
       "bio": "Camela",
+      "youtube": null
+    },
+    {
+      "nombre": "Orina",
+      "estilos": [
+        "Mestizaje/Fusión"
+      ],
+      "zona": "España",
+      "conciertos": [
+        {
+          "fecha": "2026-12-05",
+          "hora": "20:30",
+          "lugar": "La Lata de Bombillas",
+          "ciudad": "Zaragoza",
+          "precio": "12,89 €",
+          "url": "https://conciertos.club/zaragoza/conciertos/130397-orina-silitia"
+        }
+      ],
+      "bio": "Orina Orina se forma en Málaga, en 2019, entre cervezas y viajes al baño. Tras un año complicado para el rock de pegarse, en 2021 empiezan a dar conciertos.\nTras curtirse en salas e importantes festivales como Canela Party o Monkey Week. y publicar un Ep y varios singles auto-editados, en 2025 llega Mea Culpa, el primer LP de la banda malagueña, editado por el sello Desorden Sonoro. Un disco lleno de costumbrismo y denuncia social desde la sátira y la ironía, donde una lírica desbordante se desliza sobre la siempre ecléctica, bailable y contundente música de la banda, donde cabe de todo, rock, post punk, funk, hip hop, latino…\nHan compartido escenario con importantes y dispares artistas como Triángulo de Amor Bizarro, Sistema de Entretenimiento, La Plazuela, Belako, Tijeritas, Las manos de Filipi o Sandré.",
       "youtube": null
     },
     {
@@ -2401,6 +1263,165 @@
         }
       ],
       "bio": "Bernáldez Latin Jazz Orchestra Fundada en 2010 por su actual pianista y director musical, el profesor José Manuel Bernáldez, natural de Mérida. Integrada por músicos profesionales extremeños, cubanos y venezolanos para interpretar los grandes éxitos de la música cubana y jazz latino al más puro estilo tradicional de los años 50 y 60 en Hispanoamérica.\nActualmente giran con el espectáculo “Una Noche en La Habana”, un Viaje Musical donde los percusionistas Samuel Aguilera de La Habana y Carlos Barrera Mazucambo de Maracay (Venezuela) guiarán al espectador a través de las historias y anécdotas curiosas del repertorio y sus autores.\nMás de 20 grandes éxitos de los géneros tradicionales de la música Cubana tales como ‘Oye como va’, ‘Rico Vacilón’, ‘Anacaona’, ‘Lágrimas Negras’, ‘Guantanamera’, ‘El Manisero’ y muchas más.\n‍",
+      "youtube": null
+    },
+    {
+      "nombre": "Mundo Chillón",
+      "estilos": [
+        "Mestizaje/Fusión"
+      ],
+      "zona": "España",
+      "conciertos": [
+        {
+          "fecha": "2026-12-13",
+          "hora": "17:00",
+          "lugar": "Jazzville",
+          "ciudad": "Madrid",
+          "precio": "5 €",
+          "url": "https://conciertos.club/madrid/conciertos/131834-el-nino-de-la-hipoteca-mundo-chillon"
+        }
+      ],
+      "bio": "El Niño de la Hipoteca para celebrar el final de temporada del espectáculo compartirá el escenario con el único e inimitable Mundo Chillón, uno de los mejores hacedores de canciones de lengua hispana. Una oportunidad irrepetible para ver a estos dos artistas juntos y revueltos.",
+      "youtube": null
+    },
+    {
+      "nombre": "Jorge Lebrón",
+      "estilos": [
+        "Cantautores"
+      ],
+      "zona": "España",
+      "conciertos": [
+        {
+          "fecha": "2026-12-13",
+          "hora": "21:00",
+          "lugar": "Sala Vesta",
+          "ciudad": "Madrid",
+          "precio": "12 €",
+          "url": "https://conciertos.club/madrid/conciertos/131030-jorge-lebron"
+        }
+      ],
+      "bio": "Jorge Lebrón en concierto \"Soy\", la gira \nJorge Lebrón lanza su álbum \"Soy\" y ahora gira con banda por distintas partes de España mostrando su proyecto más íntimo.",
+      "youtube": null
+    },
+    {
+      "nombre": "Juan Luis Guerra",
+      "estilos": [
+        "Música Latina"
+      ],
+      "zona": "España",
+      "conciertos": [
+        {
+          "fecha": "2026-12-16",
+          "hora": "21:00",
+          "lugar": "IFEMA",
+          "ciudad": "Madrid",
+          "precio": "69 €",
+          "url": "https://conciertos.club/madrid/conciertos/130151-juan-luis-guerra"
+        },
+        {
+          "fecha": "2026-12-18",
+          "hora": "21:00",
+          "lugar": "IFEMA",
+          "ciudad": "Madrid",
+          "precio": "69 €",
+          "url": "https://conciertos.club/madrid/conciertos/130152-juan-luis-guerra"
+        }
+      ],
+      "bio": "Juan Luis Guerra Juan Luis Guerra (Santo Domingo, 1957) es uno de los artistas latinos más reconocidos internacionalmente en las últimas décadas. Su estilo de mezclar merengue y bolero, y la fusión de afro-pop y jazz le ha ganado un considerable éxito en toda América Latina y España, donde es raro encontrar a alguien que no conozca ‘Ojalá que llueva café’ o ‘La bilirrubina, dos exitazos que lo llevaron a lo más alto de las listas en 1989 y 1990, respectivamente.\nAcompañado casi siempre por los 4.40, su banda, a lo largo de su carrera ha vendido más de 30 millones de discos​ y ganado numerosos premios, incluidos 27 Grammy Latinos, dos Grammy estadounidenses y tres Latin Billboard. En 2007 fue el máximo galardonado con 6 Grammy Latinos. Ganó otros tres en 2010, incluido 'A son de Guerra' como álbum del año.​ En 2012, se hizo con un Grammy Latino como Productor del Año.​ También fue el máximo galardonado en los los mencionados y populares galardones en 2015, con tres gramófonos.\nSu carrera comercial comenzó con los álbumes ‘Mudanza y acarreo (1985) y ‘Mientras más lo pienso... tú’ (1987), que le reportaron sus primeros éxitos. Gracias a ellos, él y su grupo’ fueron nominados para asistir al ya desaparecido Festival OTI de la Canción y representar a la República Dominicana.\nSu siguiente álbum, ‘Ojalá que llueva café’ (1989), le trajo el reconocimiento internacional. En este álbum mezcla el merengue con melodías suaves y pistas de fondo a ritmo muy acelerado. El disco, y sobre tod",
+      "youtube": null
+    },
+    {
+      "nombre": "Miguel Poveda",
+      "estilos": [
+        "Flamenco/Copla"
+      ],
+      "zona": "España",
+      "conciertos": [
+        {
+          "fecha": "2026-12-18",
+          "hora": "20:30",
+          "lugar": "Movistar Arena",
+          "ciudad": "Madrid",
+          "precio": "38,50 €",
+          "url": "https://conciertos.club/madrid/conciertos/111843-miguel-poveda"
+        }
+      ],
+      "bio": "Miguel Poveda",
+      "youtube": null
+    },
+    {
+      "nombre": "Cristina Narea",
+      "estilos": [
+        "Cantautores"
+      ],
+      "zona": "España",
+      "conciertos": [
+        {
+          "fecha": "2026-12-18",
+          "hora": "21:00",
+          "lugar": "Sala Vesta",
+          "ciudad": "Madrid",
+          "precio": "10 €",
+          "url": "https://conciertos.club/madrid/conciertos/131032-cristina-narea"
+        }
+      ],
+      "bio": "Cristina Narea – Canciones al Sur del Jazz",
+      "youtube": null
+    },
+    {
+      "nombre": "ENTREVERADAS",
+      "estilos": [
+        "Folk"
+      ],
+      "zona": "España",
+      "conciertos": [
+        {
+          "fecha": "2026-12-18",
+          "hora": "21:00",
+          "lugar": "El Corazón Verde",
+          "ciudad": "Zaragoza",
+          "precio": "12 €",
+          "url": "https://conciertos.club/zaragoza/conciertos/130413-entreveradas"
+        }
+      ],
+      "bio": "Entreveradas es una formación contemporánea de música de raíz integrada por tres intérpretes cuyo recorrido profesional cruza diversas y ricas tradiciones del mundo hispanohablante.\nSu nombre evoca la compleja y armoniosa fusión que define su sonido: una propuesta artística que teje magistralmente los colores armónicos y rítmicos del folk argentino con la profundas sonoridades ibéricas, integrando sutiles tintes flamencos y la vitalidad de la música tradicional aragonesa y castellana. El resultado es un lenguaje musical propio, inconfundible, que respira modernidad y vanguardia sin perder la esencia y la emoción de lo ancestral.",
+      "youtube": null
+    },
+    {
+      "nombre": "Deuno",
+      "estilos": [
+        "Mestizaje/Fusión"
+      ],
+      "zona": "España",
+      "conciertos": [
+        {
+          "fecha": "2026-12-19",
+          "hora": "21:30",
+          "lugar": "Maravillas Club",
+          "ciudad": "Madrid",
+          "precio": "11 €",
+          "url": "https://conciertos.club/madrid/conciertos/129491-deuno"
+        }
+      ],
+      "bio": "Deuno es un artista del 2003 criado en Vallecas, que mezcla influencias del pop, trap, rock e incluso el metal, combinándolo con elementos de música moderna.\nProduce su propia música y a otros artistas del movimiento vallecano.",
+      "youtube": null
+    },
+    {
+      "nombre": "Diego El Cigala",
+      "estilos": [
+        "Flamenco/Copla"
+      ],
+      "zona": "España",
+      "conciertos": [
+        {
+          "fecha": "2026-12-19",
+          "hora": "20:00",
+          "lugar": "Palacio de Congresos",
+          "ciudad": "Zaragoza",
+          "url": "https://conciertos.club/zaragoza/conciertos/130532-diego-el-cigala"
+        }
+      ],
+      "bio": "Diego El Cigala",
       "youtube": null
     }
   ]
