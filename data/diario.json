@@ -1700,6 +1700,14 @@
               "ciudad": "Nigüelas",
               "precio": "7 €",
               "url": "https://conciertos.club/artistas/garnata"
+            },
+            {
+              "fecha": "2026-12-13",
+              "hora": "17:00",
+              "lugar": "La Lolaina",
+              "ciudad": "Nigüelas",
+              "precio": "7 €",
+              "url": "https://conciertos.club/artistas/garnata"
             }
           ],
           "redes": {},
@@ -2005,12 +2013,12 @@
           },
           "videos": [
             {
-              "id": "WDHJwfHKV9w",
-              "titulo": "Entre Cosmos y Mareas"
+              "id": "eA2tPx4U-gg",
+              "titulo": "Desde esta orilla - Luisina Kippes (acústico)"
             },
             {
-              "id": "uO4qKozyLz4",
-              "titulo": "Gira «Desde esta orilla» en La Plata, Argentina"
+              "id": "iD_tMrcfbkQ",
+              "titulo": "BPM - A tempo conmigo -Luisina Kippes (acústico)"
             }
           ],
           "youtubeChannelId": "UCeGG54GQi7k1i6WHWUmIhZA"
@@ -2496,8 +2504,8 @@
           },
           "videos": [
             {
-              "id": "i2oovIw_xVo",
-              "titulo": "Un minuto más (lyric video)"
+              "id": "rFHfd_sgH98",
+              "titulo": "El amanecer (Lyric Video)"
             },
             {
               "id": "3ffe-AJq5Ds",
