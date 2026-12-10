@@ -75,6 +75,22 @@
               "ciudad": "Granada",
               "precio": "10 €",
               "url": "https://www.conciertosengranada.es/conciertos/132434-navidad-flamenca"
+            },
+            {
+              "fecha": "2026-12-26",
+              "hora": "17:00",
+              "lugar": "JJ Taberna",
+              "ciudad": "Granada",
+              "precio": "10 €",
+              "url": "https://conciertos.club/artistas/navidad-flamenca"
+            },
+            {
+              "fecha": "2027-01-05",
+              "hora": "17:00",
+              "lugar": "JJ Taberna",
+              "ciudad": "Granada",
+              "precio": "10 €",
+              "url": "https://conciertos.club/artistas/navidad-flamenca"
             }
           ],
           "redes": {},
@@ -199,6 +215,14 @@
               "ciudad": "Córdoba",
               "precio": "28 €",
               "url": "https://conciertos.club/cordoba/conciertos/127756-rancapino-chico"
+            },
+            {
+              "fecha": "2027-01-08",
+              "hora": "20:00",
+              "lugar": "Teatro del Soho CaixaBank",
+              "ciudad": "Málaga",
+              "precio": "30 €",
+              "url": "https://conciertos.club/artistas/rancapino-chico"
             }
           ],
           "redes": {},
@@ -358,6 +382,13 @@
               "lugar": "Sala M100",
               "ciudad": "Córdoba",
               "url": "https://conciertos.club/cordoba/conciertos/116698-gonzalo-hermida"
+            },
+            {
+              "fecha": "2027-01-16",
+              "hora": "21:00",
+              "lugar": "Auditorio Manuel de Falla",
+              "ciudad": "Granada",
+              "url": "https://conciertos.club/artistas/gonzalo-hermida"
             }
           ],
           "redes": {},
@@ -466,6 +497,28 @@
               "ciudad": "Sevilla",
               "precio": "12 €",
               "url": "https://www.conciertosengranada.es/conciertos/22250-estrella-morente"
+            },
+            {
+              "fecha": "2026-12-18",
+              "hora": "19:30",
+              "lugar": "Fórum Evolución - Palacio de Congresos y Auditorio",
+              "ciudad": "Burgos",
+              "precio": "50 €",
+              "url": "https://conciertos.club/artistas/estrella-morente"
+            },
+            {
+              "fecha": "2027-01-09",
+              "hora": "19:30",
+              "lugar": "Auditorio Manuel de Falla",
+              "ciudad": "Granada",
+              "url": "https://conciertos.club/artistas/estrella-morente"
+            },
+            {
+              "fecha": "2027-06-12",
+              "hora": "20:00",
+              "lugar": "Auditorio de Zaragoza - Sala Mozart",
+              "ciudad": "Zaragoza",
+              "url": "https://conciertos.club/artistas/estrella-morente"
             }
           ],
           "redes": {},
