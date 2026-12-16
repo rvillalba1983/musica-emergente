@@ -653,8 +653,8 @@
               "titulo": "Lo Tuvimos Todo Vídeo Oficial "
             },
             {
-              "id": "oty1dmnRVqg",
-              "titulo": "Acompáñame en un día de concierto a través de este Fotodocumental."
+              "id": "dCksoceR7VM",
+              "titulo": "Sólo pienso en ti \"Cover\""
             }
           ]
         },
@@ -1242,12 +1242,12 @@
           "foto": "https://i.scdn.co/image/ab6761610000e5eb8fe3015ee301d23867e8ab04",
           "videos": [
             {
-              "id": "g1IIBx8s-ZM",
-              "titulo": "Gauchito Club - Bancate tu viaje"
+              "id": "ZvCEXRXk6tc",
+              "titulo": "Linyera"
             },
             {
-              "id": "KHpxPcQeFZY",
-              "titulo": "TU CASA - Gauchito Club ft Leo Rizzi (Lyric Video)"
+              "id": "g1IIBx8s-ZM",
+              "titulo": "Gauchito Club - Bancate tu viaje"
             }
           ]
         },
@@ -1316,6 +1316,13 @@
               "lugar": "La Riviera",
               "ciudad": "Madrid",
               "precio": "19,60 €",
+              "url": "https://conciertos.club/artistas/aiko-el-grupo"
+            },
+            {
+              "fecha": "2027-04-09",
+              "hora": "21:00",
+              "lugar": "Jimmy Jazz Gasteiz",
+              "ciudad": "Vitoria-Gasteiz",
               "url": "https://conciertos.club/artistas/aiko-el-grupo"
             }
           ],
@@ -1579,6 +1586,14 @@
               "ciudad": "Granada",
               "precio": "16 €",
               "url": "https://www.conciertosengranada.es/conciertos/129636-maria-ruiz"
+            },
+            {
+              "fecha": "2027-01-22",
+              "hora": "20:30",
+              "lugar": "Auriense",
+              "ciudad": "Ourense",
+              "precio": "16 €",
+              "url": "https://conciertos.club/artistas/maria-ruiz"
             },
             {
               "fecha": "2027-02-06",
@@ -2939,6 +2954,14 @@
               "lugar": "Sala Vesta",
               "ciudad": "Madrid",
               "precio": "10,70 €",
+              "url": "https://conciertos.club/artistas/andrea-santiago"
+            },
+            {
+              "fecha": "2027-01-29",
+              "hora": "20:00",
+              "lugar": "Torgal",
+              "ciudad": "Ourense",
+              "precio": "11,22 €",
               "url": "https://conciertos.club/artistas/andrea-santiago"
             }
           ],
