@@ -3,8 +3,518 @@
   "subtitulo": "Diario semanal de artistas emergentes que están tocando en bares, salas, festivales y pueblos de España y Latinoamérica.",
   "entradas": [
     {
-      "id": "2026-12-11",
+      "id": "2026-12-18",
       "numero": 1,
+      "fecha": "2026-12-18",
+      "titulo": "Semana de artistas emergentes",
+      "intro": "16 artistas con conciertos entre 2026-12-11 y 2027-01-02.",
+      "ventana": {
+        "desde": "2026-12-11",
+        "hasta": "2027-01-02"
+      },
+      "artistas": [
+        {
+          "nombre": "Zambomba Granavidad",
+          "origen": "",
+          "estilo": [
+            "Flamenco/Copla"
+          ],
+          "porQue": "Artista emergente con concierto en la ventana.",
+          "cancion": {
+            "titulo": "",
+            "url": ""
+          },
+          "conciertos": [
+            {
+              "fecha": "2026-12-12",
+              "hora": "20:45",
+              "lugar": "Teatro Flamenco Granada",
+              "ciudad": "Granada",
+              "precio": "22 €",
+              "url": "https://www.conciertosengranada.es/conciertos/133429-zambomba-granavidad"
+            },
+            {
+              "fecha": "2026-12-13",
+              "hora": "13:00",
+              "lugar": "Teatro Flamenco Granada",
+              "ciudad": "Granada",
+              "precio": "22 €",
+              "url": "https://www.conciertosengranada.es/conciertos/133430-zambomba-granavidad"
+            }
+          ],
+          "redes": {},
+          "youtubeChannelId": "",
+          "spotifyId": "",
+          "foto": "",
+          "videos": []
+        },
+        {
+          "nombre": "Así canta Jerez en Navidad",
+          "origen": "",
+          "estilo": [
+            "Flamenco/Copla"
+          ],
+          "porQue": "Así canta Jerez en Navidad Espectáculo de Zambomba Navideña Típica Jerezana.\nAsí Canta Jerez en Navidad celebra en 2026 su 15º aniversario consolidándose como un espectáculo que recoge la esencia más pura y arraigada de las fiestas navideñas en Jerez",
+          "cancion": {
+            "titulo": "",
+            "url": ""
+          },
+          "conciertos": [
+            {
+              "fecha": "2026-12-11",
+              "hora": "21:00",
+              "lugar": "Palacio de Deportes José María Martín Carpena",
+              "ciudad": "Málaga",
+              "precio": "38,50 €",
+              "url": "https://conciertos.club/malaga/conciertos/126709-asi-canta-jerez-en-navidad"
+            },
+            {
+              "fecha": "2026-12-13",
+              "hora": "20:00",
+              "lugar": "Palacio de Vistalegre",
+              "ciudad": "Madrid",
+              "precio": "38 €",
+              "url": "https://conciertos.club/madrid/conciertos/124822-asi-canta-jerez-en-navidad"
+            },
+            {
+              "fecha": "2026-12-18",
+              "hora": "20:00",
+              "lugar": "Teatro Auditorio Roquetas de Mar",
+              "ciudad": "Roquetas de Mar",
+              "precio": "32 €",
+              "url": "https://conciertos.club/almeria/conciertos/120178-asi-canta-jerez-en-navidad"
+            }
+          ],
+          "redes": {},
+          "youtubeChannelId": "",
+          "spotifyId": "",
+          "foto": "",
+          "videos": []
+        },
+        {
+          "nombre": "Argentina",
+          "origen": "",
+          "estilo": [
+            "Flamenco/Copla"
+          ],
+          "porQue": "Artista emergente con concierto en la ventana.",
+          "cancion": {
+            "titulo": "",
+            "url": ""
+          },
+          "conciertos": [
+            {
+              "fecha": "2026-12-11",
+              "hora": "20:00",
+              "lugar": "Fundación Cajasol",
+              "ciudad": "Sevilla",
+              "precio": "12 €",
+              "url": "https://www.conciertosengranada.es/conciertos/22252-argentina"
+            }
+          ],
+          "redes": {},
+          "youtubeChannelId": "",
+          "spotifyId": "",
+          "foto": "",
+          "videos": []
+        },
+        {
+          "nombre": "De la Alameda a la Macarena",
+          "origen": "",
+          "estilo": [
+            "Flamenco/Copla"
+          ],
+          "porQue": "Artista emergente con concierto en la ventana.",
+          "cancion": {
+            "titulo": "",
+            "url": ""
+          },
+          "conciertos": [
+            {
+              "fecha": "2026-12-11",
+              "hora": "21:30",
+              "lugar": "Peña Flamenca Torres Macarena de Sevilla",
+              "ciudad": "Sevilla",
+              "url": "https://www.conciertosengranada.es/conciertos/22323-de-la-alameda-a-la-macarena"
+            }
+          ],
+          "redes": {},
+          "youtubeChannelId": "",
+          "spotifyId": "",
+          "foto": "",
+          "videos": []
+        },
+        {
+          "nombre": "Zambomba flamenca",
+          "origen": "",
+          "estilo": [
+            "Flamenco/Copla"
+          ],
+          "porQue": "A través de villancicos flamencos, cantes populares y coreografías especialmente creadas para la ocasión, el espectáculo “Familia y Tradición” realiza un recorrido por las emociones que acompañan estas fechas: la ilusión, la nostalgia, la celebración",
+          "cancion": {
+            "titulo": "",
+            "url": ""
+          },
+          "conciertos": [
+            {
+              "fecha": "2026-12-11",
+              "hora": "20:30",
+              "lugar": "Teatro Auditorio Roquetas de Mar",
+              "ciudad": "Roquetas de Mar",
+              "url": "https://conciertos.club/almeria/conciertos/131493-zambomba-flamenca"
+            },
+            {
+              "fecha": "2026-12-12",
+              "hora": "20:30",
+              "lugar": "Teatro Lope de Vega",
+              "ciudad": "Vélez-Málaga",
+              "precio": "17,50 €",
+              "url": "https://conciertos.club/malaga/conciertos/126723-la-navidad-de-manuel-periquin-zambomba-flamenca"
+            },
+            {
+              "fecha": "2026-12-22",
+              "hora": "20:00",
+              "lugar": "Teatro Cervantes",
+              "ciudad": "Málaga",
+              "precio": "12-58 €",
+              "url": "https://conciertos.club/malaga/conciertos/126846-zambomba-flamenca"
+            }
+          ],
+          "redes": {},
+          "youtubeChannelId": "",
+          "spotifyId": "",
+          "foto": "",
+          "videos": []
+        },
+        {
+          "nombre": "NOCHES DEL SACROMONTE",
+          "origen": "",
+          "estilo": [
+            "Flamenco/Copla"
+          ],
+          "porQue": "CON ALMARIA, JUAN CARMONA, LOS BAUTISTAS Y GRANDES INVITADOS",
+          "cancion": {
+            "titulo": "",
+            "url": ""
+          },
+          "conciertos": [
+            {
+              "fecha": "2026-12-11",
+              "hora": "20:30",
+              "lugar": "EMMA - Escuela Municipal de Música y Artes",
+              "ciudad": "Almería",
+              "precio": "35 €",
+              "url": "https://conciertos.club/almeria/conciertos/131520-noches-del-sacromonte"
+            }
+          ],
+          "redes": {},
+          "youtubeChannelId": "",
+          "spotifyId": "",
+          "foto": "",
+          "videos": []
+        },
+        {
+          "nombre": "Spicy Sessions",
+          "origen": "",
+          "estilo": [
+            "Mestizaje/Fusión"
+          ],
+          "porQue": "Escenario sin etiquetas, donde todo tiene cabida del flamenco al latin, jazz, del soul a la música urbana.",
+          "cancion": {
+            "titulo": "",
+            "url": ""
+          },
+          "conciertos": [
+            {
+              "fecha": "2026-12-11",
+              "hora": "22:00",
+              "lugar": "Clasijazz Café",
+              "ciudad": "Almería",
+              "precio": "15 €",
+              "url": "https://conciertos.club/almeria/conciertos/131397-spicy-sessions"
+            }
+          ],
+          "redes": {},
+          "youtubeChannelId": "",
+          "spotifyId": "",
+          "foto": "",
+          "videos": []
+        },
+        {
+          "nombre": "El Kanka",
+          "origen": "",
+          "estilo": [
+            "Cantautores"
+          ],
+          "porQue": "El Kanka - Gira La Calma",
+          "cancion": {
+            "titulo": "",
+            "url": ""
+          },
+          "conciertos": [
+            {
+              "fecha": "2026-12-11",
+              "hora": "21:00",
+              "lugar": "Plaza de Toros de Córdoba",
+              "ciudad": "Córdoba",
+              "precio": "33 €",
+              "url": "https://conciertos.club/cordoba/conciertos/116699-el-kanka"
+            }
+          ],
+          "redes": {
+            "instagram": "https://instagram.com/el_kanka/",
+            "facebook": "https://www.facebook.com/elkankamusica",
+            "tiktok": "https://www.tiktok.com/@el_kanka"
+          },
+          "youtubeChannelId": "UCxn6Ag-erNnNDViouKVkwLQ",
+          "spotifyId": "",
+          "foto": "",
+          "videos": [
+            {
+              "id": "9Z2tLUtorCc",
+              "titulo": "El Kanka - Por tu olor #ElKankaEnCasa "
+            },
+            {
+              "id": "HSapXfMq24s",
+              "titulo": "El Kanka - Encadenados #ElKankaEnCasa "
+            }
+          ]
+        },
+        {
+          "nombre": "Muerdo",
+          "origen": "",
+          "estilo": [
+            "Mestizaje/Fusión"
+          ],
+          "porQue": "Muerdo Muerdo es el alias del cantante, compositor y poeta murciano Paskual Kantero, representante de la nueva canción de autor, a medio camino entre la canción de autor y el sonido mestizo.\nEn 2026 emprende la gira: “Volver a donde nacen las cancion",
+          "cancion": {
+            "titulo": "",
+            "url": ""
+          },
+          "conciertos": [
+            {
+              "fecha": "2026-12-11",
+              "hora": "20:00",
+              "lugar": "Teatro Echegaray",
+              "ciudad": "Málaga",
+              "precio": "18 €",
+              "url": "https://conciertos.club/malaga/conciertos/131822-muerdo"
+            }
+          ],
+          "redes": {},
+          "youtubeChannelId": "",
+          "spotifyId": "",
+          "foto": "",
+          "videos": []
+        },
+        {
+          "nombre": "Joana Jiménez",
+          "origen": "",
+          "estilo": [
+            "Flamenco/Copla"
+          ],
+          "porQue": "Artista emergente con concierto en la ventana.",
+          "cancion": {
+            "titulo": "",
+            "url": ""
+          },
+          "conciertos": [
+            {
+              "fecha": "2026-12-12",
+              "hora": "20:00",
+              "lugar": "Teatro Los Remedios",
+              "ciudad": "Sevilla",
+              "precio": "Desde 27,57 €",
+              "url": "https://www.conciertosengranada.es/conciertos/21994-joana-jimenez"
+            }
+          ],
+          "redes": {},
+          "youtubeChannelId": "",
+          "spotifyId": "",
+          "foto": "",
+          "videos": []
+        },
+        {
+          "nombre": "JERÉZ FLAMENCA NAVIDAD AUDITORIO AL-ÁNDALUS",
+          "origen": "",
+          "estilo": [
+            "Flamenco/Copla"
+          ],
+          "porQue": "Artista emergente con concierto en la ventana.",
+          "cancion": {
+            "titulo": "",
+            "url": ""
+          },
+          "conciertos": [
+            {
+              "fecha": "2026-12-12",
+              "hora": "20:30",
+              "lugar": "Auditorio Fibes",
+              "ciudad": "Sevilla",
+              "precio": "Desde 33 €",
+              "url": "https://www.conciertosengranada.es/conciertos/22039-jerez-flamenca-navidad-auditorio-al-andalus"
+            }
+          ],
+          "redes": {},
+          "youtubeChannelId": "",
+          "spotifyId": "",
+          "foto": "",
+          "videos": []
+        },
+        {
+          "nombre": "Galván Real",
+          "origen": "",
+          "estilo": [
+            "Mestizaje/Fusión"
+          ],
+          "porQue": "Artista emergente con concierto en la ventana.",
+          "cancion": {
+            "titulo": "",
+            "url": ""
+          },
+          "conciertos": [
+            {
+              "fecha": "2026-12-12",
+              "hora": "21:00",
+              "lugar": "Cartuja Center Cite",
+              "ciudad": "Sevilla",
+              "precio": "Desde 38,50 €",
+              "url": "https://www.conciertosengranada.es/conciertos/20989-galvan-real"
+            }
+          ],
+          "redes": {
+            "instagram": "https://instagram.com/galvanreal",
+            "spotify": "https://open.spotify.com/artist/2iA56rE7fZUnD4GdsSUj3G",
+            "facebook": "https://www.facebook.com/GALVANMUSICA/",
+            "tiktok": "https://www.tiktok.com/@galvanreal"
+          },
+          "youtubeChannelId": "UCWyZhAQdbMHy8q0r5wRMGgA",
+          "spotifyId": "2iA56rE7fZUnD4GdsSUj3G",
+          "foto": "https://i.scdn.co/image/ab6761610000e5eba3540fcfa3129f0dfb683d54",
+          "videos": [
+            {
+              "id": "mZm0CZlc9so",
+              "titulo": "Galvan Real - Mi Rompecabezas (Videoclip Oficial)"
+            },
+            {
+              "id": "guCuhDCEcFE",
+              "titulo": "Galvan Real - Polos Opuestos (Videoclip Oficial)"
+            }
+          ]
+        },
+        {
+          "nombre": "Chévere Music Group",
+          "origen": "",
+          "estilo": [
+            "Música Latina"
+          ],
+          "porQue": "30 Aniversario – Chévere Music Group \nEn 1996, Marcel Arnalot abrió la Salsoteca Chévere en Aguadulce. En aquella pista se hicieron amigos, se aprendieron los primeros pasos y se bailó hasta que los pies dijeron basta. Lo que empezó allí se extendió ",
+          "cancion": {
+            "titulo": "",
+            "url": ""
+          },
+          "conciertos": [
+            {
+              "fecha": "2026-12-12",
+              "hora": "22:00",
+              "lugar": "Clasijazz Café",
+              "ciudad": "Almería",
+              "precio": "15 €",
+              "url": "https://conciertos.club/almeria/conciertos/131396-chevere-music-group"
+            }
+          ],
+          "redes": {},
+          "youtubeChannelId": "",
+          "spotifyId": "",
+          "foto": "",
+          "videos": []
+        },
+        {
+          "nombre": "María José Santiago - Zambomba de Jerez",
+          "origen": "",
+          "estilo": [
+            "Flamenco/Copla"
+          ],
+          "porQue": "PLAZA DE TOROS DE CÓRDOBA - AUDITORIUM CLUB (RECINTO TECHADO Y ACLIMATADO) \nMaría José Santiago - Zambomba de Jerez\nMaría José Santiago llega a Córdoba para presentar su Zambomba de Jerez , una propuesta que traslada a la capital cordobesa el flamenc",
+          "cancion": {
+            "titulo": "",
+            "url": ""
+          },
+          "conciertos": [
+            {
+              "fecha": "2026-12-12",
+              "hora": "21:00",
+              "lugar": "Plaza de Toros",
+              "ciudad": "Belmez",
+              "precio": "38,50 €",
+              "url": "https://conciertos.club/cordoba/conciertos/131659-maria-jose-santiago-zambomba-de-jerez"
+            }
+          ],
+          "redes": {},
+          "youtubeChannelId": "",
+          "spotifyId": "",
+          "foto": "",
+          "videos": []
+        },
+        {
+          "nombre": "Falete",
+          "origen": "",
+          "estilo": [
+            "Flamenco/Copla"
+          ],
+          "porQue": "Artista emergente con concierto en la ventana.",
+          "cancion": {
+            "titulo": "",
+            "url": ""
+          },
+          "conciertos": [
+            {
+              "fecha": "2026-12-13",
+              "hora": "18:00",
+              "lugar": "Teatro Los Remedios",
+              "ciudad": "Sevilla",
+              "precio": "Desde 27,60 €",
+              "url": "https://www.conciertosengranada.es/conciertos/21995-falete"
+            }
+          ],
+          "redes": {},
+          "youtubeChannelId": "",
+          "spotifyId": "",
+          "foto": "",
+          "videos": []
+        },
+        {
+          "nombre": "Farrucos & Fernández.-NAVIDAD EN FAMILIA",
+          "origen": "",
+          "estilo": [
+            "Flamenco/Copla"
+          ],
+          "porQue": "Noelia Morgana",
+          "cancion": {
+            "titulo": "",
+            "url": ""
+          },
+          "conciertos": [
+            {
+              "fecha": "2026-12-13",
+              "hora": "20:30",
+              "lugar": "Cartuja Center Cite",
+              "ciudad": "Sevilla",
+              "precio": "39,50 €",
+              "url": "https://www.conciertosengranada.es/conciertos/22197-farrucos-fernandez-navidad-en-familia"
+            }
+          ],
+          "redes": {},
+          "youtubeChannelId": "",
+          "spotifyId": "",
+          "foto": "",
+          "videos": []
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11",
+      "numero": 2,
       "fecha": "2026-12-11",
       "titulo": "Semana de artistas emergentes",
       "intro": "16 artistas con conciertos entre 2026-12-04 y 2026-12-26.",
@@ -531,7 +1041,7 @@
     },
     {
       "id": "2026-12-04",
-      "numero": 2,
+      "numero": 3,
       "fecha": "2026-12-04",
       "titulo": "Semana de artistas emergentes",
       "intro": "16 artistas con conciertos entre 2026-11-27 y 2026-12-19.",
@@ -1108,7 +1618,7 @@
     },
     {
       "id": "2026-12-02",
-      "numero": 3,
+      "numero": 4,
       "fecha": "2026-12-02",
       "titulo": "Semana de artistas emergentes",
       "intro": "8 artistas con conciertos entre 2026-11-25 y 2026-12-17.",
@@ -1468,7 +1978,7 @@
     },
     {
       "id": "2026-11-27",
-      "numero": 4,
+      "numero": 5,
       "fecha": "2026-11-27",
       "titulo": "Semana de artistas emergentes",
       "intro": "8 artistas con conciertos entre 2026-11-20 y 2026-12-12.",
@@ -1774,7 +2284,7 @@
     },
     {
       "id": "2026-11-20",
-      "numero": 5,
+      "numero": 6,
       "fecha": "2026-11-20",
       "titulo": "Semana de artistas emergentes",
       "intro": "8 artistas con conciertos entre 2026-11-13 y 2026-12-05.",
@@ -2057,7 +2567,7 @@
     },
     {
       "id": "2026-11-13",
-      "numero": 6,
+      "numero": 7,
       "fecha": "2026-11-13",
       "titulo": "Folk, Flamenco joven, Rumba y Rap con Flamenco en Huétor Tájar y la provincia",
       "intro": "Cinco artistas con concierto entre el 1 y el 23 de noviembre. En la provincia de Granada, ALBOROQUE trae el folk andaluz a La Chistera (Monachil); Ermanno Panta llevó su Mediterráneo al Ool Ya Koo; y Maruja Lenon toca gratis en El Ejido. Desde Ushuaia, Luisina Kippes cierra gira en Madrid.",
@@ -2354,7 +2864,7 @@
     },
     {
       "id": "2026-11-08",
-      "numero": 7,
+      "numero": 8,
       "fecha": "2026-11-08",
       "titulo": "Cante joven en Huétor Tájar, bajo flamenco y una fueguina en Madrid",
       "intro": "Cinco artistas con concierto entre el 1 y el 23 de noviembre. En la provincia de Granada, Marta «La Niña» cantó en el Festival Flamenco Joven de Huétor Tájar y Ermanno Panta llevó su Mediterráneo al Ool Ya Koo; en Sevilla, Juanfe Pérez puso el bajo eléctrico al servicio del flamenco, y el 21 de noviembre Maruja Lenon toca gratis en El Ejido. Desde Ushuaia, Luisina Kippes cierra gira en Madrid.",
@@ -2569,7 +3079,7 @@
     },
     {
       "id": "2026-11-02",
-      "numero": 8,
+      "numero": 9,
       "fecha": "2026-11-02",
       "titulo": "Flamenco joven en Huétor Tájar, ska almeriense y una chilena de gira",
       "intro": "Cinco artistas con concierto entre el 26 de octubre y el 17 de noviembre. En Granada, la JJ Taberna recibe a Miguel Company el 6 de noviembre y a Alfredo Robles el 15, y ese mismo 6 el Festival Flamenco Joven de Huétor Tájar trae la guitarra de Antonio de la Luz. Fuera de Andalucía, la gallega Sara Sístole pasa por Radar Joven y la chilena Cancamusa arranca gira por España.",
@@ -2850,7 +3360,7 @@
     },
     {
       "id": "2026-10-25",
-      "numero": 9,
+      "numero": 10,
       "fecha": "2026-10-25",
       "titulo": "Rumba de versiones, flamenco de pueblo y folk en euskera",
       "intro": "Ocho artistas con concierto entre el 18 de octubre y el 9 de noviembre. Cuatro pasan por la JJ Taberna de Granada (30 y 31 de octubre, 1 y 7 de noviembre), y el Festival Flamenco Joven de Huétor Tájar junta el cante de Cristian de Moret con la guitarra de Juanito Campos.",
@@ -3223,7 +3733,7 @@
     },
     {
       "id": "2026-10-23",
-      "numero": 10,
+      "numero": 11,
       "fecha": "2026-10-23",
       "titulo": "Rock de Vallecas, canciones-cuento y flamenco a dos",
       "intro": "Cinco nombres para estrenar el diario: el rock con letras de Riada, el pop rock de Gon Abril, las canciones-cuento de Roura, el flamenco de Juan + Yerai y el directo guitarrero de Carmesí.",
