@@ -83,6 +83,21 @@
               "ciudad": "Roquetas de Mar",
               "precio": "32 €",
               "url": "https://conciertos.club/almeria/conciertos/120178-asi-canta-jerez-en-navidad"
+            },
+            {
+              "fecha": "2026-12-20",
+              "hora": "18:00",
+              "lugar": "Palacio de Congresos y Exposiciones",
+              "ciudad": "Granada",
+              "precio": "35,20 €",
+              "url": "https://conciertos.club/artistas/asi-canta-jerez-en-navidad"
+            },
+            {
+              "fecha": "2026-12-23",
+              "hora": "19:00",
+              "lugar": "Palacio de Congresos",
+              "ciudad": "Mérida",
+              "url": "https://conciertos.club/artistas/asi-canta-jerez-en-navidad"
             }
           ],
           "redes": {},
@@ -110,6 +125,22 @@
               "ciudad": "Sevilla",
               "precio": "12 €",
               "url": "https://www.conciertosengranada.es/conciertos/22252-argentina"
+            },
+            {
+              "fecha": "2027-01-31",
+              "hora": "19:00",
+              "lugar": "Teatro Cervantes",
+              "ciudad": "Málaga",
+              "precio": "15-72 €",
+              "url": "https://conciertos.club/artistas/argentina"
+            },
+            {
+              "fecha": "2027-06-05",
+              "hora": "19:00",
+              "lugar": "Teatro Arriaga Antzokia",
+              "ciudad": "Bilbao-Bilbo",
+              "precio": "23-45 €",
+              "url": "https://conciertos.club/artistas/argentina"
             }
           ],
           "redes": {},
@@ -259,6 +290,36 @@
               "ciudad": "Córdoba",
               "precio": "33 €",
               "url": "https://conciertos.club/cordoba/conciertos/116699-el-kanka"
+            },
+            {
+              "fecha": "2027-01-31",
+              "hora": "20:30",
+              "lugar": "Roig Arena",
+              "ciudad": "Valencia",
+              "url": "https://conciertos.club/artistas/el-kanka"
+            },
+            {
+              "fecha": "2027-02-05",
+              "hora": "20:30",
+              "lugar": "Teatro Afundación",
+              "ciudad": "Vigo",
+              "precio": "27,50 €",
+              "url": "https://conciertos.club/artistas/el-kanka"
+            },
+            {
+              "fecha": "2027-04-24",
+              "hora": "21:00",
+              "lugar": "Teatro Auditorio Roquetas de Mar",
+              "ciudad": "Roquetas de Mar",
+              "url": "https://conciertos.club/artistas/el-kanka"
+            },
+            {
+              "fecha": "2027-11-26",
+              "hora": "21:00",
+              "lugar": "Movistar Arena",
+              "ciudad": "Madrid",
+              "precio": "38,50 €",
+              "url": "https://conciertos.club/artistas/el-kanka"
             }
           ],
           "redes": {
@@ -271,12 +332,12 @@
           "foto": "",
           "videos": [
             {
-              "id": "9Z2tLUtorCc",
-              "titulo": "El Kanka - Por tu olor #ElKankaEnCasa "
+              "id": "2LRv_cEkBYg",
+              "titulo": "La canción de las plantas #ElKankaEnCasa"
             },
             {
-              "id": "HSapXfMq24s",
-              "titulo": "El Kanka - Encadenados #ElKankaEnCasa "
+              "id": "9Z2tLUtorCc",
+              "titulo": "El Kanka - Por tu olor #ElKankaEnCasa "
             }
           ]
         },
@@ -475,6 +536,14 @@
               "ciudad": "Sevilla",
               "precio": "Desde 27,60 €",
               "url": "https://www.conciertosengranada.es/conciertos/21995-falete"
+            },
+            {
+              "fecha": "2027-02-27",
+              "hora": "21:00",
+              "lugar": "Teatro Esad Málaga",
+              "ciudad": "Málaga",
+              "precio": "22,05 €",
+              "url": "https://conciertos.club/artistas/falete"
             }
           ],
           "redes": {},
