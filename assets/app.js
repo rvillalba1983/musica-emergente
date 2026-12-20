@@ -192,7 +192,7 @@
       if (extra) lugar += " <span>· " + extra + "</span>";
       if (c.url) lugar = '<a href="' + esc(c.url) + '" target="_blank" rel="noopener">' + lugar + "</a>";
       return '<li><span class="dia">' + DIAS[d.getDay()] + " " + fechaCorta(c.fecha) + '</span><span class="lugar">' + lugar +
-        '</span><span class="estado " + est.cls + '">' + est.txt + "</span></li>";
+        '</span><span class="estado ' + est.cls + '">' + est.txt + "</span></li>";
     });
     return '<ul class="conciertos">' + items.join("") + "</ul>";
   }
