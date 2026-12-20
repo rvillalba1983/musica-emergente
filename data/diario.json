@@ -307,6 +307,14 @@
               "url": "https://conciertos.club/artistas/el-kanka"
             },
             {
+              "fecha": "2027-02-06",
+              "hora": "21:00",
+              "lugar": "Teatro Colón",
+              "ciudad": "A Coruña",
+              "precio": "25,92 €",
+              "url": "https://conciertos.club/artistas/el-kanka"
+            },
+            {
               "fecha": "2027-04-24",
               "hora": "21:00",
               "lugar": "Teatro Auditorio Roquetas de Mar",
@@ -454,12 +462,12 @@
           "foto": "https://i.scdn.co/image/ab6761610000e5eba3540fcfa3129f0dfb683d54",
           "videos": [
             {
-              "id": "mZm0CZlc9so",
-              "titulo": "Galvan Real - Mi Rompecabezas (Videoclip Oficial)"
+              "id": "XHf-f2jhjq0",
+              "titulo": "Galvan Real - La Casa Sigue Igual (Lyric Video)"
             },
             {
-              "id": "guCuhDCEcFE",
-              "titulo": "Galvan Real - Polos Opuestos (Videoclip Oficial)"
+              "id": "mZm0CZlc9so",
+              "titulo": "Galvan Real - Mi Rompecabezas (Videoclip Oficial)"
             }
           ]
         },
@@ -1090,6 +1098,14 @@
               "hora": "19:30",
               "lugar": "Auditorio Manuel de Falla",
               "ciudad": "Granada",
+              "url": "https://conciertos.club/artistas/estrella-morente"
+            },
+            {
+              "fecha": "2027-02-28",
+              "hora": "20:00",
+              "lugar": "Palacio de la Ópera",
+              "ciudad": "A Coruña",
+              "precio": "36 €",
               "url": "https://conciertos.club/artistas/estrella-morente"
             },
             {
@@ -1898,6 +1914,14 @@
               "url": "https://conciertos.club/artistas/aiko-el-grupo"
             },
             {
+              "fecha": "2027-03-27",
+              "hora": "17:00",
+              "lugar": "Recinto de Festivales de Benicàssim",
+              "ciudad": "Benicassim",
+              "precio": "79,50 €",
+              "url": "https://conciertos.club/artistas/aiko-el-grupo"
+            },
+            {
               "fecha": "2027-04-09",
               "hora": "21:00",
               "lugar": "Jimmy Jazz Gasteiz",
@@ -2175,10 +2199,50 @@
               "url": "https://conciertos.club/artistas/maria-ruiz"
             },
             {
+              "fecha": "2027-01-23",
+              "hora": "20:00",
+              "lugar": "Casa das Crechas",
+              "ciudad": "Santiago de Compostela",
+              "precio": "16 €",
+              "url": "https://conciertos.club/artistas/maria-ruiz"
+            },
+            {
               "fecha": "2027-02-06",
               "hora": "21:30",
               "lugar": "Sala Euterpe",
               "ciudad": "Alicante",
+              "precio": "16 €",
+              "url": "https://conciertos.club/artistas/maria-ruiz"
+            },
+            {
+              "fecha": "2027-02-19",
+              "hora": "21:30",
+              "lugar": "Café de Alba",
+              "ciudad": "Murcia",
+              "precio": "16 €",
+              "url": "https://conciertos.club/artistas/maria-ruiz"
+            },
+            {
+              "fecha": "2027-02-20",
+              "hora": "21:30",
+              "lugar": "Café de Alba",
+              "ciudad": "Murcia",
+              "precio": "16 €",
+              "url": "https://conciertos.club/artistas/maria-ruiz"
+            },
+            {
+              "fecha": "2027-04-30",
+              "hora": "21:00",
+              "lugar": "Azkena",
+              "ciudad": "Bilbao-Bilbo",
+              "precio": "16 €",
+              "url": "https://conciertos.club/artistas/maria-ruiz"
+            },
+            {
+              "fecha": "2027-05-21",
+              "hora": "20:30",
+              "lugar": "Independance Club",
+              "ciudad": "Madrid",
               "precio": "16 €",
               "url": "https://conciertos.club/artistas/maria-ruiz"
             }
