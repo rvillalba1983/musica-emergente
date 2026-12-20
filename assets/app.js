@@ -126,9 +126,9 @@
   function renderAHora(entradas) {
     var contenedor = document.getElementById("ahora-contenido");
     var titulo = document.getElementById("ahora-titulo");
-    var hoy = hoy();
-    var manana = new Date(hoy.getFullYear(), hoy.getMonth(), hoy.getDate() + 1);
-    var hoyLarga = hoy.getDate() + " de " + MESES[hoy.getMonth()] + " de " + hoy.getFullYear();
+    var hoyObj = hoy();
+    var manana = new Date(hoyObj.getFullYear(), hoyObj.getMonth(), hoyObj.getDate() + 1);
+    var hoyLarga = hoyObj.getDate() + " de " + MESES[hoyObj.getMonth()] + " de " + hoyObj.getFullYear();
     var mananaLarga = manana.getDate() + " de " + MESES[manana.getMonth()] + " de " + manana.getFullYear();
 
     var lista = recogerConciertosHoyOMañana(entradas);
