@@ -127,49 +127,53 @@
     var contenedor = document.getElementById("ahora-contenido");
     var titulo = document.getElementById("ahora-titulo");
     var hoyObj = hoy();
-    var manana = new Date(hoyObj.getFullYear(), hoyObj.getMonth(), hoyObj.getDate() + 1);
-    var hoyLarga = hoyObj.getDate() + " de " + MESES[hoyObj.getMonth()] + " de " + hoyObj.getFullYear();
-    var mananaLarga = manana.getDate() + " de " + MESES[manana.getMonth()] + " de " + manana.getFullYear();
+    var fechaDesde = hoyObj.getFullYear() + "-" + String(hoyObj.getMonth() + 1).padStart(2, "0") + "-" + String(hoyObj.getDate()).padStart(2, "0");
+    var fechaHastaObj = new Date(hoyObj.getFullYear(), hoyObj.getMonth(), hoyObj.getDate() + 7);
+    var fechaHasta = fechaHastaObj.getFullYear() + "-" + String(fechaHastaObj.getMonth() + 1).padStart(2, "0") + "-" + String(fechaHastaObj.getDate()).padStart(2, "0");
 
-    var lista = recogerConciertosHoyOMañana(entradas);
+    var lista = recogerConciertosProximosSieteDias(entradas);
 
     if (!lista.length) {
       titulo.textContent = "Conciertos de hoy y mañana";
-      contenedor.innerHTML = '<p class="error">No hay conciertos confirmados para ' + hoyLarga + " ni para " + mananaLarga + " en el diario actual.</p>";
+      contenedor.innerHTML = '<p class="error">No hay conciertos confirmados para ' + fechaDesde + " ni para " + fechaHasta + " en el diario actual.</p>";
       document.getElementById("ahora").style.display = "none";
       return;
     }
 
-    titulo.textContent = "Conciertos de hoy (" + hoyLarga + ") y mañana (" + mananaLarga + ")";
+    titulo.textContent = "Conciertos entre " + fechaDesde + " y " + fechaHasta;
 
+    var mananaObj = new Date(hoyObj.getFullYear(), hoyObj.getMonth(), hoyObj.getDate() + 1);
+    var mananaStr2 = mananaObj.getFullYear() + "-" + String(mananaObj.getMonth() + 1).padStart(2, "0") + "-" + String(mananaObj.getDate()).padStart(2, "0");
     var html = lista.map(function (c) {
       var lugar = c.lugar;
       if (c.extra) lugar += " · " + c.extra;
       if (c.url) lugar = '<a href="' + esc(c.url) + '" target="_blank" rel="noopener">' + lugar + "</a>";
-      return '<li><span class="dia">' + (c.esHoy ? "HOY" : "MAÑANA") + '</span><strong>' + c.artista + '</strong><span class="lugar">' + lugar + '</span></li>';
+      var etiqueta = c.esHoy ? "HOY" : c.fecha === mananaStr2 ? "MAÑANA" : c.fecha.split("-")[2] + "/" + c.fecha.split("-")[1];
+      return '<li><span class="dia">' + etiqueta + '</span><strong>' + c.artista + '</strong><span class="lugar">' + lugar + '</span></li>';
     }).join("");
 
     contenedor.innerHTML = '<h3 class="subtitulo-ahora">Próximos conciertos</h3><ul class="conciertos-ahora">' + html + "</ul>";
     document.getElementById("ahora").style.display = "block";
   }
 
-  function recogerConciertosHoyOMañana(entradas) {
+  function recogerConciertosProximosSieteDias(entradas) {
     var coleccion = [];
-    var hoyStr = hoy().getFullYear() + "-" + String(hoy().getMonth() + 1).padStart(2, "0") + "-" + String(hoy().getDate()).padStart(2, "0");
-    var manana = new Date(hoy().getFullYear(), hoy().getMonth(), hoy().getDate() + 1);
-    var mananaStr = manana.getFullYear() + "-" + String(manana.getMonth() + 1).padStart(2, "0") + "-" + String(manana.getDate()).padStart(2, "0");
+    var hoyObj = hoy();
+    var fechaDesde = hoyObj.getFullYear() + "-" + String(hoyObj.getMonth() + 1).padStart(2, "0") + "-" + String(hoyObj.getDate()).padStart(2, "0");
+    var fechaHastaObj = new Date(hoyObj.getFullYear(), hoyObj.getMonth(), hoyObj.getDate() + 7);
+    var fechaHasta = fechaHastaObj.getFullYear() + "-" + String(fechaHastaObj.getMonth() + 1).padStart(2, "0") + "-" + String(fechaHastaObj.getDate()).padStart(2, "0");
 
     entradas.forEach(function (e) {
       (e.artistas || []).forEach(function (a) {
         (a.conciertos || []).forEach(function (c) {
-          if (c.fecha === hoyStr || c.fecha === mananaStr) {
+          if (c.fecha >= fechaDesde && c.fecha <= fechaHasta) {
             coleccion.push({
               artista: esc(a.nombre),
               fecha: c.fecha,
               lugar: esc(c.lugar) + (c.ciudad ? " · " + esc(c.ciudad) : ""),
               extra: [c.hora, c.precio].filter(Boolean).map(esc).join(" · "),
               url: c.url || null,
-              esHoy: c.fecha === hoyStr
+              esHoy: c.fecha === fechaDesde
             });
           }
         });
