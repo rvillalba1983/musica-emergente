@@ -275,7 +275,7 @@
     b.parentNode.replaceChild(f, b);
   });
 
-  fetch("data/diario.json", { cache: "no-cache" })
+  fetch("data/diario.json")
     .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then(render)
     .catch(function () {
