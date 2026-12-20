@@ -278,7 +278,8 @@
   fetch("data/diario.json")
     .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then(render)
-    .catch(function () {
+    .catch(function (e) {
+      console.error('Diario load error:', e);
       document.getElementById("diario").innerHTML = '<p class="error">No se ha podido cargar el diario. Recarga la página en un momento.</p>';
     });
 })();
