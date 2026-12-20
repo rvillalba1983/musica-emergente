@@ -174,6 +174,7 @@
           }
         });
       });
+    });
 
     coleccion.sort(function (a, b) {
       if (a.esHoy !== b.esHoy) return a.esHoy ? -1 : 1;
