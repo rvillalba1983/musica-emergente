@@ -3,8 +3,532 @@
   "subtitulo": "Diario semanal de artistas emergentes que están tocando en bares, salas, festivales y pueblos de España y Latinoamérica.",
   "entradas": [
     {
-      "id": "2026-12-18",
+      "id": "2026-12-25",
       "numero": 1,
+      "fecha": "2026-12-25",
+      "titulo": "Semana de artistas emergentes",
+      "intro": "16 artistas con conciertos entre 2026-12-18 y 2027-01-09.",
+      "ventana": {
+        "desde": "2026-12-18",
+        "hasta": "2027-01-09"
+      },
+      "artistas": [
+        {
+          "nombre": "LOS GOZOS DE DICIEMBRE - ‘COPLILLAS DE AGUARDIENTE’",
+          "origen": "",
+          "estilo": [
+            "Flamenco/Copla"
+          ],
+          "porQue": "Artista emergente con concierto en la ventana.",
+          "cancion": {
+            "titulo": "",
+            "url": ""
+          },
+          "conciertos": [
+            {
+              "fecha": "2026-12-17",
+              "hora": "20:00",
+              "lugar": "Fundación Cajasol",
+              "ciudad": "Sevilla",
+              "precio": "12 €",
+              "url": "https://www.conciertosengranada.es/conciertos/22255-los-gozos-de-diciembre-coplillas-de-aguardiente"
+            }
+          ],
+          "redes": {},
+          "youtubeChannelId": "",
+          "spotifyId": "",
+          "foto": "",
+          "videos": []
+        },
+        {
+          "nombre": "Salsa Jam",
+          "origen": "",
+          "estilo": [
+            "Música Latina"
+          ],
+          "porQue": "Chévere Music Group presenta una nueva temporada de SALSA JAM \nUna cita mensual donde la música se hace EN VIVO, donde la improvisación manda y donde cada noche puede convertirse en una auténtica descarga.\nSalsa brava Latin Jazz Percusión y descarga ",
+          "cancion": {
+            "titulo": "",
+            "url": ""
+          },
+          "conciertos": [
+            {
+              "fecha": "2026-12-17",
+              "hora": "22:00",
+              "lugar": "Port Of Spain",
+              "ciudad": "Almería",
+              "precio": "Entrada libre",
+              "url": "https://conciertos.club/almeria/conciertos/131393-salsa-jam"
+            }
+          ],
+          "redes": {},
+          "youtubeChannelId": "",
+          "spotifyId": "",
+          "foto": "",
+          "videos": []
+        },
+        {
+          "nombre": "Triana le canta a la Navidad",
+          "origen": "",
+          "estilo": [
+            "Flamenco/Copla"
+          ],
+          "porQue": "Artista emergente con concierto en la ventana.",
+          "cancion": {
+            "titulo": "",
+            "url": ""
+          },
+          "conciertos": [
+            {
+              "fecha": "2026-12-18",
+              "hora": "21:00",
+              "lugar": "Teatro Triana",
+              "ciudad": "Sevilla",
+              "url": "https://www.conciertosengranada.es/conciertos/21881-triana-le-canta-a-la-navidad"
+            }
+          ],
+          "redes": {},
+          "youtubeChannelId": "UCCO-RjVBlO7eqfFs7VL1APA",
+          "spotifyId": "",
+          "foto": "",
+          "videos": [
+            {
+              "id": "o3NLLK3IRiU",
+              "titulo": "TRIANA LE CANTA A LA NAVIDAD - ADMIRANDO UNA ESTRELLA - 2026"
+            }
+          ]
+        },
+        {
+          "nombre": "RAYA REAL",
+          "origen": "",
+          "estilo": [
+            "Flamenco/Copla",
+            "Mestizaje/Fusión"
+          ],
+          "porQue": "Le Gatto Swing Le Gatto es una banda de swing y jazz tradicional, compuesta por cinco miembros de diferentes partes del mundo: Granada, Cáceres, Colombia y Argentina.\nLa banda se formó en Granada a mediados del año 2022 donde realizan actuaciones cad",
+          "cancion": {
+            "titulo": "",
+            "url": ""
+          },
+          "conciertos": [
+            {
+              "fecha": "2026-12-18",
+              "hora": "21:30",
+              "lugar": "Cartuja Center Cite",
+              "ciudad": "Sevilla",
+              "precio": "Desde 38,50 €",
+              "url": "https://www.conciertosengranada.es/conciertos/22199-raya-real"
+            },
+            {
+              "fecha": "2026-12-19",
+              "hora": "21:00",
+              "lugar": "Palacio de Congresos de Córdoba",
+              "ciudad": "Córdoba",
+              "url": "https://conciertos.club/cordoba/conciertos/128886-raya-real"
+            },
+            {
+              "fecha": "2026-12-20",
+              "hora": "21:00",
+              "lugar": "Teatro Auditorio Felipe VI",
+              "ciudad": "Estepona",
+              "url": "https://conciertos.club/malaga/conciertos/128885-raya-real"
+            }
+          ],
+          "redes": {},
+          "youtubeChannelId": "UCuWg5vxusYL48_bUDuG04tg",
+          "spotifyId": "",
+          "foto": "",
+          "videos": [
+            {
+              "id": "J5Gf93_bgXA",
+              "titulo": "Raya Real - Chantaje (Lyric Video)"
+            },
+            {
+              "id": "S3E3RobTi7Y",
+              "titulo": "Raya Real - La Bicicleta (Lyric Video)"
+            }
+          ]
+        },
+        {
+          "nombre": "Juani de la Isla",
+          "origen": "",
+          "estilo": [
+            "Flamenco/Copla"
+          ],
+          "porQue": "JUANI DE LA ISLA – LIBERTAD EN NAVIDAD \n«LIBERTAD EN NAVIDAD» es el espectáculo que el guitarrista y compositor isleño JUANI DE LA ISLA ofrecerá el próximo 18 de diciembre en el Real Teatro de Las Cortes de San Fernando.\nDespués de su paso por Japón ",
+          "cancion": {
+            "titulo": "",
+            "url": ""
+          },
+          "conciertos": [
+            {
+              "fecha": "2026-12-18",
+              "hora": "20:00",
+              "lugar": "Real Teatro de las Cortes",
+              "ciudad": "San Fernando",
+              "precio": "14-20 €",
+              "url": "https://conciertos.club/cadiz/conciertos/131661-juani-de-la-isla"
+            }
+          ],
+          "redes": {},
+          "youtubeChannelId": "",
+          "spotifyId": "",
+          "foto": "",
+          "videos": []
+        },
+        {
+          "nombre": "ZAMBOMBA RAÚL \"EL BALILLA\"",
+          "origen": "",
+          "estilo": [
+            "Flamenco/Copla"
+          ],
+          "porQue": "Nico Wolo Nico Wolo es un vocalista polifacético y bilingue que interpreta Jazz, R&B, Soul, Salsa y Boleros. Se crió cantando Barbershop Quartet y opera en su tierra natal de Oregon. De adolescente fue a estudiar en america latina y se enamoró de los",
+          "cancion": {
+            "titulo": "",
+            "url": ""
+          },
+          "conciertos": [
+            {
+              "fecha": "2026-12-19",
+              "hora": "21:00",
+              "lugar": "Teatro Triana",
+              "ciudad": "Sevilla",
+              "precio": "15,50 €",
+              "url": "https://www.conciertosengranada.es/conciertos/21884-zambomba-raul-el-balilla"
+            }
+          ],
+          "redes": {},
+          "youtubeChannelId": "",
+          "spotifyId": "",
+          "foto": "",
+          "videos": []
+        },
+        {
+          "nombre": "CARMEN FERRE",
+          "origen": "",
+          "estilo": [
+            "Cantautores"
+          ],
+          "porQue": "Eneko Alberdi Quartet Eneko Alberdi es un guitarrista vasco nacido en Eibar y afincado en la provincia de Málaga desde hace años y promotor de infinidad de proyectos orientados a la fusión de estilos, fundamentalmente jazz, blues y rock (es un apasio",
+          "cancion": {
+            "titulo": "",
+            "url": ""
+          },
+          "conciertos": [
+            {
+              "fecha": "2026-12-19",
+              "hora": "21:30",
+              "lugar": "Cartuja Center Cite",
+              "ciudad": "Sevilla",
+              "precio": "Desde 16,50 €",
+              "url": "https://www.conciertosengranada.es/conciertos/22201-carmen-ferre"
+            }
+          ],
+          "redes": {
+            "facebook": "https://www.facebook.com/carmenferreoficial/",
+            "instagram": "https://www.instagram.com/carmenferree_"
+          },
+          "youtubeChannelId": "UCpy2X3-L7W0nbssKR674_iQ",
+          "spotifyId": "",
+          "foto": "",
+          "videos": [
+            {
+              "id": "nukXT-1PWMI",
+              "titulo": "Carmen Ferre - Cuidaré de Ti (Videoclip Oficial) | Os quiero, abuelos ❤️"
+            },
+            {
+              "id": "e5Pxf4Lstiw",
+              "titulo": "Carmen Ferre - tengo miedo (Official Video)"
+            }
+          ]
+        },
+        {
+          "nombre": "Salvar Doñana",
+          "origen": "",
+          "estilo": [
+            "Mestizaje/Fusión"
+          ],
+          "porQue": "Artista emergente con concierto en la ventana.",
+          "cancion": {
+            "titulo": "",
+            "url": ""
+          },
+          "conciertos": [
+            {
+              "fecha": "2026-12-19",
+              "hora": "21:30",
+              "lugar": "Sala Hollander",
+              "ciudad": "Sevilla",
+              "url": "https://www.conciertosengranada.es/conciertos/22349-salvar-donana"
+            }
+          ],
+          "redes": {},
+          "youtubeChannelId": "UCcgofqylAg75FE3cjeXSj7A",
+          "spotifyId": "",
+          "foto": "",
+          "videos": [
+            {
+              "id": "wUyIugofVdc",
+              "titulo": "SALVAR DOÑANA - El Kiosko de mi barrio"
+            },
+            {
+              "id": "AcRYj7tEe3o",
+              "titulo": "SALVAR DOÑANA \"Ska Fever\""
+            }
+          ]
+        },
+        {
+          "nombre": "El Bastón de la Vieja",
+          "origen": "",
+          "estilo": [
+            "Mestizaje/Fusión"
+          ],
+          "porQue": "Artista emergente con concierto en la ventana.",
+          "cancion": {
+            "titulo": "",
+            "url": ""
+          },
+          "conciertos": [
+            {
+              "fecha": "2026-12-19",
+              "hora": "22:00",
+              "lugar": "Sala Even",
+              "ciudad": "Sevilla",
+              "precio": "10 €",
+              "url": "https://www.conciertosengranada.es/conciertos/22281-el-baston-de-la-vieja"
+            }
+          ],
+          "redes": {
+            "bandcamp": "https://elbastondelavieja.bandcamp.com/",
+            "facebook": "https://www.facebook.com/elbastondela..",
+            "instagram": "https://www.instagram.com/elbastondelavieja/"
+          },
+          "youtubeChannelId": "UCW7W9Ra-AXMF2OTG0CWzTdg",
+          "spotifyId": "",
+          "foto": "",
+          "videos": [
+            {
+              "id": "XzoJkxiwx-s",
+              "titulo": "LOS MÉTODOS PIQUETEROS Las Manos de Filippi y El Bastón de la Vieja"
+            },
+            {
+              "id": "aN8nMp0UPxw",
+              "titulo": "El Bastón de la Vieja - Con Tó y Con Eso EP"
+            }
+          ]
+        },
+        {
+          "nombre": "LAS RODES",
+          "origen": "",
+          "estilo": [
+            "Mestizaje/Fusión"
+          ],
+          "porQue": "Las Rodes presenta una propuesta que fusiona el quejío flamenco más auténtico con sonidos latinos y contemporáneos. Un estilo propio que nace de su herencia familiar y de una conexión natural con la música desde la infancia.\nA lo largo de su trayecto",
+          "cancion": {
+            "titulo": "",
+            "url": ""
+          },
+          "conciertos": [
+            {
+              "fecha": "2026-12-19",
+              "hora": "22:30",
+              "lugar": "Sala Impala",
+              "ciudad": "Córdoba",
+              "precio": "22 €",
+              "url": "https://conciertos.club/cordoba/conciertos/127736-las-rodes"
+            }
+          ],
+          "redes": {
+            "instagram": "https://www.instagram.com/lasrodes_oficial",
+            "tiktok": "https://www.tiktok.com/@lasrodes.oficial"
+          },
+          "youtubeChannelId": "UCTUg7giAXYATFwoEF7aJm4A",
+          "spotifyId": "",
+          "foto": "",
+          "videos": [
+            {
+              "id": "BvLEN8f4R80",
+              "titulo": "Las Rodes - Si me amas (Vídeo Oficial)"
+            },
+            {
+              "id": "qxi8zoRCFog",
+              "titulo": "Las Rodes - Se Te Ve (Vídeo Oficial)"
+            }
+          ]
+        },
+        {
+          "nombre": "BANDA GIBRALJAIRE",
+          "origen": "",
+          "estilo": [
+            "Folk"
+          ],
+          "porQue": "50 ANIVERSARIO BANDA GIBRALJAIRE",
+          "cancion": {
+            "titulo": "",
+            "url": ""
+          },
+          "conciertos": [
+            {
+              "fecha": "2026-12-19",
+              "hora": "11:00",
+              "lugar": "Teatro Cervantes",
+              "ciudad": "Málaga",
+              "precio": "5-10 €",
+              "url": "https://conciertos.club/malaga/conciertos/131820-banda-gibraljaire"
+            }
+          ],
+          "redes": {},
+          "youtubeChannelId": "",
+          "spotifyId": "",
+          "foto": "",
+          "videos": []
+        },
+        {
+          "nombre": "Carminho- La nueva luz del fado",
+          "origen": "",
+          "estilo": [
+            "Folk"
+          ],
+          "porQue": "Artista emergente con concierto en la ventana.",
+          "cancion": {
+            "titulo": "",
+            "url": ""
+          },
+          "conciertos": [
+            {
+              "fecha": "2026-12-20",
+              "hora": "20:00",
+              "lugar": "Teatro Maestranza",
+              "ciudad": "Sevilla",
+              "precio": "Desde 15 €",
+              "url": "https://www.conciertosengranada.es/conciertos/21678-carminho-la-nueva-luz-del-fado"
+            }
+          ],
+          "redes": {},
+          "youtubeChannelId": "",
+          "spotifyId": "",
+          "foto": "",
+          "videos": []
+        },
+        {
+          "nombre": "Farruquito",
+          "origen": "",
+          "estilo": [
+            "Flamenco/Copla"
+          ],
+          "porQue": "Artista emergente con concierto en la ventana.",
+          "cancion": {
+            "titulo": "",
+            "url": ""
+          },
+          "conciertos": [
+            {
+              "fecha": "2026-12-22",
+              "hora": "20:00",
+              "lugar": "Fundación Cajasol",
+              "ciudad": "Sevilla",
+              "precio": "12 €",
+              "url": "https://www.conciertosengranada.es/conciertos/22257-farruquito"
+            }
+          ],
+          "redes": {},
+          "youtubeChannelId": "",
+          "spotifyId": "",
+          "foto": "",
+          "videos": []
+        },
+        {
+          "nombre": "AURORA – DIEGO EL CIGALA",
+          "origen": "",
+          "estilo": [
+            "Flamenco/Copla"
+          ],
+          "porQue": "LALA TAMAR y OFER RONEN \nMÚSICA del NORTE de ÁFRICA",
+          "cancion": {
+            "titulo": "",
+            "url": ""
+          },
+          "conciertos": [
+            {
+              "fecha": "2026-12-23",
+              "hora": "20:00",
+              "lugar": "Cartuja Center Cite",
+              "ciudad": "Sevilla",
+              "precio": "Desde 60,50 €",
+              "url": "https://www.conciertosengranada.es/conciertos/22208-aurora-diego-el-cigala"
+            }
+          ],
+          "redes": {},
+          "youtubeChannelId": "",
+          "spotifyId": "",
+          "foto": "",
+          "videos": []
+        },
+        {
+          "nombre": "Nuevos Aires",
+          "origen": "",
+          "estilo": [
+            "Música Latina"
+          ],
+          "porQue": "La formación almeriense Nuevos Aires vuelve a Clasijazz para ofrecer su ya tradicional concierto/fiesta de Navidad, en la que presentarán lo mejor de su repertorio de versiones de éxitos de la música latina, de autores tan clásicos como Benny Moré o ",
+          "cancion": {
+            "titulo": "",
+            "url": ""
+          },
+          "conciertos": [
+            {
+              "fecha": "2026-12-26",
+              "hora": "20:30",
+              "lugar": "Clasijazz Café",
+              "ciudad": "Almería",
+              "precio": "15 €",
+              "url": "https://conciertos.club/almeria/conciertos/131407-nuevos-aires"
+            }
+          ],
+          "redes": {},
+          "youtubeChannelId": "",
+          "spotifyId": "",
+          "foto": "",
+          "videos": []
+        },
+        {
+          "nombre": "Diego El Cigala",
+          "origen": "",
+          "estilo": [
+            "Flamenco/Copla"
+          ],
+          "porQue": "Diego El Cigala",
+          "cancion": {
+            "titulo": "",
+            "url": ""
+          },
+          "conciertos": [
+            {
+              "fecha": "2026-12-19",
+              "hora": "20:00",
+              "lugar": "Palacio de Congresos",
+              "ciudad": "Zaragoza",
+              "url": "https://conciertos.club/zaragoza/conciertos/130532-diego-el-cigala"
+            },
+            {
+              "fecha": "2026-12-26",
+              "hora": "20:30",
+              "lugar": "Auditorio Maestro Padilla",
+              "ciudad": "Almería",
+              "url": "https://conciertos.club/almeria/conciertos/131499-diego-el-cigala"
+            }
+          ],
+          "redes": {},
+          "youtubeChannelId": "",
+          "spotifyId": "",
+          "foto": "",
+          "videos": []
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18",
+      "numero": 2,
       "fecha": "2026-12-18",
       "titulo": "Semana de artistas emergentes",
       "intro": "16 artistas con conciertos entre 2026-12-11 y 2027-01-02.",
@@ -612,7 +1136,7 @@
     },
     {
       "id": "2026-12-11",
-      "numero": 2,
+      "numero": 3,
       "fecha": "2026-12-11",
       "titulo": "Semana de artistas emergentes",
       "intro": "16 artistas con conciertos entre 2026-12-04 y 2026-12-26.",
@@ -1147,7 +1671,7 @@
     },
     {
       "id": "2026-12-04",
-      "numero": 3,
+      "numero": 4,
       "fecha": "2026-12-04",
       "titulo": "Semana de artistas emergentes",
       "intro": "16 artistas con conciertos entre 2026-11-27 y 2026-12-19.",
@@ -1724,7 +2248,7 @@
     },
     {
       "id": "2026-12-02",
-      "numero": 4,
+      "numero": 5,
       "fecha": "2026-12-02",
       "titulo": "Semana de artistas emergentes",
       "intro": "8 artistas con conciertos entre 2026-11-25 y 2026-12-17.",
@@ -2092,7 +2616,7 @@
     },
     {
       "id": "2026-11-27",
-      "numero": 5,
+      "numero": 6,
       "fecha": "2026-11-27",
       "titulo": "Semana de artistas emergentes",
       "intro": "8 artistas con conciertos entre 2026-11-20 y 2026-12-12.",
@@ -2438,7 +2962,7 @@
     },
     {
       "id": "2026-11-20",
-      "numero": 6,
+      "numero": 7,
       "fecha": "2026-11-20",
       "titulo": "Semana de artistas emergentes",
       "intro": "8 artistas con conciertos entre 2026-11-13 y 2026-12-05.",
@@ -2721,7 +3245,7 @@
     },
     {
       "id": "2026-11-13",
-      "numero": 7,
+      "numero": 8,
       "fecha": "2026-11-13",
       "titulo": "Folk, Flamenco joven, Rumba y Rap con Flamenco en Huétor Tájar y la provincia",
       "intro": "Cinco artistas con concierto entre el 1 y el 23 de noviembre. En la provincia de Granada, ALBOROQUE trae el folk andaluz a La Chistera (Monachil); Ermanno Panta llevó su Mediterráneo al Ool Ya Koo; y Maruja Lenon toca gratis en El Ejido. Desde Ushuaia, Luisina Kippes cierra gira en Madrid.",
@@ -3018,7 +3542,7 @@
     },
     {
       "id": "2026-11-08",
-      "numero": 8,
+      "numero": 9,
       "fecha": "2026-11-08",
       "titulo": "Cante joven en Huétor Tájar, bajo flamenco y una fueguina en Madrid",
       "intro": "Cinco artistas con concierto entre el 1 y el 23 de noviembre. En la provincia de Granada, Marta «La Niña» cantó en el Festival Flamenco Joven de Huétor Tájar y Ermanno Panta llevó su Mediterráneo al Ool Ya Koo; en Sevilla, Juanfe Pérez puso el bajo eléctrico al servicio del flamenco, y el 21 de noviembre Maruja Lenon toca gratis en El Ejido. Desde Ushuaia, Luisina Kippes cierra gira en Madrid.",
@@ -3233,7 +3757,7 @@
     },
     {
       "id": "2026-11-02",
-      "numero": 9,
+      "numero": 10,
       "fecha": "2026-11-02",
       "titulo": "Flamenco joven en Huétor Tájar, ska almeriense y una chilena de gira",
       "intro": "Cinco artistas con concierto entre el 26 de octubre y el 17 de noviembre. En Granada, la JJ Taberna recibe a Miguel Company el 6 de noviembre y a Alfredo Robles el 15, y ese mismo 6 el Festival Flamenco Joven de Huétor Tájar trae la guitarra de Antonio de la Luz. Fuera de Andalucía, la gallega Sara Sístole pasa por Radar Joven y la chilena Cancamusa arranca gira por España.",
@@ -3514,7 +4038,7 @@
     },
     {
       "id": "2026-10-25",
-      "numero": 10,
+      "numero": 11,
       "fecha": "2026-10-25",
       "titulo": "Rumba de versiones, flamenco de pueblo y folk en euskera",
       "intro": "Ocho artistas con concierto entre el 18 de octubre y el 9 de noviembre. Cuatro pasan por la JJ Taberna de Granada (30 y 31 de octubre, 1 y 7 de noviembre), y el Festival Flamenco Joven de Huétor Tájar junta el cante de Cristian de Moret con la guitarra de Juanito Campos.",
@@ -3887,7 +4411,7 @@
     },
     {
       "id": "2026-10-23",
-      "numero": 11,
+      "numero": 12,
       "fecha": "2026-10-23",
       "titulo": "Rock de Vallecas, canciones-cuento y flamenco a dos",
       "intro": "Cinco nombres para estrenar el diario: el rock con letras de Riada, el pop rock de Gon Abril, las canciones-cuento de Roura, el flamenco de Juan + Yerai y el directo guitarrero de Carmesí.",
