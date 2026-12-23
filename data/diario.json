@@ -315,10 +315,31 @@
               "url": "https://conciertos.club/artistas/el-kanka"
             },
             {
+              "fecha": "2027-03-20",
+              "hora": "21:00",
+              "lugar": "Pop & Roll Circus",
+              "ciudad": "Málaga",
+              "url": "https://conciertos.club/artistas/el-kanka"
+            },
+            {
+              "fecha": "2027-04-16",
+              "hora": "21:00",
+              "lugar": "Momart Theatre",
+              "ciudad": "Cádiz",
+              "url": "https://conciertos.club/artistas/el-kanka"
+            },
+            {
               "fecha": "2027-04-24",
               "hora": "21:00",
               "lugar": "Teatro Auditorio Roquetas de Mar",
               "ciudad": "Roquetas de Mar",
+              "url": "https://conciertos.club/artistas/el-kanka"
+            },
+            {
+              "fecha": "2027-04-30",
+              "hora": "21:00",
+              "lugar": "Oasis Club Teatro",
+              "ciudad": "Zaragoza",
               "url": "https://conciertos.club/artistas/el-kanka"
             },
             {
