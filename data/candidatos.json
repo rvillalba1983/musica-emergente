@@ -1,74 +1,41 @@
 {
-  "generado": "2026-12-17T21:31+00:00",
-  "fecha_entrada": "2026-12-18",
+  "generado": "2026-12-24T22:13+00:00",
+  "fecha_entrada": "2026-12-25",
   "ventana": {
-    "desde": "2026-12-11",
-    "hasta": "2027-01-02"
+    "desde": "2026-12-18",
+    "hasta": "2027-01-09"
   },
   "aviso": "Lista automática SIN revisar: el canal de YouTube y el Spotify se han emparejado por nombre y pueden ser de otro artista homónimo. Compruébalo antes de publicar.",
   "youtube_bloqueado": false,
   "candidatos": [
     {
-      "nombre": "LOS GOZOS DE DICIEMBRE - ‘COPLILLAS DE AGUARDIENTE’",
+      "nombre": "Cremita Jam",
       "estilos": [
-        "Flamenco/Copla"
+        "Mestizaje/Fusión"
       ],
-      "zona": "Andalucía",
+      "zona": "Granada",
       "conciertos": [
         {
-          "fecha": "2026-12-17",
-          "hora": "20:00",
-          "lugar": "Fundación Cajasol",
-          "ciudad": "Sevilla",
-          "precio": "12 €",
-          "url": "https://www.conciertosengranada.es/conciertos/22255-los-gozos-de-diciembre-coplillas-de-aguardiente"
+          "fecha": "2026-12-30",
+          "hora": "20:30",
+          "lugar": "JJ Taberna",
+          "ciudad": "Granada",
+          "precio": "15 €",
+          "url": "https://www.conciertosengranada.es/conciertos/133885-rubem-dantas-cremita-jam"
         }
       ],
-      "bio": "",
-      "youtube": null
-    },
-    {
-      "nombre": "Salsa Jam",
-      "estilos": [
-        "Música Latina"
-      ],
-      "zona": "Andalucía",
-      "conciertos": [
-        {
-          "fecha": "2026-12-17",
-          "hora": "22:00",
-          "lugar": "Port Of Spain",
-          "ciudad": "Almería",
-          "precio": "Entrada libre",
-          "url": "https://conciertos.club/almeria/conciertos/131393-salsa-jam"
-        }
-      ],
-      "bio": "Chévere Music Group presenta una nueva temporada de SALSA JAM \nUna cita mensual donde la música se hace EN VIVO, donde la improvisación manda y donde cada noche puede convertirse en una auténtica descarga.\nSalsa brava Latin Jazz Percusión y descarga Y lo más importante… ¡LA JAM ESTÁ ABIERTA! Si eres músico, cantante o instrumentista y quieres participar, trae tu instrumento, tu voz y tus ganas de compartir escenario. Y si lo tuyo es bailar y disfrutar… ¡también eres parte de la Jam!",
-      "youtube": null
-    },
-    {
-      "nombre": "Triana le canta a la Navidad",
-      "estilos": [
-        "Flamenco/Copla"
-      ],
-      "zona": "Andalucía",
-      "conciertos": [
-        {
-          "fecha": "2026-12-18",
-          "hora": "21:00",
-          "lugar": "Teatro Triana",
-          "ciudad": "Sevilla",
-          "url": "https://www.conciertosengranada.es/conciertos/21881-triana-le-canta-a-la-navidad"
-        }
-      ],
-      "bio": "",
+      "bio": "Cremita Jam ft. Rubem Dantas El Padre del cajón flamenco, vuele a la mítica jam de Flamenco-Jazz de Granada.\nRubem fue el primero en tocar el cajón peruano en una formación flamenca, músico del sexteto de Paco de Lucía durante más de una década.",
       "youtube": {
-        "channelId": "UCCO-RjVBlO7eqfFs7VL1APA",
-        "url": "https://www.youtube.com/@TrianalecantaalaNavidadOficial",
+        "channelId": "UCgWkMnen-TqprcsAO3kN_NA",
+        "url": "https://www.youtube.com/@cremitajam",
         "videos": [
           {
-            "id": "o3NLLK3IRiU",
-            "titulo": "TRIANA LE CANTA A LA NAVIDAD - ADMIRANDO UNA ESTRELLA - 2026"
+            "id": "Mgj1CpLbGMU",
+            "titulo": "Cremita Jam - Dos puñales"
+          },
+          {
+            "id": "wJw_8Nl3YzU",
+            "titulo": "\"El Faro\" - Del Maestro Jorge Pardo @soyjorgepardo  (invitado especial) en Cremita-Jam"
           }
         ],
         "enlaces": []
@@ -76,376 +43,127 @@
       "redes_enlazadas": {}
     },
     {
-      "nombre": "RAYA REAL",
+      "nombre": "Las 3 pesetas",
       "estilos": [
-        "Flamenco/Copla",
         "Mestizaje/Fusión"
+      ],
+      "zona": "Granada",
+      "conciertos": [
+        {
+          "fecha": "2027-01-03",
+          "hora": "20:30",
+          "lugar": "JJ Taberna",
+          "ciudad": "Granada",
+          "precio": "11 €",
+          "url": "https://www.conciertosengranada.es/conciertos/132427-las-3-pesetas"
+        }
+      ],
+      "bio": "3 Pesetas Jazz Trío",
+      "youtube": {
+        "channelId": "UCSyLV6cRxvAr4Wj31eA3cHA",
+        "url": "https://www.youtube.com/@las3pesetas901",
+        "videos": [
+          {
+            "id": "u-vhTqD_MNw",
+            "titulo": "LAS 3 PESETAS MIXING"
+          },
+          {
+            "id": "ZIuV7wCnswk",
+            "titulo": "LAS 3 PESETAS FLOR DE LIS"
+          }
+        ],
+        "enlaces": []
+      },
+      "redes_enlazadas": {}
+    },
+    {
+      "nombre": "Navijazz: Roda Samba Jazz",
+      "estilos": [
+        "Mestizaje/Fusión"
+      ],
+      "zona": "Granada",
+      "conciertos": [
+        {
+          "fecha": "2027-01-05",
+          "hora": "20:30",
+          "lugar": "JJ Taberna",
+          "ciudad": "Granada",
+          "url": "https://www.conciertosengranada.es/conciertos/132425-navijazz-roda-samba-jazz"
+        }
+      ],
+      "bio": "",
+      "youtube": null
+    },
+    {
+      "nombre": "ELIOHT",
+      "estilos": [
+        "Mestizaje/Fusión"
+      ],
+      "zona": "Granada",
+      "conciertos": [
+        {
+          "fecha": "2027-01-09",
+          "hora": "20:30",
+          "lugar": "JJ Taberna",
+          "ciudad": "Granada",
+          "precio": "10 €",
+          "url": "https://www.conciertosengranada.es/conciertos/132424-elioht"
+        }
+      ],
+      "bio": "Música cubana , bossa-nova , canción de autor , reggae y funk .",
+      "youtube": null
+    },
+    {
+      "nombre": "ASÍ CANTA JEREZ – GIRA 15 ANIVERSARIO",
+      "estilos": [
+        "Flamenco/Copla"
       ],
       "zona": "Andalucía",
       "conciertos": [
         {
-          "fecha": "2026-12-18",
+          "fecha": "2026-12-26",
+          "hora": "18:00",
+          "lugar": "Cartuja Center Cite",
+          "ciudad": "Sevilla",
+          "url": "https://www.conciertosengranada.es/conciertos/22209-asi-canta-jerez-gira-15-aniversario"
+        },
+        {
+          "fecha": "2026-12-26",
           "hora": "21:30",
           "lugar": "Cartuja Center Cite",
           "ciudad": "Sevilla",
           "precio": "Desde 38,50 €",
-          "url": "https://www.conciertosengranada.es/conciertos/22199-raya-real"
+          "url": "https://www.conciertosengranada.es/conciertos/22210-asi-canta-jerez-gira-15-aniversario"
         },
         {
-          "fecha": "2026-12-19",
-          "hora": "21:00",
-          "lugar": "Palacio de Congresos de Córdoba",
-          "ciudad": "Córdoba",
-          "url": "https://conciertos.club/cordoba/conciertos/128886-raya-real"
-        },
-        {
-          "fecha": "2026-12-20",
-          "hora": "21:00",
-          "lugar": "Teatro Auditorio Felipe VI",
-          "ciudad": "Estepona",
-          "url": "https://conciertos.club/malaga/conciertos/128885-raya-real"
-        }
-      ],
-      "bio": "Le Gatto Swing Le Gatto es una banda de swing y jazz tradicional, compuesta por cinco miembros de diferentes partes del mundo: Granada, Cáceres, Colombia y Argentina.\nLa banda se formó en Granada a mediados del año 2022 donde realizan actuaciones cada mes a las que acuden numerosas asociaciones de baile de swing al ritmo del jazz tradicional del siglo XX. Formado por Olivia Lavarda, Gustavo Sánchez Cabrera a la guitarra, Germán Villegas al saxo, Jesús Santiago a la batería y Cuni al contrabajo.\nTambién se presenta en formato dúo, sólo con Olivia Lavarda a la voz y Gustavo Sánchez Cabrera a la guitarra.",
-      "youtube": {
-        "channelId": "UCuWg5vxusYL48_bUDuG04tg",
-        "url": "https://www.youtube.com/@rayareal2560",
-        "videos": [
-          {
-            "id": "J5Gf93_bgXA",
-            "titulo": "Raya Real - Chantaje (Lyric Video)"
-          },
-          {
-            "id": "S3E3RobTi7Y",
-            "titulo": "Raya Real - La Bicicleta (Lyric Video)"
-          }
-        ],
-        "enlaces": []
-      },
-      "redes_enlazadas": {}
-    },
-    {
-      "nombre": "Juani de la Isla",
-      "estilos": [
-        "Flamenco/Copla"
-      ],
-      "zona": "Andalucía",
-      "conciertos": [
-        {
-          "fecha": "2026-12-18",
-          "hora": "20:00",
-          "lugar": "Real Teatro de las Cortes",
-          "ciudad": "San Fernando",
-          "precio": "14-20 €",
-          "url": "https://conciertos.club/cadiz/conciertos/131661-juani-de-la-isla"
-        }
-      ],
-      "bio": "JUANI DE LA ISLA – LIBERTAD EN NAVIDAD \n«LIBERTAD EN NAVIDAD» es el espectáculo que el guitarrista y compositor isleño JUANI DE LA ISLA ofrecerá el próximo 18 de diciembre en el Real Teatro de Las Cortes de San Fernando.\nDespués de su paso por Japón y encontrándose actualmente en América, Juani de la Isla regresa a su tierra para celebrar sus 37 años de trayectoria artística, con un espectáculo muy especial que reúne tradición, nuevas composiciones navideñas, recuerdos familiares y grandes colaboraciones artísticas.\nARTISTAS INVITADOS \nMari Peña Coro La Fragua El Junco Diego Amador Jr. Rafael Campallo MÚSICOS \nJavi Fajardo – Piano Alex Benítez – Bajo Andrés Loaiza – Guitarra eléctrica Luis Amador – Batería y percusiones El Cañejo – Voz",
-      "youtube": null
-    },
-    {
-      "nombre": "ZAMBOMBA RAÚL \"EL BALILLA\"",
-      "estilos": [
-        "Flamenco/Copla"
-      ],
-      "zona": "Andalucía",
-      "conciertos": [
-        {
-          "fecha": "2026-12-19",
-          "hora": "21:00",
-          "lugar": "Teatro Triana",
+          "fecha": "2026-12-26",
+          "hora": "21:30",
+          "lugar": "Cartuja Center Cite",
           "ciudad": "Sevilla",
-          "precio": "15,50 €",
-          "url": "https://www.conciertosengranada.es/conciertos/21884-zambomba-raul-el-balilla"
+          "precio": "Desde 38,50 €",
+          "url": "https://www.conciertosengranada.es/conciertos/22211-asi-canta-jerez-gira-15-aniversario"
         }
       ],
-      "bio": "Nico Wolo Nico Wolo es un vocalista polifacético y bilingue que interpreta Jazz, R&B, Soul, Salsa y Boleros. Se crió cantando Barbershop Quartet y opera en su tierra natal de Oregon. De adolescente fue a estudiar en america latina y se enamoró de los ritmos latinos. De vuelta a los EEUU y estudiando en Nueva York, Nico empezó a cantar musica cubana tradicional en las plataformas del subway (tren subterraneo) y en los salones del baile. A la vez cantaba jazz y blues en bares y clubes nocturnos desde Bleeker Street hasta Harlem.\nDurante su carrera como cantante y lider de bandas Nico ha compartido la tarima con muchos artistas de renombre  como Buena Vista Social Club, Los Van Van, Nancy King, Plena Libre Linda Hornbuckle entre otros. Nico se ha presentado en las salas de música mas emblematicas de NYC como SOB’s, Copacabana, Latin Quarter, The Shrine, Silvana’s entre otros.",
+      "bio": "CUADRO FLAMENCO\nTERESA «La Porvorilla» al baile\nGEMA «La Canela»\nDAVID HEREDIA «El Marques» al toque\nMANUEL BIARNES ARGOTE al piano",
       "youtube": null
     },
     {
-      "nombre": "CARMEN FERRE",
+      "nombre": "Chencho Fernández",
       "estilos": [
         "Cantautores"
       ],
       "zona": "Andalucía",
       "conciertos": [
         {
-          "fecha": "2026-12-19",
-          "hora": "21:30",
-          "lugar": "Cartuja Center Cite",
+          "fecha": "2026-12-27",
+          "hora": "20:00",
+          "lugar": "Malandar Music Club",
           "ciudad": "Sevilla",
-          "precio": "Desde 16,50 €",
-          "url": "https://www.conciertosengranada.es/conciertos/22201-carmen-ferre"
-        }
-      ],
-      "bio": "Eneko Alberdi Quartet Eneko Alberdi es un guitarrista vasco nacido en Eibar y afincado en la provincia de Málaga desde hace años y promotor de infinidad de proyectos orientados a la fusión de estilos, fundamentalmente jazz, blues y rock (es un apasionado de Hendrix), pero también música brasileña o reggae forman parte de su repertorio.\nLicenciado en Filosofía en la Universidad de Granada, pronto tuvo claro que hacer carrera musical era su preferencia, adquiriendo una notable formación al lado de maestros como Kurt Rosenwinckel o su admirado Pat Metheny.\nEn Barcelona culminó estudio académicos de armonía moderna y formó parte de la banda de rock progresivo Planeta Imaginario, con los que grabó dos LPs. También colaboró con Perico Sambeat o el trompetista Julián Sánchez. Igualmente pasó algunas temporadas en México y otras lugares donde enriqueció su amalgama de influencias hasta que se afincó definitivamente (hasta ahora) en Andalucía.\nSu virtuosismo se puede disfrutar en multitud de proyectos, como The Dynamic New Sound Trío que nació como un homenaje a Wes Montgomery pero acabó convirtiéndose en un tributo al trío de guitarra, Hammond y batería tan singular en el jazz de los años 60s que practicaron músicos del calibre de Grant Green, Peter Bernstein o Jimmy Smith. Otro de sus proyectos es la No Solo Blues Band, en la que tras un profundo trabajo de investigación sobre el proceso de electrificación del blues, descubrió un acervo cultural de canciones de la primera mitad del ",
-      "youtube": {
-        "channelId": "UCpy2X3-L7W0nbssKR674_iQ",
-        "url": "https://www.youtube.com/@carmenferree_",
-        "videos": [
-          {
-            "id": "nukXT-1PWMI",
-            "titulo": "Carmen Ferre - Cuidaré de Ti (Videoclip Oficial) | Os quiero, abuelos ❤️"
-          },
-          {
-            "id": "e5Pxf4Lstiw",
-            "titulo": "Carmen Ferre - tengo miedo (Official Video)"
-          }
-        ],
-        "enlaces": [
-          "https://music.apple.com/es/song/qu%C3%A9-mas-da/1827974304",
-          "https://open.spotify.com/intl-es/track/4qMrhpzaRCmiGKC2EAR58p?si=1c95c7ff9a134756",
-          "https://www.facebook.com/carmenferreoficial/",
-          "https://www.instagram.com/carmenferree_"
-        ]
-      },
-      "redes_enlazadas": {
-        "facebook": "https://www.facebook.com/carmenferreoficial/",
-        "instagram": "https://www.instagram.com/carmenferree_"
-      }
-    },
-    {
-      "nombre": "Salvar Doñana",
-      "estilos": [
-        "Mestizaje/Fusión"
-      ],
-      "zona": "Andalucía",
-      "conciertos": [
-        {
-          "fecha": "2026-12-19",
-          "hora": "21:30",
-          "lugar": "Sala Hollander",
-          "ciudad": "Sevilla",
-          "url": "https://www.conciertosengranada.es/conciertos/22349-salvar-donana"
+          "precio": "18 €",
+          "url": "https://www.conciertosengranada.es/conciertos/22077-chencho-fernandez"
         }
       ],
       "bio": "",
-      "youtube": {
-        "channelId": "UCcgofqylAg75FE3cjeXSj7A",
-        "url": "https://www.youtube.com/@salvardonana",
-        "videos": [
-          {
-            "id": "wUyIugofVdc",
-            "titulo": "SALVAR DOÑANA - El Kiosko de mi barrio"
-          },
-          {
-            "id": "AcRYj7tEe3o",
-            "titulo": "SALVAR DOÑANA \"Ska Fever\""
-          }
-        ],
-        "enlaces": []
-      },
-      "redes_enlazadas": {}
-    },
-    {
-      "nombre": "El Bastón de la Vieja",
-      "estilos": [
-        "Mestizaje/Fusión"
-      ],
-      "zona": "Andalucía",
-      "conciertos": [
-        {
-          "fecha": "2026-12-19",
-          "hora": "22:00",
-          "lugar": "Sala Even",
-          "ciudad": "Sevilla",
-          "precio": "10 €",
-          "url": "https://www.conciertosengranada.es/conciertos/22281-el-baston-de-la-vieja"
-        }
-      ],
-      "bio": "",
-      "youtube": {
-        "channelId": "UCW7W9Ra-AXMF2OTG0CWzTdg",
-        "url": "https://www.youtube.com/@elbastondelavieja7505",
-        "videos": [
-          {
-            "id": "XzoJkxiwx-s",
-            "titulo": "LOS MÉTODOS PIQUETEROS Las Manos de Filippi y El Bastón de la Vieja"
-          },
-          {
-            "id": "aN8nMp0UPxw",
-            "titulo": "El Bastón de la Vieja - Con Tó y Con Eso EP"
-          }
-        ],
-        "enlaces": [
-          "http://blog.ninapaley.com/",
-          "https://elbastondelavieja.bandcamp.com/",
-          "https://twitter.com/elbastondlvieja?lang=es",
-          "https://www.facebook.com/elbastondela..",
-          "https://www.facebook.com/elbastondelavieja/",
-          "https://www.instagram.com/elbastondelavieja/"
-        ]
-      },
-      "redes_enlazadas": {
-        "bandcamp": "https://elbastondelavieja.bandcamp.com/",
-        "facebook": "https://www.facebook.com/elbastondela..",
-        "instagram": "https://www.instagram.com/elbastondelavieja/"
-      }
-    },
-    {
-      "nombre": "LAS RODES",
-      "estilos": [
-        "Mestizaje/Fusión"
-      ],
-      "zona": "Andalucía",
-      "conciertos": [
-        {
-          "fecha": "2026-12-19",
-          "hora": "22:30",
-          "lugar": "Sala Impala",
-          "ciudad": "Córdoba",
-          "precio": "22 €",
-          "url": "https://conciertos.club/cordoba/conciertos/127736-las-rodes"
-        }
-      ],
-      "bio": "Las Rodes presenta una propuesta que fusiona el quejío flamenco más auténtico con sonidos latinos y contemporáneos. Un estilo propio que nace de su herencia familiar y de una conexión natural con la música desde la infancia.\nA lo largo de su trayectoria, han trabajado junto a grandes nombres de la industria como Rosalía, participando en su icónica actuación en los MTV de Sevilla, además de formar parte esencial del álbum “Te Lo Digo Todo Y No Te Digo Na” de Rosario Flores, realizando todos los coros del disco. También han colaborado con artistas como India Martínez, Lin Cortés o Pepe y Vizio.\nTemas como “Tarará”, “No Te Vistas Así”, “Amándote” o “Ya No Duele” las han convertido en un auténtico fenómeno digital y en una de las grandes revelaciones del panorama musical nacional.",
-      "youtube": {
-        "channelId": "UCTUg7giAXYATFwoEF7aJm4A",
-        "url": "https://www.youtube.com/@LASRODES_OFICIAL",
-        "videos": [
-          {
-            "id": "BvLEN8f4R80",
-            "titulo": "Las Rodes - Si me amas (Vídeo Oficial)"
-          },
-          {
-            "id": "qxi8zoRCFog",
-            "titulo": "Las Rodes - Se Te Ve (Vídeo Oficial)"
-          }
-        ],
-        "enlaces": [
-          "https://acortar.link/gl8wWX",
-          "https://lasrodes.lnk.to/SiMeAmas",
-          "https://music.amazon.es/artists/B09TZ8KBV2/las-rodes",
-          "https://music.apple.com/es/artist/las-rodes/1613259244",
-          "https://music.apple.com/us/artist/las-rodes/1613259244",
-          "https://open.spotify.com/intl-es/artist/3ZNLwVLzrOCDyWMaqiaQoc",
-          "https://www.instagram.com/lasrodes_oficial",
-          "https://www.tiktok.com/@lasrodes.oficial"
-        ]
-      },
-      "redes_enlazadas": {
-        "instagram": "https://www.instagram.com/lasrodes_oficial",
-        "tiktok": "https://www.tiktok.com/@lasrodes.oficial"
-      }
-    },
-    {
-      "nombre": "BANDA GIBRALJAIRE",
-      "estilos": [
-        "Folk"
-      ],
-      "zona": "Andalucía",
-      "conciertos": [
-        {
-          "fecha": "2026-12-19",
-          "hora": "11:00",
-          "lugar": "Teatro Cervantes",
-          "ciudad": "Málaga",
-          "precio": "5-10 €",
-          "url": "https://conciertos.club/malaga/conciertos/131820-banda-gibraljaire"
-        }
-      ],
-      "bio": "50 ANIVERSARIO BANDA GIBRALJAIRE",
-      "youtube": null
-    },
-    {
-      "nombre": "Carminho- La nueva luz del fado",
-      "estilos": [
-        "Folk"
-      ],
-      "zona": "Andalucía",
-      "conciertos": [
-        {
-          "fecha": "2026-12-20",
-          "hora": "20:00",
-          "lugar": "Teatro Maestranza",
-          "ciudad": "Sevilla",
-          "precio": "Desde 15 €",
-          "url": "https://www.conciertosengranada.es/conciertos/21678-carminho-la-nueva-luz-del-fado"
-        }
-      ],
-      "bio": "",
-      "youtube": null
-    },
-    {
-      "nombre": "Farruquito",
-      "estilos": [
-        "Flamenco/Copla"
-      ],
-      "zona": "Andalucía",
-      "conciertos": [
-        {
-          "fecha": "2026-12-22",
-          "hora": "20:00",
-          "lugar": "Fundación Cajasol",
-          "ciudad": "Sevilla",
-          "precio": "12 €",
-          "url": "https://www.conciertosengranada.es/conciertos/22257-farruquito"
-        }
-      ],
-      "bio": "",
-      "youtube": null
-    },
-    {
-      "nombre": "AURORA – DIEGO EL CIGALA",
-      "estilos": [
-        "Flamenco/Copla"
-      ],
-      "zona": "Andalucía",
-      "conciertos": [
-        {
-          "fecha": "2026-12-23",
-          "hora": "20:00",
-          "lugar": "Cartuja Center Cite",
-          "ciudad": "Sevilla",
-          "precio": "Desde 60,50 €",
-          "url": "https://www.conciertosengranada.es/conciertos/22208-aurora-diego-el-cigala"
-        }
-      ],
-      "bio": "LALA TAMAR y OFER RONEN \nMÚSICA del NORTE de ÁFRICA",
-      "youtube": null
-    },
-    {
-      "nombre": "Nuevos Aires",
-      "estilos": [
-        "Música Latina"
-      ],
-      "zona": "Andalucía",
-      "conciertos": [
-        {
-          "fecha": "2026-12-26",
-          "hora": "20:30",
-          "lugar": "Clasijazz Café",
-          "ciudad": "Almería",
-          "precio": "15 €",
-          "url": "https://conciertos.club/almeria/conciertos/131407-nuevos-aires"
-        }
-      ],
-      "bio": "La formación almeriense Nuevos Aires vuelve a Clasijazz para ofrecer su ya tradicional concierto/fiesta de Navidad, en la que presentarán lo mejor de su repertorio de versiones de éxitos de la música latina, de autores tan clásicos como Benny Moré o tan contemporáneos como Kany García; tan románticos como Alejandro Sanz o tan bailables como el Gran Combo de Puerto Rico. \nAdemás, el grupo ha lanzado su primer trabajo discográfico: un disco grabado en directo en el Teatro del Museo Nacional de Bellas Artes de La Habana (Cuba) durante su estancia en mayo de 2025, con motivo de la participación del grupo en Cubadisco 2025.",
-      "youtube": null
-    },
-    {
-      "nombre": "Diego El Cigala",
-      "estilos": [
-        "Flamenco/Copla"
-      ],
-      "zona": "Andalucía",
-      "conciertos": [
-        {
-          "fecha": "2026-12-19",
-          "hora": "20:00",
-          "lugar": "Palacio de Congresos",
-          "ciudad": "Zaragoza",
-          "url": "https://conciertos.club/zaragoza/conciertos/130532-diego-el-cigala"
-        },
-        {
-          "fecha": "2026-12-26",
-          "hora": "20:30",
-          "lugar": "Auditorio Maestro Padilla",
-          "ciudad": "Almería",
-          "url": "https://conciertos.club/almeria/conciertos/131499-diego-el-cigala"
-        }
-      ],
-      "bio": "Diego El Cigala",
       "youtube": null
     },
     {
@@ -524,259 +242,40 @@
       "youtube": null
     },
     {
-      "nombre": "Mastretta",
+      "nombre": "Capullitas de Alelí",
       "estilos": [
-        "Mestizaje/Fusión"
+        "Folk"
       ],
-      "zona": "España",
+      "zona": "Andalucía",
       "conciertos": [
         {
-          "fecha": "2026-12-18",
-          "hora": "20:00",
-          "lugar": "Café Berlín",
-          "ciudad": "Madrid",
-          "precio": "19,90 €",
-          "url": "https://conciertos.club/madrid/conciertos/133222-mastretta"
+          "fecha": "2027-01-08",
+          "hora": "22:00",
+          "lugar": "Clasijazz Café",
+          "ciudad": "Almería",
+          "url": "https://conciertos.club/almeria/conciertos/131469-capullitas-de-aleli"
         }
       ],
-      "bio": "Mastretta Hay muchos genios escondidos en el mundo de la música, personas que por lo que sea rehúyen la primera línea y el reconocimiento del público en general –o éstos les son esquivos, que de todo hay- pero que sí que gozan de la admiración de una minoría selecta de seguidores y, algo que a ellos les gusta todavía más, del profundo respeto de otros músicos.\nIgnacio Mastretta, nacido en Barcelona en 1964, es un ejemplo claro. Ha publicado casi una decena de discos, ha hecho una muy particular –y deliciosa- versión del tema central de ‘La guerra de las galaxias’, ha participado en varias bandas sonoras, como las de ‘El gran Vázquez’ o ‘Un mono y un castillo’, ha actuado como director musical en una gira de Julieta Venegas  y ha sido productor de un disco tan brillante como ‘Las golondrinas etcétera’, el debú en solitario de Josele Santiago. Pero para muchos aficionados no es ni una nota a pie de página en la historia de la música en español. Una lástima.\nIndiferente o no a ese escaso respaldo, él sigue a lo suyo. Aparte de que se pueda apuntar a un bombardeo y colaborar con éste o el otro, por encima de todo Nacho Mastretta es el líder de una banda que lleva su apellido –es lo bueno de que sea pegadizo- que fundamentalmente se dedica al jazz heterodoxo y en la que él disfruta como un loco tocando el instrumento que mejor domina, el clarinete. Al frente de un combo de ocho músicos, en el que hay auténticos virtuosos como el guitarrista Pablo Novoa o el pianista Luca Frasca, M",
+      "bio": "Las Capullitas de Alelí. Canción y folclore latino-hispano \nLas Capullitas de Alelí es un trío malagueño integrado por Victoria Ruiz de la Rubia (guitarra y voz), Blanca Barranco (contrabajo y voz) y Raquel Pelayo (voz), unidas por una profunda pasión por la música latinoamericana y el folclore.\nSu propuesta artística se distingue por su carácter original: todos sus arreglos son propios, tanto en la parte armónica como en la vocal. Las tres voces están finamente entrelazadas, creando texturas únicas que se complementan con la guitarra y el contrabajo.\nEl repertorio del grupo abarca diversos paisajes sonoros de América Latina: canciones cubanas, melodías peruanas, ritmos argentinos y brasileños, siempre reinterpretados con sensibilidad y respeto. A este fondo folclórico se suman delicadas pinceladas de jazz, que aportan matices armónicos complejos sin romper la esencia tradicional.",
       "youtube": null
     },
     {
-      "nombre": "Miguel Poveda",
+      "nombre": "El Farru",
       "estilos": [
         "Flamenco/Copla"
       ],
-      "zona": "España",
+      "zona": "Andalucía",
       "conciertos": [
         {
-          "fecha": "2026-12-18",
-          "hora": "20:30",
-          "lugar": "Movistar Arena",
-          "ciudad": "Madrid",
-          "precio": "38,50 €",
-          "url": "https://conciertos.club/madrid/conciertos/111843-miguel-poveda"
-        }
-      ],
-      "bio": "Miguel Poveda",
-      "youtube": null
-    },
-    {
-      "nombre": "Juan Luis Guerra",
-      "estilos": [
-        "Música Latina"
-      ],
-      "zona": "España",
-      "conciertos": [
-        {
-          "fecha": "2026-12-18",
-          "hora": "21:00",
-          "lugar": "IFEMA",
-          "ciudad": "Madrid",
-          "precio": "69 €",
-          "url": "https://conciertos.club/madrid/conciertos/130152-juan-luis-guerra"
-        }
-      ],
-      "bio": "Juan Luis Guerra Juan Luis Guerra (Santo Domingo, 1957) es uno de los artistas latinos más reconocidos internacionalmente en las últimas décadas. Su estilo de mezclar merengue y bolero, y la fusión de afro-pop y jazz le ha ganado un considerable éxito en toda América Latina y España, donde es raro encontrar a alguien que no conozca ‘Ojalá que llueva café’ o ‘La bilirrubina, dos exitazos que lo llevaron a lo más alto de las listas en 1989 y 1990, respectivamente.\nAcompañado casi siempre por los 4.40, su banda, a lo largo de su carrera ha vendido más de 30 millones de discos​ y ganado numerosos premios, incluidos 27 Grammy Latinos, dos Grammy estadounidenses y tres Latin Billboard. En 2007 fue el máximo galardonado con 6 Grammy Latinos. Ganó otros tres en 2010, incluido 'A son de Guerra' como álbum del año.​ En 2012, se hizo con un Grammy Latino como Productor del Año.​ También fue el máximo galardonado en los los mencionados y populares galardones en 2015, con tres gramófonos.\nSu carrera comercial comenzó con los álbumes ‘Mudanza y acarreo (1985) y ‘Mientras más lo pienso... tú’ (1987), que le reportaron sus primeros éxitos. Gracias a ellos, él y su grupo’ fueron nominados para asistir al ya desaparecido Festival OTI de la Canción y representar a la República Dominicana.\nSu siguiente álbum, ‘Ojalá que llueva café’ (1989), le trajo el reconocimiento internacional. En este álbum mezcla el merengue con melodías suaves y pistas de fondo a ritmo muy acelerado. El disco, y sobre tod",
-      "youtube": {
-        "channelId": "UC5j34OS3TkHQyk4aPFiV5Sg",
-        "url": "https://www.youtube.com/@juanluisguerra",
-        "videos": [
-          {
-            "id": "zjyrlHQQWzg",
-            "titulo": "Juan Luis Guerra 4.40 - DJ Bachata Disco (Visualizer)"
-          },
-          {
-            "id": "Mkk73w8yky0",
-            "titulo": "Juan Luis Guerra 4.40 - Vuelo Sobre Avispatrópolis (Capitán Avispa Official Video)"
-          }
-        ],
-        "enlaces": [
-          "https://deezer.page.link/f5UezX6ULKBUWg6K8",
-          "https://estrellitasyduendes.com/",
-          "https://music.apple.com/us/artist/juan-luis-guerra/6786499",
-          "https://open.spotify.com/artist/3nlpTZci9O5W8RsNoNH559?si=pFACqYCsSNWE58YieGpeiw&nd=1",
-          "https://rimas.io/RadioGuira",
-          "https://twitter.com/JuanLuisGuerra",
-          "https://www.facebook.com/juanluisguerra440",
-          "https://www.instagram.com/juanluisguerra",
-          "https://www.instagram.com/juanluisguerra/?hl=es-la",
-          "https://www.tiktok.com/@juanluisguerra",
-          "https://www.tiktok.com/@juanluisguerra?lang=es"
-        ]
-      },
-      "redes_enlazadas": {
-        "spotify": "https://open.spotify.com/artist/3nlpTZci9O5W8RsNoNH559",
-        "facebook": "https://www.facebook.com/juanluisguerra440",
-        "instagram": "https://www.instagram.com/juanluisguerra",
-        "tiktok": "https://www.tiktok.com/@juanluisguerra"
-      },
-      "spotify": {
-        "id": "3nlpTZci9O5W8RsNoNH559",
-        "nombre": "Juan Luis Guerra 4.40",
-        "foto": "https://i.scdn.co/image/ab6761610000e5eb9e9e37346b72b418474088af"
-      }
-    },
-    {
-      "nombre": "Cristina Narea",
-      "estilos": [
-        "Cantautores"
-      ],
-      "zona": "España",
-      "conciertos": [
-        {
-          "fecha": "2026-12-18",
-          "hora": "21:00",
-          "lugar": "Sala Vesta",
-          "ciudad": "Madrid",
-          "precio": "10 €",
-          "url": "https://conciertos.club/madrid/conciertos/131032-cristina-narea"
-        }
-      ],
-      "bio": "Cristina Narea – Canciones al Sur del Jazz",
-      "youtube": null
-    },
-    {
-      "nombre": "ENTREVERADAS",
-      "estilos": [
-        "Folk"
-      ],
-      "zona": "España",
-      "conciertos": [
-        {
-          "fecha": "2026-12-18",
-          "hora": "21:00",
-          "lugar": "El Corazón Verde",
-          "ciudad": "Zaragoza",
-          "precio": "12 €",
-          "url": "https://conciertos.club/zaragoza/conciertos/130413-entreveradas"
-        }
-      ],
-      "bio": "Entreveradas es una formación contemporánea de música de raíz integrada por tres intérpretes cuyo recorrido profesional cruza diversas y ricas tradiciones del mundo hispanohablante.\nSu nombre evoca la compleja y armoniosa fusión que define su sonido: una propuesta artística que teje magistralmente los colores armónicos y rítmicos del folk argentino con la profundas sonoridades ibéricas, integrando sutiles tintes flamencos y la vitalidad de la música tradicional aragonesa y castellana. El resultado es un lenguaje musical propio, inconfundible, que respira modernidad y vanguardia sin perder la esencia y la emoción de lo ancestral.",
-      "youtube": {
-        "channelId": "UCp60ByZSomewIQxuW5TebRQ",
-        "url": "https://www.youtube.com/@Entreveradas",
-        "videos": [
-          {
-            "id": "5TgdM5x2kpk",
-            "titulo": "Primer disco de Entreveradas crowdfunding 2026"
-          },
-          {
-            "id": "rSCrMu-KrBg",
-            "titulo": "Entreveradas - Tonada De La Luna Llena"
-          }
-        ],
-        "enlaces": [
-          "https://www.instagram.com/entreveradasmusic/"
-        ]
-      },
-      "redes_enlazadas": {
-        "instagram": "https://www.instagram.com/entreveradasmusic/"
-      }
-    },
-    {
-      "nombre": "Germán Prieto",
-      "estilos": [
-        "Cantautores"
-      ],
-      "zona": "España",
-      "conciertos": [
-        {
-          "fecha": "2026-12-18",
-          "hora": "23:00",
-          "lugar": "Ocean Rock Bar",
-          "ciudad": "Vigo",
-          "url": "https://conciertos.club/pontevedra-vigo/conciertos/133652-german-prieto"
-        }
-      ],
-      "bio": "Germán Prieto actuará en directo el 18 de diciembre en Ocean Rock Bar Vigo",
-      "youtube": {
-        "channelId": "UCgeH685bQ_nM18ZCcirU-wQ",
-        "url": "https://www.youtube.com/@germanprieto",
-        "videos": [
-          {
-            "id": "yuTGXhGSEWk",
-            "titulo": "Germán Prieto - \"Junio\" solo acústico"
-          },
-          {
-            "id": "ogABf1chx_E",
-            "titulo": "Germán Prieto - “Bágoas de sal” en directo"
-          }
-        ],
-        "enlaces": []
-      },
-      "redes_enlazadas": {}
-    },
-    {
-      "nombre": "Deuno",
-      "estilos": [
-        "Mestizaje/Fusión"
-      ],
-      "zona": "España",
-      "conciertos": [
-        {
-          "fecha": "2026-12-19",
-          "hora": "21:30",
-          "lugar": "Maravillas Club",
-          "ciudad": "Madrid",
-          "precio": "11 €",
-          "url": "https://conciertos.club/madrid/conciertos/129491-deuno"
-        }
-      ],
-      "bio": "Deuno es un artista del 2003 criado en Vallecas, que mezcla influencias del pop, trap, rock e incluso el metal, combinándolo con elementos de música moderna.\nProduce su propia música y a otros artistas del movimiento vallecano.",
-      "youtube": null
-    },
-    {
-      "nombre": "Silvia Penide + Zeltia Irevire",
-      "estilos": [
-        "Cantautores"
-      ],
-      "zona": "España",
-      "conciertos": [
-        {
-          "fecha": "2026-12-19",
+          "fecha": "2027-01-09",
           "hora": "20:00",
-          "lugar": "Casa das Crechas",
-          "ciudad": "Santiago de Compostela",
-          "precio": "7,81 €",
-          "url": "https://conciertos.club/a-coruna/conciertos/133785-silvia-penide-zeltia-irevire"
+          "lugar": "Teatro del Soho CaixaBank",
+          "ciudad": "Málaga",
+          "precio": "22,50 €",
+          "url": "https://conciertos.club/malaga/conciertos/131855-el-farru"
         }
       ],
-      "bio": "Silvia Penide e Zeltia Irevire en Santiago de Compostela \nO ciclo ClubE de música galega en salas ofrece a posibilidade de gozar das voces de duas artistas que teñen moito que contar en Casa das Crechas.\nSilvia Penide acaba de editar o seu novo EP Los Cuidados. Catro cancións que comparte co mundo para continuar provocando emocións que é a súa especialidade.\nE Zeltia Irevire xa é ben coñecida tamén pola afección compostelana, utiliza a música como unha ferramenta para a defensa dos valores e o patrimonio.",
-      "youtube": null
-    },
-    {
-      "nombre": "Xabier Díaz & Adufeiras De Salitre",
-      "estilos": [
-        "Folk"
-      ],
-      "zona": "España",
-      "conciertos": [
-        {
-          "fecha": "2026-12-19",
-          "hora": "20:30",
-          "lugar": "A Pousada da Galiza Imaxinaria",
-          "ciudad": "Boiro",
-          "precio": "24,20 €",
-          "url": "https://conciertos.club/a-coruna/conciertos/133503-xabier-diaz-adufeiras-de-salitre"
-        },
-        {
-          "fecha": "2026-12-20",
-          "hora": "19:30",
-          "lugar": "Sala Capitol",
-          "ciudad": "Santiago de Compostela",
-          "url": "https://conciertos.club/a-coruna/conciertos/133529-xabier-diaz-adufeiras-de-salitre"
-        },
-        {
-          "fecha": "2026-12-27",
-          "hora": "19:00",
-          "lugar": "Teatro Colón",
-          "ciudad": "A Coruña",
-          "precio": "15,60 €",
-          "url": "https://conciertos.club/a-coruna/conciertos/133501-xabier-diaz-adufeiras-de-salitre"
-        }
-      ],
-      "bio": "Xabier Díaz & Adufeiras De Salitre Quince músicos en escena para un directo poderoso con la clara intención de revisar en vivo el repertorio de la grabación que Xabier Díaz y este grupo de 12 cantoras y percusionistas están presentando, acompañadas de Gutier Álvarez –violín y zanfona- y Javier Álvarez –acordeón diatónico. Humildes y poderosos a un tiempo… Adufes, pandeiretas, cunchas, pandeiras… Todo un ejército de parches para montar una foliada de dimensiones ciclópeas.\nXabier Díaz (voz y percusiones)\nGutier Álvarez (zanfona y violín)\nJavier Álvarez (acordeón diatónico)\nCristina Pico (voz y percusiones)\nIria Penabad (voz y percusiones)\nMontse García (voz y percusiones)\nPatricia Gamallo (voz y percusiones)\nMaite López (voz y percusiones)\nNoemi Basanta (voz y percusiones)\nCarolina Vázquez (voz y percusiones)\nBea Mariño (voz y percusiones)\nLidia Sanmartín (voz y percusiones)\nGisela Sanmartín (voz y percusiones)\nIcía Sanmartín (voy y percusiones)\nMariña García (voz y percusiones)\nXabier Díaz \nDe los primeros soplos de Xabier en una gaita de fol en los albores de los 80 hasta Coplas Para Icía (2007) han pasado 30 años. Su curiosidad facilitó la llegada de experiencias que se sucedieron siempre con la música pop(ular) en el horizonte: Xacarandaina, Rumbadeira, los primeros trabajos de campo, una incesante actividad docente, asociaciones, concursos, certámenes, etc.\nAños más tarde, entre 2005 y 2009, llega a Nova Galega de Danza con quien participa en los espectáculos Alento, Enga",
+      "bio": "Farru - Fiesta Flamenca - Flamenco en el Soho en Teatro del Soho CaixaBank\nFarru con la colaboración especial de Duquende",
       "youtube": null
     },
     {
@@ -833,7 +332,33 @@
         }
       ],
       "bio": "Demarco Flamenco Demarco Flamenco es uno de los artistas revelación en España en 2017 y lo celebra iniciando una gira espectacular junto a su padrino & productor Maki y a su compañera & compositora María Artés. Después de arrasar en redes sociales, el artista sevillano Demarco Flamenco se hizo famoso por pasar en unos meses de repartir butano a estar en lo más alto de las listas en España y Latinoamérica con su éxito 'La isla del amor' con Maki que ya ha conseguido el Disco de oro y plantino.\nLos vídeos de sus canciones superan los 31 millones de visitas en YouTube. En Spotify, su estreno discográfico, Uno (Warner Music) registra diez millones de escuchas.\nLa temática de sus canciones navega entre el amor y el desamor. En este sentido, destacan letras como la de Sin ti no vivo o Ahora me doy cuenta. A su mujer dedica uno de sus grandes éxitos, Como te imaginé.\nEs número uno en Spotify España con más de seis millones de escuchas y ocupa el puesto 38 a nivel mundial. Hasta el futbolista Sergio Ramos la cantó mientras se hacía un nuevo tatuaje.",
-      "youtube": null
+      "youtube": {
+        "channelId": "UCYkVIry5tpXGNg_8Mjg0jZA",
+        "url": "https://www.youtube.com/@DemarcoFlamenco",
+        "videos": [
+          {
+            "id": "LGNo4StYV7M",
+            "titulo": "Demarco Flamenco - Como a nadie (Videoclip Oficial)"
+          },
+          {
+            "id": "Td-XnAS0q6k",
+            "titulo": "Demarco Flamenco - Será porque te quiero (Audio Oficial)"
+          }
+        ],
+        "enlaces": [
+          "https://es-es.facebook.com/DemarcoFlamencoOficial",
+          "https://twitter.com/demarcoflamenco",
+          "https://warnermusicspain.lnk.to/DemarcoFlamenco_Bonito",
+          "https://www.instagram.com/demarco_flamenco",
+          "https://www.instagram.com/demarco_flamenco/?hl=es",
+          "https://www.tiktok.com/@demarcoflamenco"
+        ]
+      },
+      "redes_enlazadas": {
+        "facebook": "https://es-es.facebook.com/DemarcoFlamencoOficial",
+        "instagram": "https://www.instagram.com/demarco_flamenco",
+        "tiktok": "https://www.tiktok.com/@demarcoflamenco"
+      }
     },
     {
       "nombre": "Mikel Urdangarin",
@@ -851,7 +376,24 @@
         }
       ],
       "bio": "Mikel Urdangarin Coincidiendo con el 25º aniversario del inicio de su carrera musical, el cantante vasco ha dado paso a nueva etapa en la que se aleja más de su perfil como cantautor y abraza su lado más indie con guiños, incluso, al rock progresivo que también forma parte de su sonido en directo.",
-      "youtube": null
+      "youtube": {
+        "channelId": "UC-9itbtnsw29eYyZ1KM8OhA",
+        "url": "https://www.youtube.com/@mikel-urdangarin",
+        "videos": [
+          {
+            "id": "P3fgy9E2F68",
+            "titulo": "Mikel Urdangarin: Kideari. Uhina bira"
+          },
+          {
+            "id": "IlpcFRTFq7c",
+            "titulo": "Mundua eder. Mikel Urdangarin. [Mundua eder. 2024]"
+          }
+        ],
+        "enlaces": [
+          "https://linktr.ee/mikelurdangarin"
+        ]
+      },
+      "redes_enlazadas": {}
     },
     {
       "nombre": "Pancho Varona",
@@ -870,7 +412,22 @@
         }
       ],
       "bio": "Pancho Varona",
-      "youtube": null
+      "youtube": {
+        "channelId": "UCsozTC-rZqP-QPRC-MbjUqQ",
+        "url": "https://www.youtube.com/@panchovaronaoficial",
+        "videos": [
+          {
+            "id": "0RictazYioc",
+            "titulo": "Ni fu ni fa - Pancho Varona (Video oficial)"
+          },
+          {
+            "id": "mdSGZKITebc",
+            "titulo": "COMO MIGUEL BOSÉ - Pancho Varona (vídeo oficial)"
+          }
+        ],
+        "enlaces": []
+      },
+      "redes_enlazadas": {}
     },
     {
       "nombre": "Carlos Núñez",
@@ -879,38 +436,6 @@
       ],
       "zona": "España",
       "conciertos": [
-        {
-          "fecha": "2026-12-19",
-          "hora": "21:00",
-          "lugar": "Pazo da Cultura",
-          "ciudad": "Pontevedra",
-          "precio": "16,60 €",
-          "url": "https://conciertos.club/pontevedra-vigo/conciertos/133499-carlos-nunez"
-        },
-        {
-          "fecha": "2026-12-20",
-          "hora": "19:00",
-          "lugar": "Teatro Jofre",
-          "ciudad": "Ferrol",
-          "precio": "19,50 €",
-          "url": "https://conciertos.club/a-coruna/conciertos/133498-carlos-nunez"
-        },
-        {
-          "fecha": "2026-12-22",
-          "hora": "20:30",
-          "lugar": "Teatro Afundación",
-          "ciudad": "Vigo",
-          "precio": "22 €",
-          "url": "https://conciertos.club/pontevedra-vigo/conciertos/133497-carlos-nunez"
-        },
-        {
-          "fecha": "2026-12-23",
-          "hora": "20:30",
-          "lugar": "Teatro Afundación",
-          "ciudad": "Vigo",
-          "precio": "22 €",
-          "url": "https://conciertos.club/pontevedra-vigo/conciertos/117856-carlos-nunez"
-        },
         {
           "fecha": "2026-12-26",
           "hora": "20:00",
@@ -928,7 +453,48 @@
           "url": "https://conciertos.club/zaragoza/conciertos/123999-carlos-nunez"
         }
       ],
-      "bio": "Carlos Núñez regresa a los escenarios con un homenaje a los años en los que fue “ el séptimo Chieftain ”.\nEntre 1994 y 1997, The Chieftains, con Carlos Núñez como miembro honorario del grupo, grabaron el álbum Santiago , galardonado con un premio Grammy .\nEste premio representó un hito sin precedentes que consagró la conexión musical entre nuestra tradición y el mundo.\nDurante esos años extraordinarios, Carlos se integró al universo de la legendaria banda irlandesa, compartiendo con ellos estudios de grabación, escenarios y las giras internacionales más importantes del grupo, junto a grandes artistas universales de todos los géneros.\nEsta relación trascendió la mera colaboración musical. Carlos se convirtió en parte de la familia de The Chieftains y su fundador, Paddy Moloney, lo apodó cariñosamente “el séptimo Chieftain”.\nTres décadas después, Carlos revive el espíritu de aquella época en los escenarios de una nueva gira mundial, compartiendo con su público la emoción de experiencias que transformaron para siempre su música y su forma de entender la vida.",
+      "bio": "Carlos Núñez llega al Teatro Colón de A Coruña para celebrar el 30.º aniversario del Grammy que recibió el disco Santiago .\nEl concierto recupera el espíritu de aquellos años junto a The Chieftains, una etapa de grandes giras y colaboraciones con artistas de renombre internacional de todos los géneros que llevó nuestra tradición a escenarios de todo el mundo.",
+      "youtube": {
+        "channelId": "UCAdY4ZLv8qiWbC9aMiWjOAg",
+        "url": "https://www.youtube.com/@CarlosNunez",
+        "videos": [
+          {
+            "id": "WFQxiIK5lP8",
+            "titulo": "Renovamos nuestra casa universitaria"
+          },
+          {
+            "id": "M2uhGZWI6KY",
+            "titulo": "Una semana en mi vida"
+          }
+        ],
+        "enlaces": [
+          "https://www.instagram.com/carlosnuneezz/",
+          "https://www.snapchat.com/@carlosnuneezz?invite_id=VPct9YVT&locale=en_US&share_id=-dbYAvTDThK-ni9Fe1XcZQ&sid=15fcaaf15ac141378e7f17359d3a6655",
+          "https://www.tiktok.com/@carlosnunezzz?_r=1&_t=ZP-934ap1jkkcp"
+        ]
+      },
+      "redes_enlazadas": {
+        "instagram": "https://www.instagram.com/carlosnuneezz/",
+        "tiktok": "https://www.tiktok.com/@carlosnunezzz"
+      }
+    },
+    {
+      "nombre": "Xabier Díaz & Adufeiras De Salitre",
+      "estilos": [
+        "Folk"
+      ],
+      "zona": "España",
+      "conciertos": [
+        {
+          "fecha": "2026-12-27",
+          "hora": "19:00",
+          "lugar": "Teatro Colón",
+          "ciudad": "A Coruña",
+          "precio": "15,60 €",
+          "url": "https://conciertos.club/a-coruna/conciertos/133501-xabier-diaz-adufeiras-de-salitre"
+        }
+      ],
+      "bio": "Xabier Díaz & Adufeiras De Salitre Quince músicos en escena para un directo poderoso con la clara intención de revisar en vivo el repertorio de la grabación que Xabier Díaz y este grupo de 12 cantoras y percusionistas están presentando, acompañadas de Gutier Álvarez –violín y zanfona- y Javier Álvarez –acordeón diatónico. Humildes y poderosos a un tiempo… Adufes, pandeiretas, cunchas, pandeiras… Todo un ejército de parches para montar una foliada de dimensiones ciclópeas.\nXabier Díaz (voz y percusiones)\nGutier Álvarez (zanfona y violín)\nJavier Álvarez (acordeón diatónico)\nCristina Pico (voz y percusiones)\nIria Penabad (voz y percusiones)\nMontse García (voz y percusiones)\nPatricia Gamallo (voz y percusiones)\nMaite López (voz y percusiones)\nNoemi Basanta (voz y percusiones)\nCarolina Vázquez (voz y percusiones)\nBea Mariño (voz y percusiones)\nLidia Sanmartín (voz y percusiones)\nGisela Sanmartín (voz y percusiones)\nIcía Sanmartín (voy y percusiones)\nMariña García (voz y percusiones)\nXabier Díaz \nDe los primeros soplos de Xabier en una gaita de fol en los albores de los 80 hasta Coplas Para Icía (2007) han pasado 30 años. Su curiosidad facilitó la llegada de experiencias que se sucedieron siempre con la música pop(ular) en el horizonte: Xacarandaina, Rumbadeira, los primeros trabajos de campo, una incesante actividad docente, asociaciones, concursos, certámenes, etc.\nAños más tarde, entre 2005 y 2009, llega a Nova Galega de Danza con quien participa en los espectáculos Alento, Enga",
       "youtube": null
     },
     {
@@ -948,26 +514,30 @@
         }
       ],
       "bio": "Ailá presenta Elos , o seu quinto disco, unha proposta inspirada no respecto á tradición e á música patrimonial galega, pero cunha visión sen fronteiras, mesturada con aromas, ritmos e cores doutros lugares e doutras culturas, aberta ao mundo sen complexos e, sobre todo, coa ilusión e curiosidade de todo aquel que ama o que fai.",
-      "youtube": null
-    },
-    {
-      "nombre": "El Nido",
-      "estilos": [
-        "Folk"
-      ],
-      "zona": "España",
-      "conciertos": [
-        {
-          "fecha": "2026-12-27",
-          "hora": "20:00",
-          "lugar": "Teatro Carrión",
-          "ciudad": "Valladolid",
-          "precio": "19,45 €",
-          "url": "https://conciertos.club/valladolid/conciertos/129914-el-nido"
-        }
-      ],
-      "bio": "El Nido El grupo burgalés El Nido publica en 2025 su segundo álbum, que lleva por título 'La Constancia'. Inspirado de nuevo en los ritmos tradicionales de Castilla y León, 'La Constancia' suena a pandereta y pandero, a bailes de plaza, identidad y comunidad.\n“Refugios a cielo abierto” (2022) fue su primer álbum. Sus diez canciones fueron orquestadas bajo la dirección y producción musical de Diego Galaz (Fetén Fetén, Jorge Drexler, Fito y Fitipaldis, La M.O.D.A), con el que han colaborado para plasmar sus inquietudes “por sintetizar un estilo que ahondase en la música tradicional de nuestra tierra como búsqueda de orientación e identidad en un presente cada vez más acelerado y convulso”.\nEn el universo de El NIedo suenan jotas, ajechaos, ruedas burgalesas, latas de pimentón y sartenes para hablarnos de intereses plenamente contemporáneos. Su música de raíz contemporánea sitúa las problemáticas más actuales en un universo de sonidos de antaño.\nLas colaboraciones de “Refugios a cielo abierto” son buen reflejo de este encuentro entre lo moderno y lo tradicional hecho disco. David Ruiz, cantante de La Maravillosa Orquesta del Alcohol (La M.O.D.A.) aporta la energía contenida en una potente y casi rockera “Ícaros”. Ariadna Rubio, del dúo de rama cantautora Té Canela desgarra con su voz en “Suéltame” a ritmo de rueda burgalesa. El Nido también ha contado con los integrantes del Grupo Orégano, pilar de la música tradicional burgalesa con más de 40 años de escenarios a sus espaldas, ",
-      "youtube": null
+      "youtube": {
+        "channelId": "UCJKdpu7qx3Z3Ppl_XVVNt7Q",
+        "url": "https://www.youtube.com/@Ail%C3%A1GZ",
+        "videos": [
+          {
+            "id": "liJH_EIVhRQ",
+            "titulo": "𝙰𝙸𝙻Á - 𝚅𝚘𝚕𝚝𝚊𝚜 𝚍𝚎 𝙽𝚊𝚍𝚊𝚕."
+          },
+          {
+            "id": "fzl5uKt1kQw",
+            "titulo": "𝙰𝙸𝙻Á - 𝙲𝚊𝚗𝚝𝚘 𝚍𝚎 𝚁𝚎𝚒𝚜 𝚍𝚎 𝚅𝚒𝚕𝚊 𝚍𝚊 𝙸𝚐𝚛𝚎𝚡𝚊."
+          }
+        ],
+        "enlaces": [
+          "https://www.facebook.com/aila.gz.face",
+          "https://www.instagram.com/aila.gz/",
+          "https://www.tiktok.com/@aila.gz"
+        ]
+      },
+      "redes_enlazadas": {
+        "facebook": "https://www.facebook.com/aila.gz.face",
+        "instagram": "https://www.instagram.com/aila.gz/",
+        "tiktok": "https://www.tiktok.com/@aila.gz"
+      }
     },
     {
       "nombre": "CASAMARELA",
@@ -985,7 +555,22 @@
         }
       ],
       "bio": "",
-      "youtube": null
+      "youtube": {
+        "channelId": "UCqBcp8VfXV7xL2Jy6cajouw",
+        "url": "https://www.youtube.com/@CasamarelaBand",
+        "videos": [
+          {
+            "id": "dpNWpe5NNcw",
+            "titulo": "Casamarela Caritas Tristes (Video Portada)"
+          },
+          {
+            "id": "25IBq6Ks3nM",
+            "titulo": "CONCIERTO CASAMARELA 14/05/25 CAFE LA PALMA"
+          }
+        ],
+        "enlaces": []
+      },
+      "redes_enlazadas": {}
     },
     {
       "nombre": "Pedro Pastor",
@@ -1004,7 +589,38 @@
         }
       ],
       "bio": "Pedro Pastor en Madrid",
-      "youtube": null
+      "youtube": {
+        "channelId": "UCMhfBgtTV8OL99kcycV9pmg",
+        "url": "https://www.youtube.com/@pedropastormusica",
+        "videos": [
+          {
+            "id": "Yon_6jf7Lkk",
+            "titulo": "Pedro Pastor - Desaprendiendo #YembeSessions"
+          },
+          {
+            "id": "DqQy4NoknCQ",
+            "titulo": "Pedro Pastor - Vulnerables (Directo)"
+          }
+        ],
+        "enlaces": [
+          "https://open.spotify.com/artist/12L0n6FPcTKBtKvWcFEbmP?si=1wvZ1fLIRBGnEhObcmz7nw",
+          "https://orcd.co/quererte",
+          "https://shop.altafonte.com/products/10-locos-anos-descalzos",
+          "https://twitter.com/#!/PedroPastorG",
+          "https://www.facebook.com/pedropastorg/",
+          "https://www.instagram.com/pedropastorguerra/"
+        ]
+      },
+      "redes_enlazadas": {
+        "spotify": "https://open.spotify.com/artist/12L0n6FPcTKBtKvWcFEbmP",
+        "facebook": "https://www.facebook.com/pedropastorg/",
+        "instagram": "https://www.instagram.com/pedropastorguerra/"
+      },
+      "spotify": {
+        "id": "12L0n6FPcTKBtKvWcFEbmP",
+        "nombre": "Pedro Pastor",
+        "foto": "https://i.scdn.co/image/ab6761610000e5ebd0aa0414f9f55c804d14c78d"
+      }
     },
     {
       "nombre": "Pablo Lesuit",
@@ -1023,7 +639,35 @@
         }
       ],
       "bio": "Pablo Lesuit en concierto – “Camino de las rocas” - Vigo Supersonic \nPablo Lesuit llega a Vigo con el final de la gira de Camino de las rocas, su último disco y un directo cargado de rock, psicodelia y baile sobre el escenario.",
-      "youtube": null
+      "youtube": {
+        "channelId": "UCybNwG5aAr9wFtw-Ia4XXBw",
+        "url": "https://www.youtube.com/@PabloLesuit",
+        "videos": [
+          {
+            "id": "ohzVRluk-Kk",
+            "titulo": "Pablo Lesuit - Soñé (Videoclip Oficial)"
+          },
+          {
+            "id": "Kygibz6uYMQ",
+            "titulo": "Pablo Lesuit - No Va A Pasar Nada (Videoclip Oficial)"
+          }
+        ],
+        "enlaces": [
+          "https://bfan.link/camino-de-las-rocas",
+          "https://bfan.link/camino-de-las-rocas/spotify",
+          "https://bfan.link/camino-de-las-rocas/spotifyFollow",
+          "https://pablolesuit.es",
+          "https://pablolesuit.es/",
+          "https://twitter.com/pablolesuit",
+          "https://twitter.com/pablolesuit?lang=en",
+          "https://www.facebook.com/pablolesuit/",
+          "https://www.instagram.com/pablolesuit/"
+        ]
+      },
+      "redes_enlazadas": {
+        "facebook": "https://www.facebook.com/pablolesuit/",
+        "instagram": "https://www.instagram.com/pablolesuit/"
+      }
     },
     {
       "nombre": "Los Jinetes del Trópico",
@@ -1042,7 +686,44 @@
         }
       ],
       "bio": "Los Jinetes del Trópico. Concierto en A Casa de Arriba, Vigo (Pontevedra - Vigo) el Miércoles 30 de Diciembre de 2026. Es una actuación de estilo Mestizaje/Fusión.",
-      "youtube": null
+      "youtube": {
+        "channelId": "UC2qrNaAxYQbF-LXeql0IAJg",
+        "url": "https://www.youtube.com/@losjinetesdeltropico",
+        "videos": [
+          {
+            "id": "XfhBbQluQx4",
+            "titulo": "Los Jinetes del Trópico - Mentirosa + Sonido Rebelde 🌴 "
+          },
+          {
+            "id": "DWwVRSiIpqY",
+            "titulo": "Los Jinetes del Trópico - Live Perla Mural Fest"
+          }
+        ],
+        "enlaces": [
+          "http://musicsoft.es/",
+          "https://cutt.ly/9bRgf3j",
+          "https://cutt.ly/EbRgoAg",
+          "https://cutt.ly/SbRgbvw",
+          "https://cutt.ly/gbRgjO6",
+          "https://cutt.ly/xbRgslA",
+          "https://goo.su/KImdUD",
+          "https://goo.su/LoiOw3",
+          "https://open.spotify.com/artist/0o6O15mfx7yorz086TlXDa",
+          "https://www.instagram.com/losjinetesdeltropico/",
+          "https://www.instagram.com/losjinetesdeltropico/?hl=es",
+          "https://www.tiktok.com/@losjinetesdeltropico"
+        ]
+      },
+      "redes_enlazadas": {
+        "spotify": "https://open.spotify.com/artist/0o6O15mfx7yorz086TlXDa",
+        "instagram": "https://www.instagram.com/losjinetesdeltropico/",
+        "tiktok": "https://www.tiktok.com/@losjinetesdeltropico"
+      },
+      "spotify": {
+        "id": "0o6O15mfx7yorz086TlXDa",
+        "nombre": "Los Jinetes del Trópico",
+        "foto": "https://i.scdn.co/image/ab6761610000e5ebf370b1277ddcb8f6d6706f19"
+      }
     },
     {
       "nombre": "Son de Camagüey",
@@ -1061,6 +742,43 @@
         }
       ],
       "bio": "1pase: 01:45h - 02:30h\n2pase: 03:00h - 03:45h\n3pase: 04:15h - 04:45h.\nDe 04:45 a 06:00h cierre con Dj Pepe Doré.\nLA ENTRADA INCLUYE 2 COPAS (excluídas bebidas premium) o 4 CERVEZAS .",
+      "youtube": null
+    },
+    {
+      "nombre": "Eñaut Elorrieta",
+      "estilos": [
+        "Folk"
+      ],
+      "zona": "España",
+      "conciertos": [
+        {
+          "fecha": "2027-01-02",
+          "hora": "22:00",
+          "lugar": "Kafe Antzokia",
+          "ciudad": "Bilbao-Bilbo",
+          "url": "https://conciertos.club/bilbao-bizkaia/conciertos/128100-enaut-elorrieta"
+        }
+      ],
+      "bio": "\"Festina Lente\" disko berriaren aurkezpena eta 30. urterreneko bira",
+      "youtube": null
+    },
+    {
+      "nombre": "Luar Na Lubre",
+      "estilos": [
+        "Folk"
+      ],
+      "zona": "España",
+      "conciertos": [
+        {
+          "fecha": "2027-01-07",
+          "hora": "20:30",
+          "lugar": "Teatro Capitol",
+          "ciudad": "Madrid",
+          "precio": "32,40 €",
+          "url": "https://conciertos.club/madrid/conciertos/129904-luar-na-lubre"
+        }
+      ],
+      "bio": "JUEVES, 7 DE ENERO DE 2027 · TEATRO CAPITOL, 20h. PRESENTACIÓN DEL NUEVO DISCO-LIBRO «LUBRE. 40 ANIVERSARIO»",
       "youtube": null
     },
     {
@@ -1093,27 +811,197 @@
           "ciudad": "Gijón",
           "precio": "26 €",
           "url": "https://conciertos.club/asturias/conciertos/127050-abraham-cupeiro"
+        },
+        {
+          "fecha": "2027-01-08",
+          "hora": "19:00",
+          "lugar": "Teatro Principal",
+          "ciudad": "Alicante",
+          "url": "https://conciertos.club/alicante/conciertos/127864-abraham-cupeiro"
         }
       ],
       "bio": "Abraham Cupeiro Abraham Cupeiro es un multiinstrumentista especializado en la construcción y recuperación de instrumentos históricos cuyo trabajo se materializa en espectáculos que trascienden estilos y formatos, desde el directo íntimo hasta la gran producción orquestal, con un lenguaje musical propio en el que dialogan la tradición ancestral, la creación contemporánea y la experimentación sonora.\nEn sus actuaciones despliega mucho humor y la pedagogía de quien conoce los instrumentos de arriba a abajo. Y es que Abraham Cupeiro es experto en el karnyx, trompeta celta de la Edad de Hierro e impulsor de la corna gallega. El mismo ha reconstruido instrumentos romanos a partir de unos planos encontrados en Pompeya.\nCon formación clásica, tiene una trayectoria musical diversa, con participación en proyectos de folk, jazz, música antigua y músicas experimentales\nHa colaborado con orquestas de primer nivel, nacionales e internacionales (OSG, RFG, Mahler Chamber Orchestra, Royal Philharmonic Orchestra, entre otras), y cuenta con un repertorio sinfónico propio\nCompositor de bandas sonoras, colaborador en proyectos de Steven Spielberg, Hans Zimmer, Harry Gregson-Williams, performer para algunos de los desfiles de Adolfo Domínguez y miembro del proyecto de divulgación científica Neuston 3…\nEntre sus espectáculos está Resoando no pasado (Resonando en el pasado) , un viaje por la historia de la humanidad a través de los instrumentos. ‘Resoando no pasado’ no es un concierto ni tampoco un ",
-      "youtube": null
+      "youtube": {
+        "channelId": "UCURbTobUPDCMNwziivjIAHA",
+        "url": "https://www.youtube.com/@searechanel",
+        "videos": [
+          {
+            "id": "EPGT5aFmUgE",
+            "titulo": "Aulos en RNE"
+          },
+          {
+            "id": "cfGHhwA3wyk",
+            "titulo": "12 de abril de 2026"
+          }
+        ],
+        "enlaces": [
+          "https://space.bilibili.com/1693522542"
+        ]
+      },
+      "redes_enlazadas": {}
     },
     {
-      "nombre": "Eñaut Elorrieta",
+      "nombre": "Tanxugueiras",
       "estilos": [
         "Folk"
       ],
       "zona": "España",
       "conciertos": [
         {
-          "fecha": "2027-01-02",
-          "hora": "22:00",
-          "lugar": "Kafe Antzokia",
-          "ciudad": "Bilbao-Bilbo",
-          "url": "https://conciertos.club/bilbao-bizkaia/conciertos/128100-enaut-elorrieta"
+          "fecha": "2027-01-09",
+          "hora": "21:00",
+          "lugar": "La Riviera",
+          "ciudad": "Madrid",
+          "precio": "27,50 €",
+          "url": "https://conciertos.club/madrid/conciertos/129602-inverfest-tanxugueiras"
         }
       ],
-      "bio": "\"Festina Lente\" disko berriaren aurkezpena eta 30. urterreneko bira",
+      "bio": "Tanxugueiras El trío Tanxugueiras desafía el paradigma de la música estatal adaptando la tradición gallega a estilos actuales para mantener vivo el idioma y el folclore, dotándolos de nuevos significados y llevándolos ante un público masivo.\nCon su primer álbum homónimo, publicado en 2018, Tanxugueiras inicia una trayectoria que las lleva a visitar, en solo 3 años, más de 100 escenarios de todo el planeta acompañadas por sus panderetas.\nEn el 2019 llega Contrapunto , un disco que incrementa las revoluciones de la música gallega con la reinterpretación de coplas tradicionales, llenas de arreglos y harmonías diversas.\nYa en el 2021, Sabela Maneiro, Aida Tarrío y Olaia Maneiro comienzan a explorar con curiosidad -con la colaboración del productor Iago Pico- la fusión de la tradición y la potencialidad de sus voces con sonoridades urbanas y modernas, hasta convertirse en el que son hoy en día: una de las propuestas más innovadoras, auténticas y sorpredentes del país.\nEn 2026, Tanxugueiras presentan “O Cuarto Tour”, la nueva gira con la que llevan a los escenarios su último álbum O Cuarto y con la que celebran sus 10 años de trayectoria.",
+      "youtube": {
+        "channelId": "UC-g2p-xkGLXjIOy8FQ5W4Lw",
+        "url": "https://www.youtube.com/@Tanxugueiras",
+        "videos": [
+          {
+            "id": "ypTZSSg8KeE",
+            "titulo": "Tanxugueiras - non calan (Videoclip Oficial)"
+          },
+          {
+            "id": "iANelCbz3Og",
+            "titulo": "Tanxugueiras - mentres brille (Videoclip Oficial)"
+          }
+        ],
+        "enlaces": [
+          "https://open.spotify.com/artist/1iHb53TMjvMaXZm0s4RWZi?si=Y1AoIowMS_SaVMIWe7FR6A",
+          "https://www.facebook.com/Tanxugueiras",
+          "https://www.instagram.com/tanxugueiras/",
+          "https://www.tiktok.com/@tanxugueiras"
+        ]
+      },
+      "redes_enlazadas": {
+        "spotify": "https://open.spotify.com/artist/1iHb53TMjvMaXZm0s4RWZi",
+        "facebook": "https://www.facebook.com/Tanxugueiras",
+        "instagram": "https://www.instagram.com/tanxugueiras/",
+        "tiktok": "https://www.tiktok.com/@tanxugueiras"
+      },
+      "spotify": {
+        "id": "1iHb53TMjvMaXZm0s4RWZi",
+        "nombre": "Tanxugueiras",
+        "foto": "https://i.scdn.co/image/ab6761610000e5eb05ee9b6c8a68a49ac2f072a7"
+      }
+    },
+    {
+      "nombre": "Sebas de la Calle",
+      "estilos": [
+        "Mestizaje/Fusión"
+      ],
+      "zona": "España",
+      "conciertos": [
+        {
+          "fecha": "2027-01-09",
+          "hora": "20:00",
+          "lugar": "Apolo",
+          "ciudad": "Barcelona",
+          "url": "https://conciertos.club/barcelona/conciertos/130880-sebas-de-la-calle"
+        }
+      ],
+      "bio": "Sebas de la Calle Sebas de la Calle representa una nueva generación de músicos que mantienen vivas las raíces de la rumba y el flamenco, aportando su propia personalidad, sensibilidad y energía al directo.",
+      "youtube": null
+    },
+    {
+      "nombre": "El Nido",
+      "estilos": [
+        "Folk"
+      ],
+      "zona": "España",
+      "conciertos": [
+        {
+          "fecha": "2026-12-27",
+          "hora": "20:00",
+          "lugar": "Teatro Carrión",
+          "ciudad": "Valladolid",
+          "precio": "19,45 €",
+          "url": "https://conciertos.club/valladolid/conciertos/129914-el-nido"
+        },
+        {
+          "fecha": "2027-01-09",
+          "hora": "20:30",
+          "lugar": "Razzmatazz 3",
+          "ciudad": "Barcelona",
+          "url": "https://conciertos.club/barcelona/conciertos/128712-el-nido"
+        }
+      ],
+      "bio": "El Nido El grupo burgalés El Nido publica en 2025 su segundo álbum, que lleva por título 'La Constancia'. Inspirado de nuevo en los ritmos tradicionales de Castilla y León, 'La Constancia' suena a pandereta y pandero, a bailes de plaza, identidad y comunidad.\n“Refugios a cielo abierto” (2022) fue su primer álbum. Sus diez canciones fueron orquestadas bajo la dirección y producción musical de Diego Galaz (Fetén Fetén, Jorge Drexler, Fito y Fitipaldis, La M.O.D.A), con el que han colaborado para plasmar sus inquietudes “por sintetizar un estilo que ahondase en la música tradicional de nuestra tierra como búsqueda de orientación e identidad en un presente cada vez más acelerado y convulso”.\nEn el universo de El NIedo suenan jotas, ajechaos, ruedas burgalesas, latas de pimentón y sartenes para hablarnos de intereses plenamente contemporáneos. Su música de raíz contemporánea sitúa las problemáticas más actuales en un universo de sonidos de antaño.\nLas colaboraciones de “Refugios a cielo abierto” son buen reflejo de este encuentro entre lo moderno y lo tradicional hecho disco. David Ruiz, cantante de La Maravillosa Orquesta del Alcohol (La M.O.D.A.) aporta la energía contenida en una potente y casi rockera “Ícaros”. Ariadna Rubio, del dúo de rama cantautora Té Canela desgarra con su voz en “Suéltame” a ritmo de rueda burgalesa. El Nido también ha contado con los integrantes del Grupo Orégano, pilar de la música tradicional burgalesa con más de 40 años de escenarios a sus espaldas, ",
+      "youtube": {
+        "channelId": "UCzNNDAwgQJRmZv-IILZrOfA",
+        "url": "https://www.youtube.com/@elnidomusica",
+        "videos": [
+          {
+            "id": "bFMi9FuCTC4",
+            "titulo": "El Nido & Sandra Monfort - Romanç del mocaor"
+          },
+          {
+            "id": "IWcg9NjmirI",
+            "titulo": "el nido, Rozalén - De corazón"
+          }
+        ],
+        "enlaces": [
+          "https://elnidomusica.es",
+          "https://elnidomusica.es/tienda/",
+          "https://music.apple.com/us/artist/el-nido/1511014355",
+          "https://open.spotify.com/album/0ijwVJpnodI0Zbt9CLOQjz",
+          "https://www.facebook.com/elnidomusica/",
+          "https://www.instagram.com/elnidomusica/",
+          "https://www.tiktok.com/@elnidomusica"
+        ]
+      },
+      "redes_enlazadas": {
+        "facebook": "https://www.facebook.com/elnidomusica/",
+        "instagram": "https://www.instagram.com/elnidomusica/",
+        "tiktok": "https://www.tiktok.com/@elnidomusica"
+      }
+    },
+    {
+      "nombre": "Peio eta Pantxoa",
+      "estilos": [
+        "Folk"
+      ],
+      "zona": "España",
+      "conciertos": [
+        {
+          "fecha": "2027-01-09",
+          "hora": "21:00",
+          "lugar": "Bizkaia Arena BEC",
+          "ciudad": "Barakaldo",
+          "url": "https://conciertos.club/bilbao-bizkaia/conciertos/128088-peio-eta-pantxoa/1799524800"
+        },
+        {
+          "fecha": "2027-01-09",
+          "hora": "21:00",
+          "lugar": "Bizkaia Arena BEC",
+          "ciudad": "Barakaldo",
+          "url": "https://conciertos.club/bilbao-bizkaia/conciertos/128088-peio-eta-pantxoa/1799611200"
+        }
+      ],
+      "bio": "Azken Dantza de Peio eta Pantxoa \nÚltimo concierto de la historia de Pantxoa eta Peio \nEl imprescindible dúo de la canción vasca Pantxoa eta Peio terminará a su trayectoria el 10 de enero de 2027 con un concierto en el BEC de Barakaldo . Tras más  de  40  años de andadura, “ Azken Dantza ” pretende dar un final digno y compartido a un proyecto que ha dejado huella en la historia de la cultura vasca.",
+      "youtube": null
+    },
+    {
+      "nombre": "Bernáldez Latin Jazz Orchestra",
+      "estilos": [
+        "Música Latina"
+      ],
+      "zona": "España",
+      "conciertos": [
+        {
+          "fecha": "2027-01-09",
+          "hora": "20:30",
+          "lugar": "Teatro Calderón",
+          "ciudad": "Valladolid",
+          "precio": "16,80 €",
+          "url": "https://conciertos.club/valladolid/conciertos/129968-bernaldez-latin-jazz-orchestra"
+        }
+      ],
+      "bio": "El Teatro Cervantes de Valladolid presenta «Clásicos del Swing», un homenaje a la época dorada del swing y el jazz, interpretado por el Bernáldez Swing Jazz Quintet. Liderado por el pianista y director musical José Manuel Bernáldez,",
       "youtube": null
     }
   ]
