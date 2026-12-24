@@ -132,6 +132,13 @@
               "lugar": "Teatro Auditorio Felipe VI",
               "ciudad": "Estepona",
               "url": "https://conciertos.club/malaga/conciertos/128885-raya-real"
+            },
+            {
+              "fecha": "2026-12-26",
+              "hora": "21:00",
+              "lugar": "Palacio de Congresos de Badajoz",
+              "ciudad": "Badajoz",
+              "url": "https://conciertos.club/artistas/raya-real"
             }
           ],
           "redes": {},
@@ -516,6 +523,37 @@
               "lugar": "Auditorio Maestro Padilla",
               "ciudad": "Almería",
               "url": "https://conciertos.club/almeria/conciertos/131499-diego-el-cigala"
+            },
+            {
+              "fecha": "2027-01-13",
+              "hora": "20:00",
+              "lugar": "Teatro Gran Vía",
+              "ciudad": "Madrid",
+              "precio": "60 €",
+              "url": "https://conciertos.club/artistas/diego-el-cigala"
+            },
+            {
+              "fecha": "2027-01-15",
+              "hora": "20:00",
+              "lugar": "Palexco - Hall Proa",
+              "ciudad": "A Coruña",
+              "precio": "66 €",
+              "url": "https://conciertos.club/artistas/diego-el-cigala"
+            },
+            {
+              "fecha": "2027-01-23",
+              "hora": "20:00",
+              "lugar": "Auditorio Mar de Vigo",
+              "ciudad": "Vigo",
+              "url": "https://conciertos.club/artistas/diego-el-cigala"
+            },
+            {
+              "fecha": "2027-07-10",
+              "hora": "22:00",
+              "lugar": "Plaza de Toros de La Malagueta",
+              "ciudad": "Málaga",
+              "precio": "44 €",
+              "url": "https://conciertos.club/artistas/diego-el-cigala"
             }
           ],
           "redes": {},
