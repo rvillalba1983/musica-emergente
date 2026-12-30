@@ -923,12 +923,12 @@
           "foto": "",
           "videos": [
             {
-              "id": "2LRv_cEkBYg",
-              "titulo": "La canción de las plantas #ElKankaEnCasa"
+              "id": "XvnIPuctEXw",
+              "titulo": "Propósitos de año nuevo #ElKankaEnCasa"
             },
             {
-              "id": "9Z2tLUtorCc",
-              "titulo": "El Kanka - Por tu olor #ElKankaEnCasa "
+              "id": "2LRv_cEkBYg",
+              "titulo": "La canción de las plantas #ElKankaEnCasa"
             }
           ]
         },
@@ -1884,6 +1884,14 @@
               "hora": "21:00",
               "lugar": "Teatro de La Axerquía",
               "ciudad": "Córdoba",
+              "url": "https://conciertos.club/artistas/maria-jose-llergo"
+            },
+            {
+              "fecha": "2027-05-21",
+              "hora": "21:30",
+              "lugar": "Teatro Infanta Leonor",
+              "ciudad": "Jaén",
+              "precio": "29 €",
               "url": "https://conciertos.club/artistas/maria-jose-llergo"
             }
           ],
@@ -2983,6 +2991,14 @@
               "lugar": "Café Teatro",
               "ciudad": "Valladolid",
               "url": "https://conciertos.club/artistas/guiu-cortes"
+            },
+            {
+              "fecha": "2027-04-11",
+              "hora": "19:30",
+              "lugar": "Lucy Club",
+              "ciudad": "Gijón",
+              "precio": "5 €",
+              "url": "https://conciertos.club/artistas/guiu-cortes"
             }
           ],
           "redes": {},
@@ -3956,12 +3972,12 @@
           },
           "videos": [
             {
-              "id": "xUuPA4QQ-n4",
-              "titulo": "Princesinha"
+              "id": "qLW6ZM9HeQM",
+              "titulo": "Alfredo Robles & Joaquín Zanardi Trío - Concierto en Taberna J&J 2026"
             },
             {
-              "id": "Y1_QpPGwhh4",
-              "titulo": "Non so chi sei (en directo)"
+              "id": "xUuPA4QQ-n4",
+              "titulo": "Princesinha"
             }
           ],
           "youtubeChannelId": "UCjUxmZZR9lPnLWnqVsLR7KQ"
@@ -4198,12 +4214,12 @@
           },
           "videos": [
             {
-              "id": "JuhHeukXTmk",
-              "titulo": "Estrellas"
+              "id": "XJVrzeZiKzQ",
+              "titulo": "Diciembre (en directo en Radio 3)"
             },
             {
-              "id": "17PpTEedy6k",
-              "titulo": "No quiero olvidar"
+              "id": "FH8h7Fe4buI",
+              "titulo": "Espero sacarte de mí con esta canción (en directo en Radio 3)"
             }
           ],
           "youtubeChannelId": "UCK9NNR4Z9jac9a3lJS4RgJw"
@@ -4661,7 +4677,16 @@
               "titulo": "QUE QUIZÁ TAMPOCO ES PARA TANTO o el making of de tiro al plato"
             }
           ],
-          "youtubeChannelId": "UCca55sMeBnzipw68ex6WYpQ"
+          "youtubeChannelId": "UCca55sMeBnzipw68ex6WYpQ",
+          "conciertos": [
+            {
+              "fecha": "2027-01-16",
+              "hora": "21:30",
+              "lugar": "Siroco",
+              "ciudad": "Madrid",
+              "url": "https://conciertos.club/artistas/carmesi"
+            }
+          ]
         }
       ]
     }
