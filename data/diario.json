@@ -3,8 +3,523 @@
   "subtitulo": "Diario semanal de artistas emergentes que están tocando en bares, salas, festivales y pueblos de España y Latinoamérica.",
   "entradas": [
     {
-      "id": "2026-12-25",
+      "id": "2027-01-01",
       "numero": 1,
+      "fecha": "2027-01-01",
+      "titulo": "Semana de artistas emergentes",
+      "intro": "16 artistas con conciertos entre 2026-12-25 y 2027-01-16.",
+      "ventana": {
+        "desde": "2026-12-25",
+        "hasta": "2027-01-16"
+      },
+      "artistas": [
+        {
+          "nombre": "Cremita Jam",
+          "origen": "",
+          "estilo": [
+            "Mestizaje/Fusión"
+          ],
+          "porQue": "Cremita Jam ft. Rubem Dantas El Padre del cajón flamenco, vuele a la mítica jam de Flamenco-Jazz de Granada.\nRubem fue el primero en tocar el cajón peruano en una formación flamenca, músico del sexteto de Paco de Lucía durante más de una década.",
+          "cancion": {
+            "titulo": "",
+            "url": ""
+          },
+          "conciertos": [
+            {
+              "fecha": "2026-12-30",
+              "hora": "20:30",
+              "lugar": "JJ Taberna",
+              "ciudad": "Granada",
+              "precio": "15 €",
+              "url": "https://www.conciertosengranada.es/conciertos/133885-rubem-dantas-cremita-jam"
+            }
+          ],
+          "redes": {},
+          "youtubeChannelId": "UCgWkMnen-TqprcsAO3kN_NA",
+          "spotifyId": "",
+          "foto": "",
+          "videos": [
+            {
+              "id": "Mgj1CpLbGMU",
+              "titulo": "Cremita Jam - Dos puñales"
+            },
+            {
+              "id": "wJw_8Nl3YzU",
+              "titulo": "\"El Faro\" - Del Maestro Jorge Pardo @soyjorgepardo  (invitado especial) en Cremita-Jam"
+            }
+          ]
+        },
+        {
+          "nombre": "Las 3 pesetas",
+          "origen": "",
+          "estilo": [
+            "Mestizaje/Fusión"
+          ],
+          "porQue": "3 Pesetas Jazz Trío",
+          "cancion": {
+            "titulo": "",
+            "url": ""
+          },
+          "conciertos": [
+            {
+              "fecha": "2027-01-03",
+              "hora": "20:30",
+              "lugar": "JJ Taberna",
+              "ciudad": "Granada",
+              "precio": "11 €",
+              "url": "https://www.conciertosengranada.es/conciertos/132427-las-3-pesetas"
+            }
+          ],
+          "redes": {},
+          "youtubeChannelId": "UCSyLV6cRxvAr4Wj31eA3cHA",
+          "spotifyId": "",
+          "foto": "",
+          "videos": [
+            {
+              "id": "u-vhTqD_MNw",
+              "titulo": "LAS 3 PESETAS MIXING"
+            },
+            {
+              "id": "ZIuV7wCnswk",
+              "titulo": "LAS 3 PESETAS FLOR DE LIS"
+            }
+          ]
+        },
+        {
+          "nombre": "Navijazz: Roda Samba Jazz",
+          "origen": "",
+          "estilo": [
+            "Mestizaje/Fusión"
+          ],
+          "porQue": "Artista emergente con concierto en la ventana.",
+          "cancion": {
+            "titulo": "",
+            "url": ""
+          },
+          "conciertos": [
+            {
+              "fecha": "2027-01-05",
+              "hora": "20:30",
+              "lugar": "JJ Taberna",
+              "ciudad": "Granada",
+              "url": "https://www.conciertosengranada.es/conciertos/132425-navijazz-roda-samba-jazz"
+            }
+          ],
+          "redes": {},
+          "youtubeChannelId": "",
+          "spotifyId": "",
+          "foto": "",
+          "videos": []
+        },
+        {
+          "nombre": "ELIOHT",
+          "origen": "",
+          "estilo": [
+            "Mestizaje/Fusión"
+          ],
+          "porQue": "Música cubana , bossa-nova , canción de autor , reggae y funk .",
+          "cancion": {
+            "titulo": "",
+            "url": ""
+          },
+          "conciertos": [
+            {
+              "fecha": "2027-01-09",
+              "hora": "20:30",
+              "lugar": "JJ Taberna",
+              "ciudad": "Granada",
+              "precio": "10 €",
+              "url": "https://www.conciertosengranada.es/conciertos/132424-elioht"
+            }
+          ],
+          "redes": {},
+          "youtubeChannelId": "",
+          "spotifyId": "",
+          "foto": "",
+          "videos": []
+        },
+        {
+          "nombre": "ASÍ CANTA JEREZ – GIRA 15 ANIVERSARIO",
+          "origen": "",
+          "estilo": [
+            "Flamenco/Copla"
+          ],
+          "porQue": "CUADRO FLAMENCO\nTERESA «La Porvorilla» al baile\nGEMA «La Canela»\nDAVID HEREDIA «El Marques» al toque\nMANUEL BIARNES ARGOTE al piano",
+          "cancion": {
+            "titulo": "",
+            "url": ""
+          },
+          "conciertos": [
+            {
+              "fecha": "2026-12-26",
+              "hora": "18:00",
+              "lugar": "Cartuja Center Cite",
+              "ciudad": "Sevilla",
+              "url": "https://www.conciertosengranada.es/conciertos/22209-asi-canta-jerez-gira-15-aniversario"
+            },
+            {
+              "fecha": "2026-12-26",
+              "hora": "21:30",
+              "lugar": "Cartuja Center Cite",
+              "ciudad": "Sevilla",
+              "precio": "Desde 38,50 €",
+              "url": "https://www.conciertosengranada.es/conciertos/22210-asi-canta-jerez-gira-15-aniversario"
+            },
+            {
+              "fecha": "2026-12-26",
+              "hora": "21:30",
+              "lugar": "Cartuja Center Cite",
+              "ciudad": "Sevilla",
+              "precio": "Desde 38,50 €",
+              "url": "https://www.conciertosengranada.es/conciertos/22211-asi-canta-jerez-gira-15-aniversario"
+            }
+          ],
+          "redes": {},
+          "youtubeChannelId": "",
+          "spotifyId": "",
+          "foto": "",
+          "videos": []
+        },
+        {
+          "nombre": "Chencho Fernández",
+          "origen": "",
+          "estilo": [
+            "Cantautores"
+          ],
+          "porQue": "Artista emergente con concierto en la ventana.",
+          "cancion": {
+            "titulo": "",
+            "url": ""
+          },
+          "conciertos": [
+            {
+              "fecha": "2026-12-27",
+              "hora": "20:00",
+              "lugar": "Malandar Music Club",
+              "ciudad": "Sevilla",
+              "precio": "18 €",
+              "url": "https://www.conciertosengranada.es/conciertos/22077-chencho-fernandez"
+            }
+          ],
+          "redes": {},
+          "youtubeChannelId": "",
+          "spotifyId": "",
+          "foto": "",
+          "videos": []
+        },
+        {
+          "nombre": "Grupo Almenara",
+          "origen": "",
+          "estilo": [
+            "Mestizaje/Fusión"
+          ],
+          "porQue": "Grupo Almenara Grupo almeriense coral-instrumental, que interpreta un repertorio basado en el bolero y música popular hispanoamericana y Europea. 30 músicos sobre el escenario con una propuesta visual y sonora atractiva para cualquier clase de públic",
+          "cancion": {
+            "titulo": "",
+            "url": ""
+          },
+          "conciertos": [
+            {
+              "fecha": "2026-12-29",
+              "hora": "20:30",
+              "lugar": "Auditorio Maestro Padilla",
+              "ciudad": "Almería",
+              "url": "https://conciertos.club/almeria/conciertos/131500-grupo-almenara"
+            }
+          ],
+          "redes": {
+            "facebook": "http://www.facebook.com/grupoalmenara"
+          },
+          "youtubeChannelId": "UCJrx6tamihIQaB52PFBPh6A",
+          "spotifyId": "",
+          "foto": "",
+          "videos": [
+            {
+              "id": "M9aPu0RNZFc",
+              "titulo": "EL SOL NO REGRESA"
+            },
+            {
+              "id": "saaKMPDLYoQ",
+              "titulo": "LAGRIMAS NEGRAS"
+            }
+          ]
+        },
+        {
+          "nombre": "Alejandra López + Claudia del Moreno",
+          "origen": "",
+          "estilo": [
+            "Flamenco/Copla"
+          ],
+          "porQue": "Alejandra López y Claudia del Moreno son dos jóvenes artistas almerienses unidas por una misma raíz e inquietud: explorar y desarrollar el flamenco desde la formación, la creación y la escena.\nA lo largo de sus trayectorias han complementado su forma",
+          "cancion": {
+            "titulo": "",
+            "url": ""
+          },
+          "conciertos": [
+            {
+              "fecha": "2027-01-02",
+              "hora": "19:00",
+              "lugar": "Clasijazz Café",
+              "ciudad": "Almería",
+              "precio": "10 €",
+              "url": "https://conciertos.club/almeria/conciertos/131405-alejandra-lopez-claudia-del-moreno"
+            }
+          ],
+          "redes": {},
+          "youtubeChannelId": "",
+          "spotifyId": "",
+          "foto": "",
+          "videos": []
+        },
+        {
+          "nombre": "PARIPE EDICION NAVIDEÑA",
+          "origen": "",
+          "estilo": [
+            "Mestizaje/Fusión"
+          ],
+          "porQue": "**PARIPÉ EDICIÓN NAVIDEÑA**\nDAVID BARRULL\nMANUEL SANTIAGO\nKIKO EL GRILLO\nLA KOKO\nEL LÍO\n¡Y QUEDAN 5 ARTISTAS MÁS POR ANUNCIAR!",
+          "cancion": {
+            "titulo": "",
+            "url": ""
+          },
+          "conciertos": [
+            {
+              "fecha": "2027-01-02",
+              "hora": "23:00",
+              "lugar": "Berlín Social Club",
+              "ciudad": "Almería",
+              "precio": "23 €",
+              "url": "https://conciertos.club/almeria/conciertos/131507-paripe-edicion-navidena"
+            }
+          ],
+          "redes": {},
+          "youtubeChannelId": "",
+          "spotifyId": "",
+          "foto": "",
+          "videos": []
+        },
+        {
+          "nombre": "Capullitas de Alelí",
+          "origen": "",
+          "estilo": [
+            "Folk"
+          ],
+          "porQue": "Las Capullitas de Alelí. Canción y folclore latino-hispano \nLas Capullitas de Alelí es un trío malagueño integrado por Victoria Ruiz de la Rubia (guitarra y voz), Blanca Barranco (contrabajo y voz) y Raquel Pelayo (voz), unidas por una profunda pasió",
+          "cancion": {
+            "titulo": "",
+            "url": ""
+          },
+          "conciertos": [
+            {
+              "fecha": "2027-01-08",
+              "hora": "22:00",
+              "lugar": "Clasijazz Café",
+              "ciudad": "Almería",
+              "url": "https://conciertos.club/almeria/conciertos/131469-capullitas-de-aleli"
+            }
+          ],
+          "redes": {},
+          "youtubeChannelId": "",
+          "spotifyId": "",
+          "foto": "",
+          "videos": []
+        },
+        {
+          "nombre": "El Farru",
+          "origen": "",
+          "estilo": [
+            "Flamenco/Copla"
+          ],
+          "porQue": "Farru - Fiesta Flamenca - Flamenco en el Soho en Teatro del Soho CaixaBank\nFarru con la colaboración especial de Duquende",
+          "cancion": {
+            "titulo": "",
+            "url": ""
+          },
+          "conciertos": [
+            {
+              "fecha": "2027-01-09",
+              "hora": "20:00",
+              "lugar": "Teatro del Soho CaixaBank",
+              "ciudad": "Málaga",
+              "precio": "22,50 €",
+              "url": "https://conciertos.club/malaga/conciertos/131855-el-farru"
+            }
+          ],
+          "redes": {},
+          "youtubeChannelId": "",
+          "spotifyId": "",
+          "foto": "",
+          "videos": []
+        },
+        {
+          "nombre": "Erika Veguer",
+          "origen": "",
+          "estilo": [
+            "Cantautores"
+          ],
+          "porQue": "Artista emergente con concierto en la ventana.",
+          "cancion": {
+            "titulo": "",
+            "url": ""
+          },
+          "conciertos": [
+            {
+              "fecha": "2026-12-26",
+              "hora": "21:00",
+              "lugar": "Sala Vesta",
+              "ciudad": "Madrid",
+              "precio": "10,30 €",
+              "url": "https://conciertos.club/madrid/conciertos/131024-erika-veguer"
+            }
+          ],
+          "redes": {},
+          "youtubeChannelId": "",
+          "spotifyId": "",
+          "foto": "",
+          "videos": []
+        },
+        {
+          "nombre": "Sara Aldana y la banda el Corrinche",
+          "origen": "",
+          "estilo": [
+            "Música Latina"
+          ],
+          "porQue": "La música del Pacífico colombiano llega a Barcelona.\nMarimba de chonta, baile, y mucha gozadera con Sara Aldana y la banda el Corrinche, junto a la Dj La Ká.",
+          "cancion": {
+            "titulo": "",
+            "url": ""
+          },
+          "conciertos": [
+            {
+              "fecha": "2026-12-26",
+              "hora": "22:00",
+              "lugar": "Marula Café",
+              "ciudad": "Barcelona",
+              "precio": "12 €",
+              "url": "https://conciertos.club/barcelona/conciertos/130798-sara-aldana-y-la-banda-el-corrinche"
+            }
+          ],
+          "redes": {},
+          "youtubeChannelId": "",
+          "spotifyId": "",
+          "foto": "",
+          "videos": []
+        },
+        {
+          "nombre": "Demarco Flamenco",
+          "origen": "",
+          "estilo": [
+            "Flamenco/Copla"
+          ],
+          "porQue": "Demarco Flamenco Demarco Flamenco es uno de los artistas revelación en España en 2017 y lo celebra iniciando una gira espectacular junto a su padrino & productor Maki y a su compañera & compositora María Artés. Después de arrasar en redes sociales, e",
+          "cancion": {
+            "titulo": "",
+            "url": ""
+          },
+          "conciertos": [
+            {
+              "fecha": "2026-12-26",
+              "hora": "20:00",
+              "lugar": "Parque de La Rambla",
+              "ciudad": "Cartagena",
+              "url": "https://conciertos.club/murcia/conciertos/131155-cartagena-suena-demarco-flamenco"
+            }
+          ],
+          "redes": {
+            "facebook": "https://es-es.facebook.com/DemarcoFlamencoOficial",
+            "instagram": "https://www.instagram.com/demarco_flamenco",
+            "tiktok": "https://www.tiktok.com/@demarcoflamenco"
+          },
+          "youtubeChannelId": "UCYkVIry5tpXGNg_8Mjg0jZA",
+          "spotifyId": "",
+          "foto": "",
+          "videos": [
+            {
+              "id": "LGNo4StYV7M",
+              "titulo": "Demarco Flamenco - Como a nadie (Videoclip Oficial)"
+            },
+            {
+              "id": "Td-XnAS0q6k",
+              "titulo": "Demarco Flamenco - Será porque te quiero (Audio Oficial)"
+            }
+          ]
+        },
+        {
+          "nombre": "Mikel Urdangarin",
+          "origen": "",
+          "estilo": [
+            "Folk"
+          ],
+          "porQue": "Mikel Urdangarin Coincidiendo con el 25º aniversario del inicio de su carrera musical, el cantante vasco ha dado paso a nueva etapa en la que se aleja más de su perfil como cantautor y abraza su lado más indie con guiños, incluso, al rock progresivo ",
+          "cancion": {
+            "titulo": "",
+            "url": ""
+          },
+          "conciertos": [
+            {
+              "fecha": "2026-12-26",
+              "hora": "22:00",
+              "lugar": "Kafe Antzokia",
+              "ciudad": "Bilbao-Bilbo",
+              "url": "https://conciertos.club/bilbao-bizkaia/conciertos/121351-mikel-urdangarin"
+            }
+          ],
+          "redes": {},
+          "youtubeChannelId": "UC-9itbtnsw29eYyZ1KM8OhA",
+          "spotifyId": "",
+          "foto": "",
+          "videos": [
+            {
+              "id": "P3fgy9E2F68",
+              "titulo": "Mikel Urdangarin: Kideari. Uhina bira"
+            },
+            {
+              "id": "IlpcFRTFq7c",
+              "titulo": "Mundua eder. Mikel Urdangarin. [Mundua eder. 2024]"
+            }
+          ]
+        },
+        {
+          "nombre": "Pancho Varona",
+          "origen": "",
+          "estilo": [
+            "Cantautores"
+          ],
+          "porQue": "Pancho Varona",
+          "cancion": {
+            "titulo": "",
+            "url": ""
+          },
+          "conciertos": [
+            {
+              "fecha": "2026-12-26",
+              "hora": "22:00",
+              "lugar": "Garufa Club",
+              "ciudad": "A Coruña",
+              "precio": "19,80 €",
+              "url": "https://conciertos.club/a-coruna/conciertos/133418-pancho-varona"
+            }
+          ],
+          "redes": {},
+          "youtubeChannelId": "UCsozTC-rZqP-QPRC-MbjUqQ",
+          "spotifyId": "",
+          "foto": "",
+          "videos": [
+            {
+              "id": "0RictazYioc",
+              "titulo": "Ni fu ni fa - Pancho Varona (Video oficial)"
+            },
+            {
+              "id": "mdSGZKITebc",
+              "titulo": "COMO MIGUEL BOSÉ - Pancho Varona (vídeo oficial)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-25",
+      "numero": 2,
       "fecha": "2026-12-25",
       "titulo": "Semana de artistas emergentes",
       "intro": "16 artistas con conciertos entre 2026-12-18 y 2027-01-09.",
@@ -566,7 +1081,7 @@
     },
     {
       "id": "2026-12-18",
-      "numero": 2,
+      "numero": 3,
       "fecha": "2026-12-18",
       "titulo": "Semana de artistas emergentes",
       "intro": "16 artistas con conciertos entre 2026-12-11 y 2027-01-02.",
@@ -1174,7 +1689,7 @@
     },
     {
       "id": "2026-12-11",
-      "numero": 3,
+      "numero": 4,
       "fecha": "2026-12-11",
       "titulo": "Semana de artistas emergentes",
       "intro": "16 artistas con conciertos entre 2026-12-04 y 2026-12-26.",
@@ -1709,7 +2224,7 @@
     },
     {
       "id": "2026-12-04",
-      "numero": 4,
+      "numero": 5,
       "fecha": "2026-12-04",
       "titulo": "Semana de artistas emergentes",
       "intro": "16 artistas con conciertos entre 2026-11-27 y 2026-12-19.",
@@ -2294,7 +2809,7 @@
     },
     {
       "id": "2026-12-02",
-      "numero": 5,
+      "numero": 6,
       "fecha": "2026-12-02",
       "titulo": "Semana de artistas emergentes",
       "intro": "8 artistas con conciertos entre 2026-11-25 y 2026-12-17.",
@@ -2662,7 +3177,7 @@
     },
     {
       "id": "2026-11-27",
-      "numero": 6,
+      "numero": 7,
       "fecha": "2026-11-27",
       "titulo": "Semana de artistas emergentes",
       "intro": "8 artistas con conciertos entre 2026-11-20 y 2026-12-12.",
@@ -3016,7 +3531,7 @@
     },
     {
       "id": "2026-11-20",
-      "numero": 7,
+      "numero": 8,
       "fecha": "2026-11-20",
       "titulo": "Semana de artistas emergentes",
       "intro": "8 artistas con conciertos entre 2026-11-13 y 2026-12-05.",
@@ -3299,7 +3814,7 @@
     },
     {
       "id": "2026-11-13",
-      "numero": 8,
+      "numero": 9,
       "fecha": "2026-11-13",
       "titulo": "Folk, Flamenco joven, Rumba y Rap con Flamenco en Huétor Tájar y la provincia",
       "intro": "Cinco artistas con concierto entre el 1 y el 23 de noviembre. En la provincia de Granada, ALBOROQUE trae el folk andaluz a La Chistera (Monachil); Ermanno Panta llevó su Mediterráneo al Ool Ya Koo; y Maruja Lenon toca gratis en El Ejido. Desde Ushuaia, Luisina Kippes cierra gira en Madrid.",
@@ -3596,7 +4111,7 @@
     },
     {
       "id": "2026-11-08",
-      "numero": 9,
+      "numero": 10,
       "fecha": "2026-11-08",
       "titulo": "Cante joven en Huétor Tájar, bajo flamenco y una fueguina en Madrid",
       "intro": "Cinco artistas con concierto entre el 1 y el 23 de noviembre. En la provincia de Granada, Marta «La Niña» cantó en el Festival Flamenco Joven de Huétor Tájar y Ermanno Panta llevó su Mediterráneo al Ool Ya Koo; en Sevilla, Juanfe Pérez puso el bajo eléctrico al servicio del flamenco, y el 21 de noviembre Maruja Lenon toca gratis en El Ejido. Desde Ushuaia, Luisina Kippes cierra gira en Madrid.",
@@ -3811,7 +4326,7 @@
     },
     {
       "id": "2026-11-02",
-      "numero": 10,
+      "numero": 11,
       "fecha": "2026-11-02",
       "titulo": "Flamenco joven en Huétor Tájar, ska almeriense y una chilena de gira",
       "intro": "Cinco artistas con concierto entre el 26 de octubre y el 17 de noviembre. En Granada, la JJ Taberna recibe a Miguel Company el 6 de noviembre y a Alfredo Robles el 15, y ese mismo 6 el Festival Flamenco Joven de Huétor Tájar trae la guitarra de Antonio de la Luz. Fuera de Andalucía, la gallega Sara Sístole pasa por Radar Joven y la chilena Cancamusa arranca gira por España.",
@@ -4092,7 +4607,7 @@
     },
     {
       "id": "2026-10-25",
-      "numero": 11,
+      "numero": 12,
       "fecha": "2026-10-25",
       "titulo": "Rumba de versiones, flamenco de pueblo y folk en euskera",
       "intro": "Ocho artistas con concierto entre el 18 de octubre y el 9 de noviembre. Cuatro pasan por la JJ Taberna de Granada (30 y 31 de octubre, 1 y 7 de noviembre), y el Festival Flamenco Joven de Huétor Tájar junta el cante de Cristian de Moret con la guitarra de Juanito Campos.",
@@ -4465,7 +4980,7 @@
     },
     {
       "id": "2026-10-23",
-      "numero": 12,
+      "numero": 13,
       "fecha": "2026-10-23",
       "titulo": "Rock de Vallecas, canciones-cuento y flamenco a dos",
       "intro": "Cinco nombres para estrenar el diario: el rock con letras de Riada, el pop rock de Gon Abril, las canciones-cuento de Roura, el flamenco de Juan + Yerai y el directo guitarrero de Carmesí.",
