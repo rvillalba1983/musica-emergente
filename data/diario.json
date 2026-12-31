@@ -498,6 +498,20 @@
               "ciudad": "A Coruña",
               "precio": "19,80 €",
               "url": "https://conciertos.club/a-coruna/conciertos/133418-pancho-varona"
+            },
+            {
+              "fecha": "2027-01-15",
+              "hora": "20:00",
+              "lugar": "Auditorio de Zaragoza - Sala Mozart",
+              "ciudad": "Zaragoza",
+              "url": "https://conciertos.club/artistas/pancho-varona"
+            },
+            {
+              "fecha": "2027-01-29",
+              "hora": "21:00",
+              "lugar": "Sala Villanos",
+              "ciudad": "Madrid",
+              "url": "https://conciertos.club/artistas/pancho-varona"
             }
           ],
           "redes": {},
@@ -4593,8 +4607,8 @@
           },
           "videos": [
             {
-              "id": "POomEwmbhOw",
-              "titulo": "Canción para dos (Lyric video)"
+              "id": "RtWKPN7wJ-Q",
+              "titulo": "Canción para dos (videoclip)"
             },
             {
               "id": "yqda_Wyqoio",
@@ -4729,12 +4743,12 @@
           },
           "videos": [
             {
-              "id": "XJVrzeZiKzQ",
-              "titulo": "Diciembre (en directo en Radio 3)"
+              "id": "C5gRNksuFoI",
+              "titulo": "Cuando todo estaba dormido (en directo en Radio 3)"
             },
             {
-              "id": "FH8h7Fe4buI",
-              "titulo": "Espero sacarte de mí con esta canción (en directo en Radio 3)"
+              "id": "XJVrzeZiKzQ",
+              "titulo": "Diciembre (en directo en Radio 3)"
             }
           ],
           "youtubeChannelId": "UCK9NNR4Z9jac9a3lJS4RgJw"
